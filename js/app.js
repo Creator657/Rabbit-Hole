@@ -376,7 +376,7 @@ function openRabbitHole(id) {
     </div>
   `;
 
-  elements.rabbitDialog.showModal();
+  if (!elements.rabbitDialog.open) {   elements.rabbitDialog.showModal(); }
 }
 
 function showToast(message) {
