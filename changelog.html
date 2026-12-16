@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <title>Changelog — Rabbit Hole</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101014;
+      --panel: #19191f;
+      --panel2: #202027;
+      --text: #f3f0eb;
+      --muted: #9996a2;
+      --line: #30303a;
+      --accent: #c4a5ff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, sans-serif;
+    }
+
+    a { color: var(--accent); }
+
+    header {
+      padding: 22px 6%;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand {
+      color: var(--text);
+      font-weight: 800;
+      font-size: 20px;
+      text-decoration: none;
+      letter-spacing: -1px;
+    }
+
+    .back {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    main {
+      width: min(850px, 90%);
+      margin: 65px auto;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(38px, 8vw, 62px);
+      letter-spacing: -3px;
+      margin: 12px 0;
+    }
+
+    .intro {
+      color: var(--muted);
+      line-height: 1.7;
+      max-width: 600px;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 35px 0;
+    }
+
+    select {
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--line);
+      padding: 12px 14px;
+      border-radius: 10px;
+      font: inherit;
+    }
+
+    .timeline {
+      border-left: 1px solid var(--line);
+      margin-left: 9px;
+      padding-left: 28px;
+    }
+
+    .entry {
+      position: relative;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 22px;
+      margin-bottom: 22px;
+    }
+
+    .entry::before {
+      content: "";
+      position: absolute;
+      left: -35px;
+      top: 25px;
+      width: 12px;
+      height: 12px;
+      background: var(--accent);
+      border-radius: 50%;
+      box-shadow: 0 0 0 5px var(--bg);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 12px;
+    }
+
+    .tag {
+      background: var(--panel2);
+      border: 1px solid var(--line);
+      padding: 5px 9px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      font-weight: 700;
+      letter-spacing: .5px;
+    }
+
+    .version { color: var(--accent); }
+
+    h2 {
+      font-size: 21px;
+      margin: 0 0 10px;
+    }
+
+    .description {
+      color: #c3c0ca;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    details { margin-top: 17px; }
+
+    summary {
+      color: var(--accent);
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    details ul {
+      color: var(--muted);
+      line-height: 1.8;
+      padding-left: 20px;
+    }
+
+    .empty {
+      color: var(--muted);
+      padding: 30px;
+      background: var(--panel);
+      border-radius: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 35px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+    }
+
+    @media (max-width: 550px) {
+      header { padding: 18px 5%; }
+      main { margin: 42px auto; }
+      .entry { padding: 17px; }
+      .timeline { padding-left: 22px; }
+      .entry::before { left: -29px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">rabbit hole</a>
+    <a class="back" href="index.html">← Back to Discover</a>
+  </header>
+
+  <main>
+    <div class="eyebrow">The project's history</div>
+    <h1>Changelog.</h1>
+    <p class="intro">
+      Every idea, improvement, experiment, and milestone.
+      Follow Rabbit Hole from its earliest beginnings to its future releases.
+    </p>
+
+    <div class="controls">
+      <select id="stageFilter" aria-label="Filter by development stage">
+        <option value="all">All stages</option>
+        <option value="pre-dev">Pre-development</option>
+        <option value="planning">Planning</option>
+        <option value="prototype">Prototype</option>
+        <option value="alpha">Alpha</option>
+        <option value="beta">Beta</option>
+        <option value="release">Release</option>
+      </select>
+
+      <select id="typeFilter" aria-label="Filter by change type">
+        <option value="all">All changes</option>
+        <option value="milestone">Milestones</option>
+        <option value="added">Added</option>
+        <option value="changed">Changed</option>
+        <option value="fixed">Fixed</option>
+        <option value="removed">Removed</option>
+      </select>
+
+      <select id="sortOrder" aria-label="Sort changelog">
+        <option value="newest">Newest first</option>
+        <option value="oldest">Oldest first</option>
+      </select>
+    </div>
+
+    <div id="timeline" class="timeline">
+      <p class="empty">Loading the project history...</p>
+    </div>
+  </main>
+
+  <footer>
+    rabbit hole · Every step matters.
+  </footer>
+
+  <script>
+    const timeline = document.getElementById("timeline");
+    const stageFilter = document.getElementById("stageFilter");
+    const typeFilter = document.getElementById("typeFilter");
+    const sortOrder = document.getElementById("sortOrder");
+
+    let entries = [];
+
+    function escapeHTML(value) {
+      return String(value ?? "").replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;"
+      })[char]);
+    }
+
+    function render() {
+      const stage = stageFilter.value;
+      const type = typeFilter.value;
+
+      let filtered = entries.filter(entry =>
+        (stage === "all" || entry.stage === stage) &&
+        (type === "all" || entry.type === type)
+      );
+
+      filtered.sort((a, b) => {
+        const dateA = a.date || "0000-00-00";
+        const dateB = b.date || "0000-00-00";
+
+        return sortOrder.value === "newest"
+          ? dateB.localeCompare(dateA)
+          : dateA.localeCompare(dateB);
+      });
+
+      if (!filtered.length) {
+        timeline.innerHTML =
+          '<p class="empty">No updates match these filters.</p>';
+        return;
+      }
+
+      timeline.innerHTML = filtered.map(entry => {
+        const details = Array.isArray(entry.details)
+          ? entry.details
+          : [];
+
+        return `
+          <article class="entry">
+            <div class="meta">
+              <span class="version">${escapeHTML(entry.version)}</span>
+              <span class="tag">${escapeHTML(entry.stage)}</span>
+              <span class="tag">${escapeHTML(entry.type)}</span>
+              <span>${escapeHTML(entry.date_label || entry.date || "")}</span>
+            </div>
+
+            <h2>${escapeHTML(entry.title)}</h2>
+            <p class="description">${escapeHTML(entry.description)}</p>
+
+            ${details.length ? `
+              <details>
+                <summary>More details</summary>
+                <ul>
+                  ${details.map(item =>
+                    `<li>${escapeHTML(item)}</li>`
+                  ).join("")}
+                </ul>
+              </details>
+            ` : ""}
+          </article>
+        `;
+      }).join("");
+    }
+
+    async function loadChangelog() {
+      try {
+        const response = await fetch(
+          "data/changelog.json?t=" + Date.now()
+        );
+
+        if (!response.ok) throw new Error("Could not load changelog");
+
+        const data = await response.json();
+        entries = Array.isArray(data.history) ? data.history : [];
+        render();
+      } catch (error) {
+        timeline.innerHTML =
+          '<p class="empty">Could not load the changelog. Please try again later.</p>';
+      }
+    }
+
+    stageFilter.addEventListener("change", render);
+    typeFilter.addEventListener("change", render);
+    sortOrder.addEventListener("change", render);
+
+    loadChangelog();
+  </script>
+</body>
+</html>
