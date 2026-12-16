@@ -1,0 +1,54 @@
+
+{
+  "project": "Rabbit Hole",
+  "history": [
+    {
+      "id": "predev-001",
+      "version": "PRE-DEV",
+      "date": null,
+      "date_label": "Original concept — exact date not recorded",
+      "stage": "pre-dev",
+      "type": "milestone",
+      "title": "The Rabbit Hole concept",
+      "description": "The original idea for a discovery app centered on daily topics, interesting information, and the ability to explore subjects more deeply.",
+      "details": [
+        "Planned a personalized discovery experience.",
+        "Introduced the Rabbit Hole button for exploring topics further.",
+        "Planned saved discoveries and different personalization levels.",
+        "Explored news, facts, quizzes, checklists, and mini-games."
+      ]
+    },
+    {
+      "id": "prototype-001",
+      "version": "0.0.1",
+      "date": "2026-12-14",
+      "date_label": "December 14, 2026",
+      "stage": "prototype",
+      "type": "added",
+      "title": "First working news collector",
+      "description": "Created the first automated news collection system using RSS feeds and GitHub Actions.",
+      "details": [
+        "Added scripts/update_news.py.",
+        "Added the automated update-news workflow.",
+        "Collected stories from seven RSS feed endpoints.",
+        "Saved 39 unique articles in data/news.json during the first successful run."
+      ]
+    },
+    {
+      "id": "prototype-002",
+      "version": "0.0.2",
+      "date": "2026-12-15",
+      "date_label": "December 15, 2026",
+      "stage": "prototype",
+      "type": "added",
+      "title": "Changelog system planned",
+      "description": "Established a permanent development history so Rabbit Hole's progress can be tracked from its earliest ideas through release.",
+      "details": [
+        "Created a dedicated changelog page.",
+        "Planned permanent, chronological update records.",
+        "Established development stages and version history.",
+        "Planned filters for stages and change types."
+      ]
+    }
+  ]
+}
