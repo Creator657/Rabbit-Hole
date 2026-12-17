@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T05:29:57.386136+00:00",
-  "story_count": 48,
+  "generated_at": "2026-12-17T12:46:31.018028+00:00",
+  "story_count": 44,
   "stories": [
     {
       "id": "30c1d7d0e5f15967",
@@ -22,7 +22,18 @@
       "published_at": "2026-12-16T12:38:32+00:00",
       "image_url": "",
       "topic": "science",
-      "editorial_score": 22
+      "editorial_score": 20
+    },
+    {
+      "id": "d71e4363dd764ebb",
+      "title": "Congress looks set to overturn Trump’s veto on more Epstein disclosures | First Thing",
+      "summary": "Two-thirds majority in House and Senate would pass bill without Trump’s signature. Plus, a stunning interactive look at spectacular new Nasa images Good morning. Congress is likely to override Donald Trump’s last minute veto of a bill that would have accelerated the release of additional files related to the late convicted sex offender Jeffrey Epstein. Trump called the bill “unconstitutional”, and complained that it was “old, yesterday’s news”. The US president also said he’d been “fully exonerated, and was never even a subject of the Epstein investigation”. Robert Garcia, a Democratic member of the House committee on oversight and government reform, described the veto as “shameful”, while T",
+      "source_name": "The Guardian: World",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/17/first-thing-congress-looks-set-to-overturn-trumps-veto-on-more-epstein-disclosures",
+      "published_at": "2026-12-17T12:06:02+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=32883fb1036903d22e80a238d98658c8",
+      "topic": "science",
+      "editorial_score": 19
     },
     {
       "id": "bf20b071de76d975",
@@ -80,17 +91,6 @@
       "editorial_score": 16
     },
     {
-      "id": "22d3775ec5201e15",
-      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-      "summary": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.",
-      "source_name": "ScienceDaily",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-      "published_at": "2026-12-16T11:12:40+00:00",
-      "image_url": "",
-      "topic": "science",
-      "editorial_score": 14
-    },
-    {
       "id": "ccf8c844d370046a",
       "title": "Astronomers discover the first known “disappearing planet”",
       "summary": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
@@ -113,6 +113,17 @@
       "editorial_score": 14
     },
     {
+      "id": "a7196ac01eebb18a",
+      "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+      "summary": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts. Less than two years after a fourth planet-wide event stressed and killed corals around the world, there are signs ocean temperatures are again putting corals under threat. Continue reading...",
+      "source_name": "The Guardian: World",
+      "source_url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+      "published_at": "2026-12-17T06:45:48+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/c66385dcfc392b2cd5c2f22ab5d4cb699d498005/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=609e6f459c3eff49397a658cad187958",
+      "topic": "science",
+      "editorial_score": 13
+    },
+    {
       "id": "3927149c5f3fecca",
       "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
       "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]",
@@ -124,57 +135,24 @@
       "editorial_score": 13
     },
     {
-      "id": "b9a9e3ffd653c0a1",
-      "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
-      "summary": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named “penis worms” by early taxonomists because of their unmistakable appearance. Now the aesthetically challenged worms are helping to redraw the tree of life, revealing new secrets within 500m years of evolution. The first complete chromosome-level sequencing of genomes of two priapulid species – originally named by the Swedish biologist Carl Linnaeus after the Greek god of fertility – has revealed remarkable continuity in the worms’ evolution. Continue reading...",
+      "id": "4c9cef759bb100a1",
+      "title": "John Prescott was given emergency powers to authorise nuclear strikes, files reveal",
+      "summary": "Documents released by the National Archives show Tony Blair nominated three ministers to act should he be incapacitated John Prescott was one of three cabinet ministers under Tony Blair given the authority to launch Britain’s nuclear deterrent should the prime minister be incapacitated, newly released files show. The former deputy prime minister, whose hair-trigger temper earned him the sobriquet “Two Jabs” when he famously punched a protester, was named as one of the three “nuclear deputies”. Continue reading...",
       "source_name": "The Guardian: World",
-      "source_url": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
-      "published_at": "2026-12-16T19:11:48+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/cb94d8ccfa69b9aef6573f2e8da0888a243f3669/70_0_1396_1117/master/1396.jpg?width=140&quality=85&auto=format&fit=max&s=503247bb0900968d669bc963df510e46",
-      "topic": "science",
-      "editorial_score": 13
-    },
-    {
-      "id": "4a5154b8ea576345",
-      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-      "summary": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their ink: lead. The Herculaneum scrolls were transformed into brittle, carbonized objects by the intense volcanic heat, making many impossible to physically open without destroying them.",
-      "source_name": "ScienceDaily",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-      "published_at": "2026-12-16T12:15:43+00:00",
-      "image_url": "",
-      "topic": "technology",
-      "editorial_score": 13
-    },
-    {
-      "id": "ba93c5b4df15a327",
-      "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
-      "summary": "Australian Bureau of Statistics figures offer hope labour market has stabilised heading into the new year Get our breaking news email , free app or daily news podcast The unemployment rate has dropped to 4.8% in November from 4.9%, reversing a recent run of job losses and offering some hope that the labour market has stabilised heading into the new year. The number of employed Australians climbed by 17,900 people in the month, after two consecutive declines and amid a series of high-profile layoffs by major Australian companies. Continue reading...",
-      "source_name": "The Guardian: World",
-      "source_url": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
-      "published_at": "2026-12-17T04:29:22+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/8362169840454dd049e32c64643f29748c51910b/462_0_4623_3698/master/4623.jpg?width=140&quality=85&auto=format&fit=max&s=b91d6bafba5609a709d71a0252f609c9",
+      "source_url": "https://www.theguardian.com/politics/2026/dec/17/john-prescott-nuclear-weapons-tony-blair-national-archives",
+      "published_at": "2026-12-17T12:00:39+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/c22c0a26d97f30de78cd41309d62484ae93c0a4f/8_0_1584_1267/master/1584.jpg?width=140&quality=85&auto=format&fit=max&s=e801169ffc056c88d4761b8f214e019d",
       "topic": "technology",
       "editorial_score": 11
     },
     {
-      "id": "3f85a719e84b693b",
-      "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
-      "summary": "Amanda Bardwell says it will take weeks to restore systems after cyber-attacks LIVE: Australia cyber-attack –latest news and updates Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Woolworths has shed more than $7bn in market value after cyber-attacks compromised millions of customer records and crippled its internal systems, forcing online shopping offline until 2027 and leaving shelves bare. The operational upheaval at Australia’s biggest supermarket chain has been the most disruptive in a sweeping wave of AI-enhanced cyber-attacks that",
+      "id": "6950c301013f4a4a",
+      "title": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
+      "summary": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service. The worker co-op is to be called Acore, a reference to the union’s name, Apple Coalition of Organized Retail Employees, and is expected to open in early 2027 in the Hampden community of Baltimore, though Apple workers are planning on launching workshops throughout the community before a formal opening. Continue reading...",
       "source_name": "The Guardian: World",
-      "source_url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-      "published_at": "2026-12-17T03:12:57+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/8c254adf3f2a476bb71ff22e0713a905a3458aa0/824_0_5713_4570/master/5713.jpg?width=140&quality=85&auto=format&fit=max&s=926d390a77ff0753efb920f99e48ea77",
-      "topic": "technology",
-      "editorial_score": 11
-    },
-    {
-      "id": "8a03f86168ca3cc7",
-      "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-      "summary": "This live blog is now closed. Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book. The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case. Continue reading...",
-      "source_name": "The Guardian: World",
-      "source_url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-      "published_at": "2026-12-17T02:49:36+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=140&quality=85&auto=format&fit=max&s=7dca20b90666623014f52b101aa73ebb",
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+      "published_at": "2026-12-17T12:00:38+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/814b236505dc3fdbf27cbdb13dbc3a56978467e4/472_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=872d3ffc931b12de99dc43ca804ac91b",
       "topic": "technology",
       "editorial_score": 11
     },
@@ -186,39 +164,6 @@
       "source_url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T00:59:09+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg",
-      "topic": "technology",
-      "editorial_score": 11
-    },
-    {
-      "id": "273056dde9f61344",
-      "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
-      "summary": "Two leaders first spoke in December 1999 when concerns over civilian victims of Russia’s war in Chechnya were growing Tony Blair wished to “create a firm basis for doing business” with Vladimir Putin despite international concerns over civilian casualties in Russia’s war against Chechnya at the time, newly released files show. The two men first spoke on the telephone in December 1999, four months after Putin, then a relative unknown, was appointed prime minister, and shortly before he became acting president of the Russian Federation upon Boris Yeltsin’s surprise New Year’s Eve resignation. Continue reading...",
-      "source_name": "The Guardian: World",
-      "source_url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
-      "published_at": "2026-12-17T00:01:58+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/c30dc03a1639368d0f7cc95f3e993e9eab162396/99_0_1591_1273/master/1591.jpg?width=140&quality=85&auto=format&fit=max&s=21e448cc3d56b7938dbe6fb11e1198cf",
-      "topic": "technology",
-      "editorial_score": 11
-    },
-    {
-      "id": "ee079258668d2c00",
-      "title": "Banksy confirms new mural on Newport vape shop is his work",
-      "summary": "Artwork depicting a yellow hot air balloon crashing into two electricity pylons was first spotted in November The street artist Banksy has confirmed that a mural depicting a yellow hot air balloon with a large smiley face crashing into two electricity pylons is his work. The mural was painted on the exterior of Power Up, a mobile phone and vape shop on Skinner Street in Newport, and was first spotted on 20 November. Continue reading...",
-      "source_name": "The Guardian: World",
-      "source_url": "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work",
-      "published_at": "2026-12-16T22:49:24+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/10cfe3230f39dd103daa3cfbac386dffb9816cb8/576_0_5639_4510/master/5639.jpg?width=140&quality=85&auto=format&fit=max&s=3afa502ba71483745f4080d664d619fb",
-      "topic": "technology",
-      "editorial_score": 11
-    },
-    {
-      "id": "eb1bb2ceb1f4ed38",
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T21:15:58+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
       "topic": "technology",
       "editorial_score": 11
     },
@@ -240,42 +185,20 @@
       "source_name": "BBC News",
       "source_url": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T19:41:08+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4112/live/7958fb70-f984-11f1-8ec8-a5714a53bc30.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1473/live/fb133b60-fa08-11f1-83aa-1be806eb3ef7.jpg",
       "topic": "world",
       "editorial_score": 11
     },
     {
-      "id": "35acb8bb0659e3c8",
-      "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
-      "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
-      "published_at": "2026-12-16T16:45:02+00:00",
+      "id": "4a5154b8ea576345",
+      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+      "summary": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their ink: lead. The Herculaneum scrolls were transformed into brittle, carbonized objects by the intense volcanic heat, making many impossible to physically open without destroying them.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+      "published_at": "2026-12-16T12:15:43+00:00",
       "image_url": "",
-      "topic": "world",
-      "editorial_score": 11
-    },
-    {
-      "id": "7f8f1a5b55092088",
-      "title": "​The environmental impact of the proposed datacentre boom is fuelling a fierce backlash",
-      "summary": "​Governments and tech companies are pushing for record expansion but people are demanding to have a say when the social and environmental costs are so high • Don’t get This Is Europe delivered to your inbox? Sign up here Few things have tested my patience this year quite like Marie. For days, I had rung a building management company to fix the broken heater in my bedroom but failed to get past “Marie, the AI-assistant”. In the rapid patter of an overly agreeable gen Z person, the chatbot falsely told me all employees were in calls, misspelled my name three times when taking my email address (“You’re right, A-J-I-T, Agit”), and refused to connect me with a human being. I am not the first to f",
-      "source_name": "The Guardian: World",
-      "source_url": "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
-      "published_at": "2026-12-16T15:25:41+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/2e6cebbdc93edfcd04f7445de550e1e428c6cb16/511_0_4893_3913/master/4893.jpg?width=140&quality=85&auto=format&fit=max&s=b79a17d02b2b9823e489a8a73b85d203",
       "topic": "technology",
       "editorial_score": 11
-    },
-    {
-      "id": "8b0f2a469e7db94b",
-      "title": "Robert Pattinson will be 'a rock star James Bond', director says",
-      "summary": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\".",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T01:07:04+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5d8/live/96b01b40-e7fa-11f1-a094-5fdc692f3e33.jpg",
-      "topic": "technology",
-      "editorial_score": 9
     },
     {
       "id": "1b8b5752478dc230",
@@ -289,47 +212,157 @@
       "editorial_score": 9
     },
     {
-      "id": "ec6d969d20270040",
-      "title": "Rapper Doechii blames record label in lawsuit over Somebody That I Used to Know sample",
-      "summary": "Doechii and her record label blame Capitol Records for not paying Gotye for the use of his song in her viral hit Anxiety.",
+      "id": "e1940ecfbd16be87",
+      "title": "Morocco appoints first ambassador to Israel to deepen ties",
+      "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said the Israeli prime minister, ⁠Gadi Eisenkot, who took office on Thursday and is himself the ​son of Moroccan Jewish ‌immigrants. Continue reading...",
+      "source_name": "The Guardian: World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+      "published_at": "2026-12-14T22:54:23+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/c278db3fac13f8e6ff9f0460a8bee23c1564c5e0/531_0_4764_3814/master/4764.jpg?width=140&quality=85&auto=format&fit=max&s=d1a916872776cdd7c7671b44f25580e4",
+      "topic": "technology",
+      "editorial_score": 9
+    },
+    {
+      "id": "0f5e07fa822a02f8",
+      "title": "Killer who kept woman's body in freezer jailed for at least 35 years",
+      "summary": "George Gordon killed Delia McInerney days before she was due to move to Portugal to start a new life.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T02:36:51+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3544/live/adf83ed0-f985-11f1-8ec8-a5714a53bc30.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3vg2x87ly7po?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T12:34:02+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/588a/live/1fd48d60-f87d-11f1-8195-9b194497d3ab.jpg",
+      "topic": "technology",
+      "editorial_score": 8
+    },
+    {
+      "id": "eb38ff5dabed82af",
+      "title": "Trump faces congressional showdown as House moves to override veto on Epstein bill – US politics live",
+      "summary": "The US president vetoed the bill minutes before it was set to pass into law Sign up for the Breaking News US email to get newsletter alerts in your inbox in Washington Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faces a combative Senate hearing on Thursday over how China gained access to advanced artificial intelligence (AI) chips and whether he made policy decisions that benefited his own family. Continue reading...",
+      "source_name": "The Guardian: World",
+      "source_url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "published_at": "2026-12-17T12:29:28+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/d4edba91b59b9fa4e78c5122456a1f85410591c0/723_0_6611_5289/master/6611.jpg?width=140&quality=85&auto=format&fit=max&s=e563fd5deaaad367549a5b7f5a9359de",
+      "topic": "technology",
+      "editorial_score": 8
+    },
+    {
+      "id": "1d62149ad2ce4da3",
+      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+      "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T12:13:04+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+      "topic": "world",
+      "editorial_score": 8
+    },
+    {
+      "id": "f82213171c15ec6a",
+      "title": "Senate of the nations to replace House of Lords under Burnham’s 10-year plan",
+      "summary": "PM plans to replace unelected peers by 2030 with chamber of national and regional representatives voted for in general elections • UK politics live – latest updates Andy Burnham has pledged to replace the House of Lords with a senate of the nations and regions by 2030, as he gears up for a showdown with Britain’s unelected peers. In one of the most radical proposals laid out in his 10-year plan for Britain, the prime minister said he would “waste no time” in replacing the Lords with a new second chamber which would be drawn from votes at the next general election. Continue reading...",
+      "source_name": "The Guardian: World",
+      "source_url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan",
+      "published_at": "2026-12-17T12:09:15+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/720b8a21ab175ed60c1d310d8a140822753efd37/605_93_2591_2073/master/2591.jpg?width=140&quality=85&auto=format&fit=max&s=ec6beb66e8bb551a8fb69666a469955c",
+      "topic": "technology",
+      "editorial_score": 8
+    },
+    {
+      "id": "6ec757d968d11c9d",
+      "title": "Bank of England leaves interest rates on hold at 4%",
+      "summary": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy Business live – latest updates The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK economy as households brace for a winter rise in energy bills fuelled by the conflict in the Middle East. In a decision wrongfooting City predictions for a rise in borrowing costs, the Bank’s monetary policy committee (MPC) voted by a majority to keep the base rate unchanged at 4%. Continue reading...",
+      "source_name": "The Guardian: World",
+      "source_url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+      "published_at": "2026-12-17T12:00:49+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/aa200c01fe952f79c219cafd9b1c79cfde58ce2b/143_252_6183_4950/master/6183.jpg?width=140&quality=85&auto=format&fit=max&s=a29f635f35dac47f69959dce5da099c8",
+      "topic": "world",
+      "editorial_score": 8
+    },
+    {
+      "id": "69e9622e039f1eb5",
+      "title": "How to stop trying to fix yourself and unlock contentment",
+      "summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
+      "source_name": "NPR",
+      "source_url": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+      "published_at": "2026-12-17T12:00:00+00:00",
+      "image_url": "",
+      "topic": "world",
+      "editorial_score": 8
+    },
+    {
+      "id": "e6cfad19a409f75e",
+      "title": "Ferrari want 'confident humility' from new team boss",
+      "summary": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T11:55:07+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25b2/live/cf8ce6c0-fa0e-11f1-9bd3-41cc38a77406.jpg",
+      "topic": "world",
+      "editorial_score": 8
+    },
+    {
+      "id": "7b1f086d624076a1",
+      "title": "Google is limiting Search results for users who aren’t signed in",
+      "summary": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more. The restrictions are seemingly based on […]",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "published_at": "2026-12-17T11:26:21+00:00",
+      "image_url": "",
+      "topic": "technology",
+      "editorial_score": 8
+    },
+    {
+      "id": "dc7b55ac88bc837c",
+      "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
+      "summary": "The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T10:52:03+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6e2/live/a38c45f0-f9fc-11f1-8fa1-a54610e984de.jpg",
+      "topic": "world",
+      "editorial_score": 8
+    },
+    {
+      "id": "c80e1d0b7b66f8e9",
+      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+      "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20 senators present at the verdict voted against Duterte, whom prosecutors accused of having clear discrepancies in her financial records and asset declarations. Continue reading...",
+      "source_name": "The Guardian: World",
+      "source_url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+      "published_at": "2026-12-17T10:38:15+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/e3bb48988f9abd919ff2ba6e2c7926319236c979/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=464ce98e0bdd2128264ff315987480fc",
+      "topic": "technology",
+      "editorial_score": 8
+    },
+    {
+      "id": "bec78c7b230cbf55",
+      "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+      "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+      "source_name": "NPR",
+      "source_url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "image_url": "",
+      "topic": "world",
+      "editorial_score": 8
+    },
+    {
+      "id": "38a3576f51f4f9fb",
+      "title": "Morning news brief",
+      "summary": "U.S. Commerce Secretary Howard Lutnick to testify before Senate, Trump vetoes bill designed to release more Epstein files, SCOTUS to hear appeal on E. Jean Carroll's case.",
+      "source_name": "NPR",
+      "source_url": "https://www.npr.org/2026/12/17/nx-s1-6075971/morning-news-brief",
+      "published_at": "2026-12-17T09:19:04+00:00",
+      "image_url": "",
       "topic": "world",
       "editorial_score": 8
     },
     {
       "id": "28b4e425902e12fa",
-      "title": "UK to have warmest year ever in 2026, Met Office says",
+      "title": "2026 will end up as UK's warmest year on record, Met Office says",
       "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
       "source_name": "BBC News",
       "source_url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T00:51:09+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddd2/live/bed283f0-f985-11f1-b462-6bbda1ac84cb.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6345/live/3c05d070-f9ef-11f1-857b-116d6e26972c.jpg",
       "topic": "world",
-      "editorial_score": 8
-    },
-    {
-      "id": "27cbedf2daddb9f2",
-      "title": "National Park Service announces visitors can now carry firearms in public federal buildings",
-      "summary": "Rule change is a further expansion of gun rights across national park system and in general under Trump administration Visitors to US national parks are now allowed to carry firearms inside publicly accessible areas of federal buildings such as visitor centers, the National Park Service announced on Wednesday. The policy change, effective immediately, marks a further expansion of gun rights across the national park system. It follows a legal opinion issued earlier this year by the US Department of Justice’s office of legal counsel. Continue reading...",
-      "source_name": "The Guardian: World",
-      "source_url": "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms",
-      "published_at": "2026-12-16T23:20:51+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/655f4c4d239190eecaae2e331f12f6281161040d/600_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=3108bc6746c3e9d61c013ceb354a1fdb",
-      "topic": "culture",
-      "editorial_score": 8
-    },
-    {
-      "id": "1cc6b8a7e0722bb4",
-      "title": "New BBC licence fee plan for every household set out by culture secretary",
-      "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T21:27:42+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
-      "topic": "culture",
       "editorial_score": 8
     },
     {
@@ -344,39 +377,6 @@
       "editorial_score": 8
     },
     {
-      "id": "f90a88d63727c5f6",
-      "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-      "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
-      "published_at": "2026-12-16T18:37:36+00:00",
-      "image_url": "",
-      "topic": "culture",
-      "editorial_score": 8
-    },
-    {
-      "id": "768eb8388b35a67a",
-      "title": "After slow revolution, England run the Bullring",
-      "summary": "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T17:30:54+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c104/live/38b25cf0-f971-11f1-bfa6-13e94cc62d08.jpg",
-      "topic": "culture",
-      "editorial_score": 8
-    },
-    {
-      "id": "174247e13683c806",
-      "title": "How much money will the BBC get from the new licence fee?",
-      "summary": "BBC Verify looks at how the government's proposed new system to fund the BBC, will impact the BBC’s income.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/videos/cv62pypr4wryo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T17:30:17+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d02/live/3404f6f0-f970-11f1-a177-cdd300155b36.jpg",
-      "topic": "world",
-      "editorial_score": 8
-    },
-    {
       "id": "583447fad19b6025",
       "title": "When are roads busiest and have I missed the last post - your essential guide to Christmas",
       "summary": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
@@ -384,28 +384,6 @@
       "source_url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-16T17:10:05+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c66/live/1c555c60-f485-11f1-aca7-67635249aad1.jpg",
-      "topic": "world",
-      "editorial_score": 8
-    },
-    {
-      "id": "6f1d25a2bf0466e0",
-      "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
-      "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
-      "source_name": "NPR",
-      "source_url": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-      "published_at": "2026-12-16T16:32:04+00:00",
-      "image_url": "",
-      "topic": "culture",
-      "editorial_score": 8
-    },
-    {
-      "id": "8c4b9caa64899bec",
-      "title": "Messy politics of funding the BBC far from over",
-      "summary": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T16:01:41+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81fe/live/2b2a8f10-f92d-11f1-8195-9b194497d3ab.jpg",
       "topic": "world",
       "editorial_score": 8
     },
@@ -421,35 +399,46 @@
       "editorial_score": 8
     },
     {
-      "id": "dbb604a3f3ef3f30",
-      "title": "Banksy reveals he's behind smiley yellow balloon artwork in Wales",
-      "summary": "The artwork, which Banksy has named \"the office party\", has appeared in Skinner Street in Newport.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-16T15:33:19+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d13b/live/50361540-f969-11f1-8195-9b194497d3ab.jpg",
+      "id": "e7e48a37096a7677",
+      "title": "House of Lords to be replaced by an elected senate, Burnham tells MPs as he sets out his 10-year plan – UK politics live",
+      "summary": "Prime minister addresses Commons on his 10-year plan and says an elected senate of the nations and regions will replace the upper chamber Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker for a decade, she says. For me, social care is so much more than a job. It’s about compassion, dignity, making sure everyone has a voice. I was particularly moved when the prime minister spoke about his late father experience with dementia because behind every person we care for is a lifetime of experience, relationships and achievements. The people we support have been doctors, nurses, teachers, parents an",
+      "source_name": "The Guardian: World",
+      "source_url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+      "published_at": "2026-12-17T12:29:09+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/3cc10d36cb0f2de2caf517ce40d6bc6d4c89413e/491_0_3338_2671/master/3338.jpg?width=140&quality=85&auto=format&fit=max&s=a0ab270ba3d23ce812bd13e8539e126a",
       "topic": "culture",
-      "editorial_score": 8
+      "editorial_score": 5
     },
     {
-      "id": "1d62149ad2ce4da3",
-      "title": "Trump vetoes Epstein files bill minutes before deadline",
-      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "id": "9f187a7bb70b3a67",
+      "title": "Man sentenced for celebrant attack at son's funeral",
+      "summary": "Gye Worthy was given a 24-month community order at Teesside Magistrates' Court.",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T05:07:15+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/c63dgg42vll2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T12:22:08+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6718/live/fc4d1090-e1c2-11f1-99b6-a35a62fa4264.jpg",
       "topic": "world",
       "editorial_score": 5
     },
     {
-      "id": "26c198d2b25344c0",
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "id": "cda62cbeab304a41",
+      "title": "Avengers director tells fans to 'form your own opinions' following poor reviews",
+      "summary": "Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a \"safe movie\".",
       "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T04:43:02+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T12:17:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e5f/live/ec92b600-fa0e-11f1-857b-116d6e26972c.jpg",
+      "topic": "culture",
+      "editorial_score": 5
+    },
+    {
+      "id": "1422d5a7ff15202f",
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-17T12:02:26+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
       "topic": "culture",
       "editorial_score": 5
     },
@@ -460,30 +449,8 @@
       "source_name": "BBC News",
       "source_url": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-17T03:09:13+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11d7/live/aeba95e0-f9b0-11f1-83aa-1be806eb3ef7.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d82/live/2ac0ae00-fa0f-11f1-83aa-1be806eb3ef7.jpg",
       "topic": "culture",
-      "editorial_score": 5
-    },
-    {
-      "id": "7c572fa43ac9bb7a",
-      "title": "Trump administration change allows guns inside US national parks facilities",
-      "summary": "Visitors still cannot use or discharge a firearm in a national park unless specifically authorised by law.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T02:20:44+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ace/live/8b170250-f9af-11f1-901a-adff8d55193b.jpg",
-      "topic": "world",
-      "editorial_score": 5
-    },
-    {
-      "id": "196d926af7a05a70",
-      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T02:00:49+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd8/live/f978a480-c2ad-11f1-bb9a-fd58761e0615.jpg",
-      "topic": "world",
       "editorial_score": 5
     },
     {
@@ -498,37 +465,26 @@
       "editorial_score": 5
     },
     {
-      "id": "1422d5a7ff15202f",
-      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-17T00:10:30+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
+      "id": "6e1432cd12c232a4",
+      "title": "One of the biggest assumptions about dark matter may be wrong",
+      "summary": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues in the search for the universe’s elusive missing matter.",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+      "published_at": "2026-12-15T04:26:28+00:00",
+      "image_url": "",
       "topic": "culture",
-      "editorial_score": 5
+      "editorial_score": 3
     },
     {
-      "id": "7a5455c26033479b",
-      "title": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
-      "summary": "Proposed changes set out ‘principled and humane response’ to miscarriages of justice including removal of caps on payments People who have been wrongfully convicted should no longer have to prove their innocence to get compensation, the Law Commission is urging. Currently, people who have had their conviction overturned have to prove beyond reasonable doubt that they did not commit an offence. Continue reading...",
+      "id": "bc0b1e489d42190d",
+      "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
+      "summary": "Authorities in Tamil Nadu say male tiger that broke out of zoo enclosure fled into thick forest after dodging pursuers A tiger that escaped from an Indian zoo has dodged pursuers even after being hit by a tranquilliser dart, as officials intensified a search operation that has gripped the nation. It has been almost a week since the 12-year-old male tiger known as T37 broke out of its enclosure at Arignar Anna zoological park, in Tamil Nadu state in southern India. Continue reading...",
       "source_name": "The Guardian: World",
-      "source_url": "https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission",
-      "published_at": "2026-12-17T00:01:58+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/00c1de4ba03f6807582e6a7932fadc08aaf73c71/704_0_6662_5331/master/6662.jpg?width=140&quality=85&auto=format&fit=max&s=56d1921851173799d86cc3bc1eb07852",
-      "topic": "world",
-      "editorial_score": 5
-    },
-    {
-      "id": "a5cfa71c11135089",
-      "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
-      "summary": "Killing of San Francisco paraeducator by off-duty federal officer has sparked widespread scrutiny and vigils The family of the San Francisco educator killed by an off-duty US Customs and Border Protection (CBP) agent has released a statement saying she struggled with “psychological challenges” and that the agent should have “de-escalated” the conflict that led to her death. Olivia Kim Quinn, a paraeducator at a local high school and mother of two, was fatally shot by the agent on Friday night. The killing has sparked widespread scrutiny and vigils, and on Tuesday, the San Francisco police department released footage of the events preceding the shooting. Continue reading...",
-      "source_name": "The Guardian: World",
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
-      "published_at": "2026-12-16T23:44:59+00:00",
-      "image_url": "https://i.guim.co.uk/img/media/6b16082d20375ccd4d4f61c70768cab05d9691fd/484_0_4501_3602/master/4501.jpg?width=140&quality=85&auto=format&fit=max&s=603e766bdee6d3da7bfbe5b91303da39",
+      "source_url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+      "published_at": "2026-12-11T08:36:51+00:00",
+      "image_url": "https://i.guim.co.uk/img/media/3a78ff6978665b6b387517cd0941dce782365d3c/68_0_6000_4800/master/6000.jpg?width=140&quality=85&auto=format&fit=max&s=559c405d87c5a49cfa8bb214888f5bfd",
       "topic": "culture",
-      "editorial_score": 5
+      "editorial_score": 1
     }
   ]
 }
