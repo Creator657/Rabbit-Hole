@@ -1,140 +1,220 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101014">
-  <meta name="description" content="A little curiosity goes a long way. Discover something new every day with Rabbit Hole.">
+  <meta name="theme-color" content="#fffaf0">
+  <meta name="description" content="News and facts from over 125+ sources. Follow your curiosity down the rabbit hole.">
+
   <title>Rabbit Hole — Follow Your Curiosity</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/app.js" defer></script>
 </head>
+
 <body>
   <header class="topbar">
-    <a class="brand" href="./" aria-label="Rabbit Hole home">
-      <span class="brand-icon">◉</span>
-      <span>rabbit<span class="brand-light">hole</span></span>
+    <a class="brand" href="#" id="home-button">
+      rabbit<span class="brand-light">hole</span>
+      <span class="brand-mark">✳</span>
     </a>
 
-    <nav class="top-actions" aria-label="Main navigation">
-      <button class="nav-button active" id="home-button">Discover</button>
+    <nav class="main-nav">
+      <button class="nav-button active" id="discover-button">Discover</button>
+      <button class="nav-button" id="home-button-secondary">Home</button>
       <button class="nav-button" id="saved-button">
-        Saved <span class="saved-count" id="saved-count">0</span>
+        Saved <span id="saved-count">0</span>
       </button>
-      <button class="settings-button" id="settings-button" aria-label="Settings">
-        ⚙
-      </button>
+      <button class="nav-button" id="settings-button">Settings</button>
     </nav>
   </header>
 
-  <main class="page">
-    <section class="welcome">
-      <div class="eyebrow" id="daily-label">YOUR DAILY DETOUR</div>
-      <h1 id="greeting">Curiosity looks good on you.</h1>
-      <p id="welcome-description">
-        Here's something interesting to get lost in.
-      </p>
-    </section>
-
+  <main>
+    <!-- DISCOVER VIEW -->
     <section id="discover-view">
+
+      <section class="welcome">
+        <div class="welcome-text">
+          <span class="eyebrow" id="daily-label">A NEW DAY, A NEW RABBIT HOLE</span>
+          <h1 id="greeting">Curiosity looks good on you.</h1>
+          <p id="welcome-description">
+            News and facts from over 125+ sources.
+            Follow a thought, find something unexpected, and see where it leads.
+          </p>
+        </div>
+        <div class="welcome-decoration" aria-hidden="true">🐇</div>
+      </section>
+
+      <!-- LIVE COLLECTION STATS -->
+      <section class="stats-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">THE COLLECTION</span>
+            <h2>What's down here?</h2>
+          </div>
+          <span class="update-label" id="last-updated">Waiting for update...</span>
+        </div>
+
+        <div class="stats-grid">
+          <button class="stat-card" data-stat="articles">
+            <span class="stat-icon">📰</span>
+            <strong id="article-count">—</strong>
+            <span>Articles</span>
+          </button>
+
+          <button class="stat-card" data-stat="facts">
+            <span class="stat-icon">💡</span>
+            <strong id="fact-count">—</strong>
+            <span>Facts</span>
+          </button>
+
+          <button class="stat-card" data-stat="sources">
+            <span class="stat-icon">🔎</span>
+            <strong id="source-count">—</strong>
+            <span>Sources</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- TODAY'S FEATURE -->
       <section class="featured-section">
         <div class="section-heading">
-          <span class="eyebrow">TODAY'S RABBIT HOLE</span>
-          <span class="live-indicator">● FRESH FINDS</span>
-        </div>
-        <div id="featured-story">
-          <div class="loading-card">Finding something interesting...</div>
-        </div>
-      </section>
-
-      <section class="feed-section">
-        <div class="feed-heading">
           <div>
-            <div class="eyebrow">KEEP WANDERING</div>
-            <h2>More to discover<span class="accent">.</span></h2>
+            <span class="eyebrow">TODAY'S RABBIT HOLE</span>
+            <h2>A little something to explore</h2>
           </div>
-          <span class="feed-count" id="feed-count"></span>
         </div>
 
-        <div class="story-grid" id="story-feed">
-          <div class="loading-card">Gathering discoveries...</div>
+        <div id="featured-story"></div>
+      </section>
+
+      <!-- CONTINUE EXPLORING -->
+      <section class="trail-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">PICK UP WHERE YOU LEFT OFF</span>
+            <h2>Your rabbit holes</h2>
+          </div>
+        </div>
+
+        <div id="rabbit-hole-trails" class="trail-grid">
+          <p class="section-placeholder">
+            Your discoveries will start connecting here.
+          </p>
         </div>
       </section>
-    </section>
 
-    <section id="saved-view" hidden>
-      <div class="feed-heading saved-heading">
-        <div>
-          <div class="eyebrow">YOUR PERSONAL COLLECTION</div>
-          <h2>Saved discoveries<span class="accent">.</span></h2>
+      <!-- MAIN DISCOVERY FEED -->
+      <section class="feed-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">KEEP WANDERING</span>
+            <h2>More to discover</h2>
+          </div>
+          <span id="feed-count"></span>
         </div>
-        <label class="sort-control">
-          <span>Sort</span>
-          <select id="saved-sort">
-            <option value="saved">Order saved</option>
-            <option value="type">By type</option>
-          </select>
-        </label>
+
+        <div class="story-grid" id="story-feed"></div>
+      </section>
+
+      <!-- UNEXPECTED DISCOVERIES -->
+      <section class="unexpected-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">DOWN THE UNEXPECTED PATH</span>
+            <h2>Something completely different</h2>
+          </div>
+        </div>
+
+        <div id="unexpected-feed" class="story-grid"></div>
+      </section>
+
+    </section>
+
+    <!-- SAVED VIEW -->
+    <section id="saved-view" hidden>
+      <section class="page-heading">
+        <span class="eyebrow">YOUR PERSONAL COLLECTION</span>
+        <h1>Saved discoveries</h1>
+        <p>All the interesting things you decided to keep.</p>
+      </section>
+
+      <div class="saved-controls">
+        <label for="saved-sort">Sort by</label>
+        <select id="saved-sort">
+          <option value="recent">Order saved</option>
+          <option value="type">Type</option>
+        </select>
       </div>
+
       <div class="story-grid" id="saved-feed"></div>
-      <div class="empty-state" id="empty-saved" hidden>
-        <div class="empty-icon">✳</div>
-        <h3>Nothing down here... yet.</h3>
-        <p>Save stories you want to explore later.</p>
-        <button class="primary-button" id="back-to-discover">Find something interesting</button>
+
+      <div id="empty-saved" class="empty-state" hidden>
+        <span>🪹</span>
+        <h2>Nothing in here yet!</h2>
+        <p>Save discoveries you want to come back to.</p>
+        <button class="primary-button" id="back-to-discover">
+          Start exploring
+        </button>
       </div>
     </section>
 
-    <footer class="footer">
-      <span class="brand small-brand">◉ rabbithole</span>
-      <span>A little curiosity goes a long way.</span>
-    </footer>
   </main>
 
-  <dialog id="rabbit-dialog" class="dialog">
-    <div class="dialog-content">
-      <button class="close-button" data-close="rabbit-dialog" aria-label="Close">×</button>
-      <div class="eyebrow">FOLLOW YOUR CURIOSITY</div>
-      <div id="rabbit-content"></div>
-    </div>
+  <footer class="site-footer">
+    <a class="footer-brand" href="#">rabbit<span>hole</span> ✳</a>
+    <p>News and facts from over 125+ sources.</p>
+    <p class="footer-note">There's always another rabbit hole.</p>
+  </footer>
+
+  <!-- DISCOVERY DIALOG -->
+  <dialog id="rabbit-dialog" class="rabbit-dialog">
+    <div id="rabbit-content"></div>
+    <button class="dialog-close" data-close-dialog aria-label="Close">✕</button>
   </dialog>
 
-  <dialog id="settings-dialog" class="dialog">
-    <div class="dialog-content settings-content">
-      <button class="close-button" data-close="settings-dialog" aria-label="Close">×</button>
-      <div class="eyebrow">MAKE IT YOURS</div>
-      <h2>Your experience<span class="accent">.</span></h2>
-      <p class="muted">Choose how Rabbit Hole personalizes your discoveries.</p>
-
-      <div class="preference-list">
-        <label class="preference-option">
-          <input type="radio" name="personalization" value="full">
-          <span>
-            <strong>Full personalization</strong>
-            <small>Use your saved stories and local time to shape recommendations.</small>
-          </span>
-        </label>
-        <label class="preference-option">
-          <input type="radio" name="personalization" value="limited">
-          <span>
-            <strong>Limited personalization</strong>
-            <small>Use saved stories, but don't adapt to the time of day.</small>
-          </span>
-        </label>
-        <label class="preference-option">
-          <input type="radio" name="personalization" value="none">
-          <span>
-            <strong>No personalization</strong>
-            <small>Show the general discovery feed without using your saves to personalize it.</small>
-          </span>
-        </label>
-      </div>
-      <p class="privacy-note">Your preferences and saved stories stay in this browser.</p>
-      <button class="primary-button full-button" id="close-settings">Done</button>
-    </div>
+  <!-- STAT DETAILS DIALOG -->
+  <dialog id="stats-dialog" class="stats-dialog">
+    <div id="stats-content"></div>
+    <button class="dialog-close" data-close-dialog aria-label="Close">✕</button>
   </dialog>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <!-- SETTINGS DIALOG -->
+  <dialog id="settings-dialog" class="settings-dialog">
+    <div class="dialog-heading">
+      <span class="eyebrow">MAKE IT YOURS</span>
+      <h2>Personalization</h2>
+      <p>Choose how Rabbit Hole adapts to your interests.</p>
+    </div>
+
+    <div class="personalization-options">
+      <label>
+        <input type="radio" name="personalization" value="full">
+        <span>
+          <strong>Full personalization</strong>
+          <small>Use saved discoveries and time of day.</small>
+        </span>
+      </label>
+
+      <label>
+        <input type="radio" name="personalization" value="limited">
+        <span>
+          <strong>Limited personalization</strong>
+          <small>Use saved discoveries, but not time of day.</small>
+        </span>
+      </label>
+
+      <label>
+        <input type="radio" name="personalization" value="none">
+        <span>
+          <strong>No personalization</strong>
+          <small>Keep recommendations general.</small>
+        </span>
+      </label>
+    </div>
+
+    <button class="primary-button" id="close-settings">Done</button>
+  </dialog>
+
+  <div id="toast" class="toast" role="status"></div>
 </body>
 </html>
