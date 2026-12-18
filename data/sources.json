@@ -1,0 +1,1462 @@
+
+{
+  "schema_version": 1,
+  "description": "Rabbit Hole publisher directory. Configured feeds are candidates and are not guaranteed to be working.",
+  "publishers": [
+    {
+      "id": "bbc-news",
+      "name": "BBC News",
+      "website": "https://feeds.bbci.co.uk",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://feeds.bbci.co.uk/news/rss.xml",
+          "label": "Main feed"
+        }
+      ]
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "website": "https://feeds.npr.org",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://feeds.npr.org/1001/rss.xml",
+          "label": "Main feed"
+        }
+      ]
+    },
+    {
+      "id": "nasa",
+      "name": "NASA",
+      "website": "https://www.nasa.gov",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.nasa.gov/feed/",
+          "label": "NASA news"
+        }
+      ]
+    },
+    {
+      "id": "science-daily",
+      "name": "ScienceDaily",
+      "website": "https://www.sciencedaily.com",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.sciencedaily.com/rss/all.xml",
+          "label": "All science"
+        },
+        {
+          "url": "https://www.sciencedaily.com/rss/top/science.xml",
+          "label": "Top science"
+        },
+        {
+          "url": "https://www.sciencedaily.com/rss/top/strange_offbeat.xml",
+          "label": "Strange and offbeat"
+        }
+      ]
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "website": "https://www.theverge.com",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.theverge.com/rss/index.xml",
+          "label": "Main feed"
+        }
+      ]
+    },
+    {
+      "id": "the-guardian",
+      "name": "The Guardian",
+      "website": "https://www.theguardian.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.theguardian.com/world/rss",
+          "label": "World"
+        },
+        {
+          "url": "https://www.theguardian.com/science/rss",
+          "label": "Science"
+        }
+      ]
+    },
+    {
+      "id": "associated-press",
+      "name": "Associated Press",
+      "website": "https://apnews.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://apnews.com/hub/ap-top-news?output=rss",
+          "label": "Top news"
+        }
+      ]
+    },
+    {
+      "id": "reuters",
+      "name": "Reuters",
+      "website": "https://www.reuters.com",
+      "category": "world",
+      "enabled": false,
+      "feeds": [
+        {
+          "url": "https://www.reuters.com/rssFeed/worldNews",
+          "label": "World news"
+        }
+      ]
+    },
+    {
+      "id": "abc-news",
+      "name": "ABC News",
+      "website": "https://abcnews.go.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://abcnews.go.com/abcnews/topstories",
+          "label": "Top stories"
+        }
+      ]
+    },
+    {
+      "id": "cbs-news",
+      "name": "CBS News",
+      "website": "https://www.cbsnews.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.cbsnews.com/latest/rss/main",
+          "label": "Latest news"
+        }
+      ]
+    },
+    {
+      "id": "nbc-news",
+      "name": "NBC News",
+      "website": "https://www.nbcnews.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://feeds.nbcnews.com/nbcnews/public/news",
+          "label": "Main feed"
+        }
+      ]
+    },
+    {
+      "id": "abc-science",
+      "name": "ABC Science",
+      "website": "https://www.abc.net.au",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.abc.net.au/news/feed/45910/rss.xml",
+          "label": "Science"
+        }
+      ]
+    },
+    {
+      "id": "bbc-science",
+      "name": "BBC Science",
+      "website": "https://www.bbc.com",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+          "label": "Science and environment"
+        }
+      ]
+    },
+    {
+      "id": "bbc-technology",
+      "name": "BBC Technology",
+      "website": "https://www.bbc.com",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+          "label": "Technology"
+        }
+      ]
+    },
+    {
+      "id": "mit-news",
+      "name": "MIT News",
+      "website": "https://news.mit.edu",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://news.mit.edu/rss/feed",
+          "label": "MIT news"
+        }
+      ]
+    },
+    {
+      "id": "smithsonian",
+      "name": "Smithsonian Magazine",
+      "website": "https://www.smithsonianmag.com",
+      "category": "discovery",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.smithsonianmag.com/rss/latest_articles/",
+          "label": "Latest articles"
+        }
+      ]
+    },
+    {
+      "id": "smithsonian-ocean",
+      "name": "Smithsonian Ocean",
+      "website": "https://ocean.si.edu",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://ocean.si.edu/rss.xml",
+          "label": "Ocean"
+        }
+      ]
+    },
+    {
+      "id": "national-geographic",
+      "name": "National Geographic",
+      "website": "https://www.nationalgeographic.com",
+      "category": "discovery",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.nationalgeographic.com/content/natgeo/en_us/index.rss",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "noaa",
+      "name": "NOAA",
+      "website": "https://www.noaa.gov",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.noaa.gov/rss.xml",
+          "label": "NOAA news"
+        }
+      ]
+    },
+    {
+      "id": "noaa-ocean",
+      "name": "NOAA Ocean Exploration",
+      "website": "https://oceanexplorer.noaa.gov",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://oceanexplorer.noaa.gov/rss.xml",
+          "label": "Ocean exploration"
+        }
+      ]
+    },
+    {
+      "id": "noaa-climate",
+      "name": "NOAA Climate",
+      "website": "https://www.climate.gov",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.climate.gov/news-features/feed",
+          "label": "Climate news"
+        }
+      ]
+    },
+    {
+      "id": "usgs",
+      "name": "US Geological Survey",
+      "website": "https://www.usgs.gov",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.usgs.gov/news/rss.xml",
+          "label": "USGS news"
+        }
+      ]
+    },
+    {
+      "id": "national-weather-service",
+      "name": "National Weather Service",
+      "website": "https://www.weather.gov",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.weather.gov/rss_page.php?site_name=nws",
+          "label": "Weather service"
+        }
+      ]
+    },
+    {
+      "id": "space-com",
+      "name": "Space.com",
+      "website": "https://www.space.com",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.space.com/feeds/all",
+          "label": "Space"
+        }
+      ]
+    },
+    {
+      "id": "phys-org",
+      "name": "Phys.org",
+      "website": "https://phys.org",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://phys.org/rss-feed/",
+          "label": "Science"
+        }
+      ]
+    },
+    {
+      "id": "new-scientist",
+      "name": "New Scientist",
+      "website": "https://www.newscientist.com",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.newscientist.com/feed/home/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "scientific-american",
+      "name": "Scientific American",
+      "website": "https://www.scientificamerican.com",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.scientificamerican.com/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "website": "https://www.nature.com",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.nature.com/nature.rss",
+          "label": "Nature"
+        }
+      ]
+    },
+    {
+      "id": "science-news",
+      "name": "Science",
+      "website": "https://www.science.org",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.science.org/rss/news_current.xml",
+          "label": "Science news"
+        }
+      ]
+    },
+    {
+      "id": "eos",
+      "name": "Eos",
+      "website": "https://eos.org",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://eos.org/feed",
+          "label": "Earth and space"
+        }
+      ]
+    },
+    {
+      "id": "the-conversation",
+      "name": "The Conversation",
+      "website": "https://theconversation.com",
+      "category": "discovery",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://theconversation.com/us/articles.atom",
+          "label": "US articles"
+        }
+      ]
+    },
+    {
+      "id": "popsci",
+      "name": "Popular Science",
+      "website": "https://www.popsci.com",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.popsci.com/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "arstechnica",
+      "name": "Ars Technica",
+      "website": "https://arstechnica.com",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://feeds.arstechnica.com/arstechnica/index",
+          "label": "Main feed"
+        }
+      ]
+    },
+    {
+      "id": "wired",
+      "name": "WIRED",
+      "website": "https://www.wired.com",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.wired.com/feed/rss",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "engadget",
+      "name": "Engadget",
+      "website": "https://www.engadget.com",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.engadget.com/rss.xml",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "website": "https://techcrunch.com",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://techcrunch.com/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "hacker-news",
+      "name": "Hacker News",
+      "website": "https://news.ycombinator.com",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://hnrss.org/frontpage",
+          "label": "Front page"
+        }
+      ]
+    },
+    {
+      "id": "github-blog",
+      "name": "GitHub Blog",
+      "website": "https://github.blog",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://github.blog/feed/",
+          "label": "GitHub"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-blog",
+      "name": "Microsoft",
+      "website": "https://blogs.microsoft.com",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://blogs.microsoft.com/feed/",
+          "label": "Microsoft news"
+        }
+      ]
+    },
+    {
+      "id": "google-blog",
+      "name": "Google",
+      "website": "https://blog.google",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://blog.google/rss/",
+          "label": "Google news"
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "website": "https://openai.com",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://openai.com/news/rss.xml",
+          "label": "OpenAI news"
+        }
+      ]
+    },
+    {
+      "id": "apple-newsroom",
+      "name": "Apple Newsroom",
+      "website": "https://www.apple.com",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.apple.com/newsroom/rss-feed.rss",
+          "label": "Newsroom"
+        }
+      ]
+    },
+    {
+      "id": "mozilla",
+      "name": "Mozilla",
+      "website": "https://blog.mozilla.org",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://blog.mozilla.org/feed/",
+          "label": "Mozilla blog"
+        }
+      ]
+    },
+    {
+      "id": "android-developers",
+      "name": "Android Developers",
+      "website": "https://android-developers.googleblog.com",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://android-developers.googleblog.com/feeds/posts/default",
+          "label": "Developer blog"
+        }
+      ]
+    },
+    {
+      "id": "cnet",
+      "name": "CNET",
+      "website": "https://www.cnet.com",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.cnet.com/rss/news/",
+          "label": "News"
+        }
+      ]
+    },
+    {
+      "id": "tomsguide",
+      "name": "Tom's Guide",
+      "website": "https://www.tomsguide.com",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.tomsguide.com/feeds/all",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "the-register",
+      "name": "The Register",
+      "website": "https://www.theregister.com",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.theregister.com/headlines.atom",
+          "label": "Headlines"
+        }
+      ]
+    },
+    {
+      "id": "zdnet",
+      "name": "ZDNET",
+      "website": "https://www.zdnet.com",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.zdnet.com/news/rss.xml",
+          "label": "News"
+        }
+      ]
+    },
+    {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "website": "https://lifehacker.com",
+      "category": "discovery",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://lifehacker.com/rss",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "mental-floss",
+      "name": "Mental Floss",
+      "website": "https://www.mentalfloss.com",
+      "category": "discovery",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.mentalfloss.com/rss",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "atlas-obscura",
+      "name": "Atlas Obscura",
+      "website": "https://www.atlasobscura.com",
+      "category": "discovery",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.atlasobscura.com/feeds/latest",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "interesting-engineering",
+      "name": "Interesting Engineering",
+      "website": "https://interestingengineering.com",
+      "category": "technology",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://interestingengineering.com/feed",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "futurism",
+      "name": "Futurism",
+      "website": "https://futurism.com",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://futurism.com/feed",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "iflscience",
+      "name": "IFLScience",
+      "website": "https://www.iflscience.com",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.iflscience.com/rss",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "sciencealert",
+      "name": "ScienceAlert",
+      "website": "https://www.sciencealert.com",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.sciencealert.com/feed",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "quanta-magazine",
+      "name": "Quanta Magazine",
+      "website": "https://www.quantamagazine.org",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.quantamagazine.org/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "undark",
+      "name": "Undark",
+      "website": "https://undark.org",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://undark.org/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "yale-environment",
+      "name": "Yale Environment 360",
+      "website": "https://e360.yale.edu",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://e360.yale.edu/feed",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "cornell-chronicle",
+      "name": "Cornell Chronicle",
+      "website": "https://news.cornell.edu",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://news.cornell.edu/rss",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "stanford-news",
+      "name": "Stanford News",
+      "website": "https://news.stanford.edu",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://news.stanford.edu/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "harvard-gazette",
+      "name": "Harvard Gazette",
+      "website": "https://news.harvard.edu",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://news.harvard.edu/gazette/story/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "princeton-news",
+      "name": "Princeton University",
+      "website": "https://www.princeton.edu",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.princeton.edu/news/rss.xml",
+          "label": "News"
+        }
+      ]
+    },
+    {
+      "id": "caltech-news",
+      "name": "Caltech",
+      "website": "https://www.caltech.edu",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.caltech.edu/about/news/rss.xml",
+          "label": "News"
+        }
+      ]
+    },
+    {
+      "id": "esa",
+      "name": "European Space Agency",
+      "website": "https://www.esa.int",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.esa.int/rssfeed/TopNews",
+          "label": "Top news"
+        }
+      ]
+    },
+    {
+      "id": "jpl",
+      "name": "NASA Jet Propulsion Laboratory",
+      "website": "https://www.jpl.nasa.gov",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.jpl.nasa.gov/feeds/news/",
+          "label": "JPL news"
+        }
+      ]
+    },
+    {
+      "id": "national-park-service",
+      "name": "National Park Service",
+      "website": "https://www.nps.gov",
+      "category": "discovery",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.nps.gov/feeds/news.xml",
+          "label": "News"
+        }
+      ]
+    },
+    {
+      "id": "smithsonian-nmnh",
+      "name": "Smithsonian National Museum of Natural History",
+      "website": "https://naturalhistory.si.edu",
+      "category": "discovery",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://naturalhistory.si.edu/rss.xml",
+          "label": "Museum news"
+        }
+      ]
+    },
+    {
+      "id": "met-museum",
+      "name": "The Metropolitan Museum of Art",
+      "website": "https://www.metmuseum.org",
+      "category": "culture",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.metmuseum.org/blogs/rss",
+          "label": "Museum blog"
+        }
+      ]
+    },
+    {
+      "id": "louvre",
+      "name": "Louvre",
+      "website": "https://www.louvre.fr",
+      "category": "culture",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.louvre.fr/en/rss.xml",
+          "label": "News"
+        }
+      ]
+    },
+    {
+      "id": "smithsonian-history",
+      "name": "Smithsonian History",
+      "website": "https://www.si.edu",
+      "category": "history",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.si.edu/rss",
+          "label": "Smithsonian"
+        }
+      ]
+    },
+    {
+      "id": "history-extra",
+      "name": "History Extra",
+      "website": "https://www.historyextra.com",
+      "category": "history",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.historyextra.com/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "historynet",
+      "name": "HistoryNet",
+      "website": "https://www.historynet.com",
+      "category": "history",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.historynet.com/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "archaeology-magazine",
+      "name": "Archaeology Magazine",
+      "website": "https://archaeology.org",
+      "category": "history",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://archaeology.org/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "ancient-origins",
+      "name": "Ancient Origins",
+      "website": "https://www.ancient-origins.net",
+      "category": "history",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.ancient-origins.net/rss.xml",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "smithsonian-asia",
+      "name": "Smithsonian Asian Pacific American Center",
+      "website": "https://apa.si.edu",
+      "category": "culture",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://apa.si.edu/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "arts-journal",
+      "name": "The Art Newspaper",
+      "website": "https://www.theartnewspaper.com",
+      "category": "culture",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.theartnewspaper.com/rss",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "designboom",
+      "name": "designboom",
+      "website": "https://www.designboom.com",
+      "category": "culture",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.designboom.com/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "hyperallergic",
+      "name": "Hyperallergic",
+      "website": "https://hyperallergic.com",
+      "category": "culture",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://hyperallergic.com/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "the-planetary-society",
+      "name": "The Planetary Society",
+      "website": "https://www.planetary.org",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.planetary.org/feeds/news",
+          "label": "News"
+        }
+      ]
+    },
+    {
+      "id": "earthsky",
+      "name": "EarthSky",
+      "website": "https://earthsky.org",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://earthsky.org/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "astronomy-now",
+      "name": "Astronomy Now",
+      "website": "https://astronomynow.com",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://astronomynow.com/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "sky-and-telescope",
+      "name": "Sky & Telescope",
+      "website": "https://skyandtelescope.org",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://skyandtelescope.org/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "astronomy-magazine",
+      "name": "Astronomy Magazine",
+      "website": "https://www.astronomy.com",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.astronomy.com/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "earth-institute",
+      "name": "Columbia Climate School",
+      "website": "https://news.climate.columbia.edu",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://news.climate.columbia.edu/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "inside-climate",
+      "name": "Inside Climate News",
+      "website": "https://insideclimatenews.org",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://insideclimatenews.org/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "mongabay",
+      "name": "Mongabay",
+      "website": "https://news.mongabay.com",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://news.mongabay.com/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "audubon",
+      "name": "National Audubon Society",
+      "website": "https://www.audubon.org",
+      "category": "discovery",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.audubon.org/rss.xml",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "birdlife",
+      "name": "BirdLife International",
+      "website": "https://www.birdlife.org",
+      "category": "discovery",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.birdlife.org/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "world-wildlife-fund",
+      "name": "World Wildlife Fund",
+      "website": "https://www.worldwildlife.org",
+      "category": "discovery",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.worldwildlife.org/press-releases.rss",
+          "label": "Press releases"
+        }
+      ]
+    },
+    {
+      "id": "national-wildlife-federation",
+      "name": "National Wildlife Federation",
+      "website": "https://www.nwf.org",
+      "category": "discovery",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://blog.nwf.org/feed/",
+          "label": "Blog"
+        }
+      ]
+    },
+    {
+      "id": "audubon-magazine",
+      "name": "Audubon Magazine",
+      "website": "https://www.audubon.org",
+      "category": "discovery",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.audubon.org/news/rss.xml",
+          "label": "News"
+        }
+      ]
+    },
+    {
+      "id": "the-nature-conservancy",
+      "name": "The Nature Conservancy",
+      "website": "https://www.nature.org",
+      "category": "discovery",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.nature.org/en-us/newsroom/rss/",
+          "label": "Newsroom"
+        }
+      ]
+    },
+    {
+      "id": "national-geographic-science",
+      "name": "National Geographic Science",
+      "website": "https://www.nationalgeographic.com",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.nationalgeographic.com/science/index.rss",
+          "label": "Science"
+        }
+      ]
+    },
+    {
+      "id": "discover-magazine",
+      "name": "Discover Magazine",
+      "website": "https://www.discovermagazine.com",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.discovermagazine.com/feed",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "the-scientist",
+      "name": "The Scientist",
+      "website": "https://www.the-scientist.com",
+      "category": "science",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.the-scientist.com/rss",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "the-economist",
+      "name": "The Economist",
+      "website": "https://www.economist.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.economist.com/the-world-this-week/rss.xml",
+          "label": "World this week"
+        }
+      ]
+    },
+    {
+      "id": "al-jazeera",
+      "name": "Al Jazeera",
+      "website": "https://www.aljazeera.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.aljazeera.com/xml/rss/all.xml",
+          "label": "All news"
+        }
+      ]
+    },
+    {
+      "id": "dw",
+      "name": "Deutsche Welle",
+      "website": "https://www.dw.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://rss.dw.com/rdf/rss-en-all",
+          "label": "English news"
+        }
+      ]
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "website": "https://www.france24.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.france24.com/en/rss",
+          "label": "English news"
+        }
+      ]
+    },
+    {
+      "id": "the-japan-times",
+      "name": "The Japan Times",
+      "website": "https://www.japantimes.co.jp",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.japantimes.co.jp/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "the-local",
+      "name": "The Local",
+      "website": "https://www.thelocal.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.thelocal.com/feed/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "the-hindu",
+      "name": "The Hindu",
+      "website": "https://www.thehindu.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.thehindu.com/feeder/default.rss",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "times-of-india",
+      "name": "The Times of India",
+      "website": "https://timesofindia.indiatimes.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+          "label": "Top stories"
+        }
+      ]
+    },
+    {
+      "id": "south-china-morning-post",
+      "name": "South China Morning Post",
+      "website": "https://www.scmp.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.scmp.com/rss/91/feed",
+          "label": "News"
+        }
+      ]
+    },
+    {
+      "id": "the-independent",
+      "name": "The Independent",
+      "website": "https://www.independent.co.uk",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.independent.co.uk/news/rss",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "the-telegraph",
+      "name": "The Telegraph",
+      "website": "https://www.telegraph.co.uk",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.telegraph.co.uk/rss.xml",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "financial-times",
+      "name": "Financial Times",
+      "website": "https://www.ft.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.ft.com/?format=rss",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "wall-street-journal",
+      "name": "The Wall Street Journal",
+      "website": "https://www.wsj.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml",
+          "label": "World news"
+        }
+      ]
+    },
+    {
+      "id": "marketwatch",
+      "name": "MarketWatch",
+      "website": "https://www.marketwatch.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://feeds.marketwatch.com/marketwatch/topstories/",
+          "label": "Top stories"
+        }
+      ]
+    },
+    {
+      "id": "the-atlantic",
+      "name": "The Atlantic",
+      "website": "https://www.theatlantic.com",
+      "category": "discovery",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://www.theatlantic.com/feed/all/",
+          "label": "Latest"
+        }
+      ]
+    },
+    {
+      "id": "new-york-times",
+      "name": "The New York Times",
+      "website": "https://www.nytimes.com",
+      "category": "world",
+      "enabled": true,
+      "feeds": [
+        {
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+          "label": "Homepage"
+        }
+      ]
+    }
+  ]
+}
