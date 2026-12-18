@@ -1,40 +1,56 @@
 
-/* ==========================================
+/* =========================================================
    RABBIT HOLE
-   Happy, curious, discovery-focused design
-   ========================================== */
+   Design system: CURIOUS ADVENTURE
+   ========================================================= */
+
+/* ---------------------------------------------------------
+   1. COLORS & DESIGN TOKENS
+   --------------------------------------------------------- */
 
 :root {
   color-scheme: light;
 
-  --background: #fffaf1;
-  --surface: #ffffff;
-  --surface-soft: #fff3df;
-  --surface-pink: #ffedf0;
-  --surface-purple: #f0eaff;
-  --surface-green: #e9f5e9;
-  --surface-blue: #eaf3ff;
+  --background: #F5FCFF;
+  --surface: #FFFFFF;
+  --surface-soft: #EAF7F8;
+  --surface-blue: #E8F0FF;
+  --surface-green: #EAF6E9;
+  --surface-yellow: #FFF8D9;
 
-  --text: #39352f;
-  --muted: #81796f;
-  --border: #eee5d8;
+  --blue: #2455D6;
+  --blue-dark: #193FAE;
+  --turquoise: #20BFC0;
+  --emerald: #147A55;
+  --aqua: #00BFA6;
+  --lime: #B8E34B;
+  --yellow: #FFD84D;
 
-  --orange: #e99545;
-  --orange-dark: #bd6d27;
-  --purple: #9072ce;
-  --green: #659d78;
-  --pink: #df8296;
+  --text: #183B42;
+  --text-secondary: #58777D;
+  --text-light: #FFFFFF;
 
-  --radius-small: 12px;
-  --radius-medium: 20px;
-  --radius-large: 28px;
-  --radius-round: 999px;
+  --border: #DCEBED;
+  --border-strong: #C5DDE1;
 
-  --shadow: 0 5px 22px rgba(83, 63, 38, 0.07);
-  --shadow-hover: 0 12px 32px rgba(83, 63, 38, 0.13);
+  --shadow-sm: 0 2px 8px rgba(24, 59, 66, 0.05);
+  --shadow-md: 0 8px 24px rgba(24, 59, 66, 0.08);
+  --shadow-lg: 0 18px 48px rgba(24, 59, 66, 0.14);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 23px;
+  --radius-xl: 30px;
 
   --page-width: 1240px;
+  --page-padding: 28px;
+
+  --transition: 180ms ease;
 }
+
+/* ---------------------------------------------------------
+   2. RESET & BASE
+   --------------------------------------------------------- */
 
 * {
   box-sizing: border-box;
@@ -42,19 +58,30 @@
 
 html {
   scroll-behavior: smooth;
+  background: var(--background);
 }
 
 body {
   margin: 0;
+  min-width: 320px;
   background: var(--background);
   color: var(--text);
-  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  font-size: 15px;
   line-height: 1.6;
 }
 
 button,
 input,
-select {
+select,
+textarea {
   font: inherit;
 }
 
@@ -62,813 +89,1220 @@ button {
   cursor: pointer;
 }
 
-button:focus-visible,
-a:focus-visible,
-select:focus-visible,
-input:focus-visible {
-  outline: 3px solid var(--purple);
-  outline-offset: 3px;
+button,
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
 }
 
 a {
-  color: inherit;
+  color: var(--blue);
   text-decoration: none;
+}
+
+a:hover {
+  color: var(--blue-dark);
+}
+
+img {
+  display: block;
+  max-width: 100%;
 }
 
 [hidden] {
   display: none !important;
 }
 
-/* ==========================================
-   HEADER
-   ========================================== */
+::selection {
+  color: var(--text);
+  background: var(--lime);
+}
+
+/* ---------------------------------------------------------
+   3. PAGE STRUCTURE
+   --------------------------------------------------------- */
+
+main,
+#discover-view,
+#saved-view {
+  width: min(var(--page-width), calc(100% - 48px));
+  margin-inline: auto;
+}
+
+#discover-view,
+#saved-view {
+  padding-bottom: 65px;
+}
+
+section {
+  margin-bottom: 48px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: clamp(21px, 3vw, 28px);
+  line-height: 1.2;
+  letter-spacing: -0.7px;
+}
+
+.section-heading p {
+  margin: 6px 0 0;
+  color: var(--text-secondary);
+}
+
+/* ---------------------------------------------------------
+   4. HEADER & NAVIGATION
+   --------------------------------------------------------- */
 
 .topbar {
-  width: 100%;
-  min-height: 76px;
-  padding: 12px max(5%, calc((100% - var(--page-width)) / 2));
+  position: sticky;
+  top: 0;
+  z-index: 50;
+
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
-  background: rgba(255, 250, 241, 0.94);
+  gap: 25px;
+
+  width: 100%;
+  min-height: 76px;
+  padding: 12px max(24px, calc((100% - var(--page-width)) / 2));
+
+  background: rgba(255, 255, 255, 0.96);
   border-bottom: 1px solid var(--border);
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  backdrop-filter: blur(14px);
+  backdrop-filter: blur(16px);
 }
 
-.brand,
-.footer-brand {
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+
+  color: var(--blue);
   font-size: 27px;
-  font-weight: 850;
-  letter-spacing: -1.5px;
+  font-weight: 900;
+  letter-spacing: -1.7px;
+  white-space: nowrap;
 }
 
-.brand-light,
-.footer-brand span {
-  color: var(--orange);
+.brand-light {
+  color: var(--turquoise);
+  font-weight: 600;
 }
 
-.brand-mark {
-  color: var(--purple);
-  font-size: 19px;
-  margin-left: 2px;
-}
-
-.main-nav {
+.topbar nav {
   display: flex;
   align-items: center;
+  justify-content: flex-end;
   gap: 7px;
 }
 
 .nav-button {
-  border: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  min-height: 42px;
+  padding: 9px 15px;
+
+  color: var(--text-secondary);
   background: transparent;
-  color: var(--muted);
-  padding: 10px 15px;
-  border-radius: var(--radius-round);
+  border: 0;
+  border-radius: 12px;
+
   font-size: 14px;
-  font-weight: 650;
-  transition: 0.2s ease;
+  font-weight: 700;
+
+  transition:
+    background var(--transition),
+    color var(--transition);
 }
 
-.nav-button:hover,
+.nav-button:hover {
+  color: var(--blue);
+  background: var(--surface-blue);
+}
+
 .nav-button.active {
-  background: var(--surface-soft);
-  color: var(--orange-dark);
+  color: var(--blue);
+  background: #E8F0FF;
 }
 
 #saved-count {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+
   min-width: 21px;
   height: 21px;
-  padding: 0 5px;
-  margin-left: 4px;
-  border-radius: 50px;
-  background: var(--surface-purple);
-  color: var(--purple);
-  font-size: 11px;
-}
+  padding: 0 6px;
 
-/* ==========================================
-   GENERAL SECTIONS
-   ========================================== */
+  color: white;
+  background: var(--turquoise);
+  border-radius: 20px;
 
-main {
-  width: min(100% - 40px, var(--page-width));
-  margin: 0 auto;
-}
-
-section {
-  min-width: 0;
-}
-
-.eyebrow {
-  display: block;
-  color: var(--orange-dark);
   font-size: 11px;
   font-weight: 800;
-  letter-spacing: 1.8px;
-  text-transform: uppercase;
-  margin-bottom: 8px;
 }
 
-.section-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-  gap: 16px;
-  margin-bottom: 22px;
-}
-
-.section-heading h2,
-.page-heading h1,
-.welcome h1 {
-  margin: 0;
-  line-height: 1.15;
-  letter-spacing: -1px;
-}
-
-.section-heading h2 {
-  font-size: clamp(23px, 3vw, 30px);
-}
-
-.update-label,
-#feed-count {
-  color: var(--muted);
-  font-size: 12px;
-}
-
-/* ==========================================
-   HOMEPAGE WELCOME
-   ========================================== */
+/* ---------------------------------------------------------
+   5. HOMEPAGE WELCOME
+   --------------------------------------------------------- */
 
 .welcome {
   position: relative;
   overflow: hidden;
-  min-height: 290px;
-  margin: 36px 0 48px;
-  padding: clamp(30px, 6vw, 65px);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
+
+  margin-top: 30px;
+  margin-bottom: 27px;
+  padding: clamp(30px, 5vw, 55px);
+
   background:
-    radial-gradient(circle at 85% 20%, #ffe6a9 0 9%, transparent 9.5%),
-    radial-gradient(circle at 95% 85%, #e5d9ff 0 15%, transparent 15.5%),
-    linear-gradient(120deg, #ffefd8, #ffe9e9 55%, #eee7ff);
-  border-radius: var(--radius-large);
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(184, 227, 75, 0.34),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 5% 100%,
+      rgba(32, 191, 192, 0.20),
+      transparent 35%
+    ),
+    linear-gradient(
+      115deg,
+      #E0F4F5,
+      #E9F0FF 55%,
+      #F1FBE4
+    );
+
+  border: 1px solid #D8ECEA;
+  border-radius: var(--radius-xl);
 }
 
-.welcome-text {
-  max-width: 650px;
-  position: relative;
-  z-index: 1;
+.welcome::after {
+  content: "✦";
+  position: absolute;
+  top: 24px;
+  right: 45px;
+
+  color: var(--turquoise);
+  font-size: 70px;
+  opacity: 0.45;
+  transform: rotate(12deg);
+  pointer-events: none;
 }
 
-.welcome h1 {
-  max-width: 650px;
-  font-size: clamp(36px, 5.5vw, 62px);
+#daily-label {
+  display: inline-block;
+  margin-bottom: 10px;
+
+  color: var(--emerald);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1.7px;
+}
+
+#greeting {
+  max-width: 700px;
+  margin: 0;
+
+  color: var(--text);
+  font-size: clamp(29px, 5vw, 47px);
   font-weight: 850;
+  line-height: 1.13;
+  letter-spacing: -1.8px;
 }
 
-.welcome p {
-  max-width: 570px;
-  color: #665d53;
+#welcome-description {
+  max-width: 590px;
+  margin: 15px 0 0;
+
+  color: var(--text-secondary);
   font-size: 16px;
-  margin: 18px 0 0;
+  line-height: 1.7;
 }
 
-.welcome-decoration {
-  font-size: clamp(75px, 12vw, 145px);
-  transform: rotate(-12deg);
-  filter: drop-shadow(0 12px 8px rgba(99, 67, 35, 0.12));
-  flex-shrink: 0;
-  animation: float 5s ease-in-out infinite;
-}
-
-@keyframes float {
-  0%, 100% { transform: translateY(0) rotate(-12deg); }
-  50% { transform: translateY(-10px) rotate(-7deg); }
-}
-
-/* ==========================================
-   COLLECTION STATISTICS
-   ========================================== */
+/* ---------------------------------------------------------
+   6. LIVE STATISTICS
+   --------------------------------------------------------- */
 
 .stats-section {
-  margin: 0 0 55px;
+  margin-bottom: 42px;
 }
 
-.stats-grid {
+.stats-grid,
+.stats-container {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
 }
 
-.stat-card {
-  min-width: 0;
-  min-height: 125px;
-  padding: 20px;
+.stat-card,
+.stats-card {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 3px;
+  gap: 5px;
+
+  min-width: 0;
+  padding: 20px 22px;
+
+  text-align: left;
+  color: var(--text);
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius-medium);
-  box-shadow: var(--shadow);
+  border-top: 4px solid var(--blue);
+  border-radius: var(--radius-md);
+
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition);
+}
+
+.stat-card:nth-child(2),
+.stats-card:nth-child(2) {
+  border-top-color: var(--turquoise);
+}
+
+.stat-card:nth-child(3),
+.stats-card:nth-child(3) {
+  border-top-color: var(--emerald);
+}
+
+button.stat-card:hover,
+button.stats-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.stat-label {
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.stat-number {
   color: var(--text);
-  text-align: left;
-  transition: transform 0.2s, box-shadow 0.2s;
+  font-size: clamp(25px, 4vw, 35px);
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -1px;
+  font-variant-numeric: tabular-nums;
 }
 
-.stat-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-hover);
+.stat-description {
+  color: var(--text-secondary);
+  font-size: 11px;
 }
 
-.stat-icon {
-  font-size: 22px;
+#last-updated {
+  margin-top: 12px;
+  color: var(--text-secondary);
+  font-size: 12px;
 }
 
-.stat-card strong {
-  font-size: 29px;
-  line-height: 1.2;
-}
-
-.stat-card > span:last-child {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-/* ==========================================
-   HOMEPAGE FEATURE
-   ========================================== */
+/* ---------------------------------------------------------
+   7. FEATURED DISCOVERY
+   --------------------------------------------------------- */
 
 .featured-section {
-  margin-bottom: 60px;
+  margin-bottom: 50px;
 }
 
 .featured-card {
-  min-height: 310px;
-  padding: clamp(25px, 5vw, 50px);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  overflow: hidden;
   position: relative;
-  background: linear-gradient(120deg, #fce7d1, #f7e8ff);
-  border-radius: var(--radius-large);
+  overflow: hidden;
+
+  min-height: 310px;
+  padding: clamp(27px, 5vw, 48px);
+
+  color: white;
+  background:
+    radial-gradient(
+      circle at 90% 15%,
+      rgba(184, 227, 75, 0.25),
+      transparent 27%
+    ),
+    linear-gradient(
+      120deg,
+      #147A55,
+      #009F91 60%,
+      #20BFC0
+    );
+
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
 }
 
-.featured-card h2 {
-  max-width: 720px;
-  margin: 12px 0;
-  font-size: clamp(27px, 4vw, 43px);
-  line-height: 1.2;
-  letter-spacing: -1px;
-}
-
-.featured-card p {
-  max-width: 650px;
-  color: #665d53;
+.featured-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
 }
 
 .featured-card .story-meta {
-  margin-bottom: 8px;
+  color: rgba(255, 255, 255, 0.85);
 }
 
-/* ==========================================
-   BUTTONS
-   ========================================== */
-
-.primary-button,
-.secondary-button,
-.save-button {
-  border: 0;
-  border-radius: var(--radius-round);
-  padding: 11px 19px;
-  font-weight: 700;
-  transition: 0.2s ease;
-}
-
-.primary-button {
-  background: var(--orange);
+.featured-card .topic-tag {
   color: white;
+  background: rgba(255, 255, 255, 0.17);
+  border-color: rgba(255, 255, 255, 0.2);
 }
 
-.primary-button:hover {
-  background: var(--orange-dark);
-  transform: translateY(-2px);
+.featured-card h2 {
+  max-width: 760px;
+  margin: 18px 0 12px;
+
+  color: white;
+  font-size: clamp(27px, 4vw, 43px);
+  font-weight: 850;
+  line-height: 1.13;
+  letter-spacing: -1.2px;
 }
 
-.secondary-button {
-  background: var(--surface-purple);
-  color: #7054ad;
+.featured-card p {
+  max-width: 700px;
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 15px;
+  line-height: 1.75;
 }
 
-.secondary-button:hover {
-  background: #e3d7ff;
+.featured-card .primary-button {
+  color: var(--emerald);
+  background: white;
 }
 
-.save-button {
-  background: var(--surface);
-  color: var(--muted);
-  border: 1px solid var(--border);
+.featured-card .primary-button:hover {
+  background: #F0FBE6;
 }
 
-.save-button:hover {
-  color: var(--orange-dark);
-  border-color: var(--orange);
+.featured-card .save-button {
+  color: white;
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.35);
 }
 
-/* ==========================================
-   STORY GRIDS AND CARDS
-   ========================================== */
+/* ---------------------------------------------------------
+   8. DISCOVERY FEED
+   --------------------------------------------------------- */
 
-.story-grid,
-.trail-grid {
+.story-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
+  gap: 19px;
 }
 
 .story-card {
-  min-width: 0;
-  overflow: hidden;
   display: flex;
   flex-direction: column;
-  padding: 0;
+  min-width: 0;
+  min-height: 280px;
+  padding: 21px;
+
+  color: var(--text);
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius-medium);
-  box-shadow: var(--shadow);
-  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  border-top: 4px solid var(--blue);
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition);
 }
 
 .story-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--shadow-hover);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.story-card:nth-child(4n + 1) {
+  border-top-color: var(--blue);
 }
 
 .story-card:nth-child(4n + 2) {
-  background: var(--surface-soft);
+  border-top-color: var(--turquoise);
 }
 
 .story-card:nth-child(4n + 3) {
-  background: var(--surface-purple);
+  border-top-color: var(--emerald);
 }
 
 .story-card:nth-child(4n + 4) {
-  background: var(--surface-green);
+  border-top-color: var(--lime);
 }
 
 .story-card h3 {
-  margin: 8px 0;
-  font-size: 20px;
-  line-height: 1.3;
-  letter-spacing: -0.4px;
+  margin: 15px 0 9px;
+
+  color: var(--text);
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: -0.35px;
 }
 
 .story-card p {
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.6;
-}
+  margin: 0 0 19px;
 
-.story-card .story-meta,
-.story-card h3,
-.story-card p,
-.story-card .card-actions {
-  margin-left: 19px;
-  margin-right: 19px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.7;
 }
 
 .story-card .card-actions {
-  display: flex;
-  align-items: center;
-  gap: 9px;
   margin-top: auto;
-  margin-bottom: 19px;
-  padding-top: 12px;
 }
 
-/* Image support for cards when app.js supplies image_url */
-
-.story-image,
-.story-card img,
-.featured-card img {
-  width: 100%;
-  display: block;
-  object-fit: cover;
-}
-
-.story-image,
-.story-card img {
-  height: 190px;
-}
-
-.featured-card img {
-  max-height: 300px;
-  border-radius: var(--radius-medium);
-  margin-bottom: 20px;
-}
-
-/* ==========================================
-   STORY METADATA
-   ========================================== */
+/* ---------------------------------------------------------
+   9. STORY METADATA
+   --------------------------------------------------------- */
 
 .story-meta {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 7px;
-  color: var(--muted);
+
+  color: var(--text-secondary);
   font-size: 11px;
+  font-weight: 650;
 }
 
-.story-topic {
-  display: inline-block;
+.topic-tag {
+  display: inline-flex;
+  align-items: center;
+
   padding: 4px 9px;
-  border-radius: var(--radius-round);
-  background: rgba(255, 255, 255, 0.7);
-  color: var(--orange-dark);
+
+  color: var(--emerald);
+  background: #E4F5EE;
+  border: 1px solid #D2EDE0;
+  border-radius: 30px;
+
+  font-size: 10px;
+  font-weight: 850;
+  text-transform: capitalize;
+}
+
+/* ---------------------------------------------------------
+   10. ARTICLE DATES
+   --------------------------------------------------------- */
+
+.story-dates {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.story-published-date,
+.story-event-date,
+.story-added-date {
+  font-size: 10px;
   font-weight: 750;
-  text-transform: uppercase;
-  letter-spacing: 0.6px;
 }
 
-/* ==========================================
-   RABBIT HOLE TRAILS
-   ========================================== */
-
-.trail-section {
-  margin-bottom: 60px;
+.story-published-date {
+  color: var(--blue);
 }
 
-.trail-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+.story-event-date {
+  color: var(--emerald);
+}
+
+.story-added-date {
+  color: var(--text-secondary);
+  text-align: right;
+}
+
+/* ---------------------------------------------------------
+   11. CARD IMAGES
+   --------------------------------------------------------- */
+
+.story-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 16px;
+
+  object-fit: cover;
+  background: var(--surface-soft);
+  border-radius: var(--radius-md);
+}
+
+.featured-image {
+  width: 100%;
+  max-height: 360px;
+  aspect-ratio: 16 / 9;
+
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+}
+
+/* ---------------------------------------------------------
+   12. BUTTONS
+   --------------------------------------------------------- */
+
+.primary-button,
+.secondary-button,
+.save-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  min-height: 40px;
+  padding: 9px 15px;
+
+  border: 1px solid transparent;
+  border-radius: 11px;
+
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+
+  transition:
+    background var(--transition),
+    color var(--transition),
+    transform var(--transition);
+}
+
+.primary-button {
+  color: white;
+  background: var(--blue);
+}
+
+.primary-button:hover {
+  color: white;
+  background: var(--blue-dark);
+  transform: translateY(-1px);
+}
+
+.secondary-button {
+  color: var(--blue);
+  background: var(--surface-blue);
+  border-color: #D5E2FF;
+}
+
+.secondary-button:hover {
+  background: #D9E5FF;
+}
+
+.save-button {
+  color: var(--emerald);
+  background: #E8F7F5;
+  border-color: #CDECE6;
+}
+
+.save-button:hover {
+  background: #D7F1E9;
+}
+
+.save-button.saved {
+  color: #416B16;
+  background: #EFF8D9;
+  border-color: #DCECB5;
+}
+
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  margin-top: 17px;
+}
+
+/* ---------------------------------------------------------
+   13. RABBIT HOLE TRAILS
+   --------------------------------------------------------- */
+
+#rabbit-hole-trails {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
 }
 
 .trail-card {
-  padding: 23px;
-  border-radius: var(--radius-medium);
-  background: var(--surface-purple);
-  border: 1px solid #e4dafa;
+  padding: 19px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
 }
 
-.trail-card h3 {
-  margin: 0 0 7px;
+.trail-card:hover {
+  border-color: var(--turquoise);
+  box-shadow: var(--shadow-md);
 }
 
-.trail-card p {
-  color: var(--muted);
-  font-size: 14px;
+/* ---------------------------------------------------------
+   14. UNEXPECTED DISCOVERIES
+   --------------------------------------------------------- */
+
+#unexpected-feed {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
 }
 
-.section-placeholder {
-  color: var(--muted);
-  font-size: 14px;
+.unexpected-card {
   padding: 20px;
+  background: var(--surface-green);
+  border: 1px solid #D5EBD7;
+  border-radius: var(--radius-lg);
 }
 
-/* ==========================================
-   FEED SECTIONS
-   ========================================== */
-
-.feed-section,
-.unexpected-section {
-  margin-bottom: 65px;
+.unexpected-card:nth-child(3n + 2) {
+  background: var(--surface-yellow);
+  border-color: #F0E5B9;
 }
 
-.unexpected-section {
-  padding: 30px;
-  border-radius: var(--radius-large);
-  background: #f5edff;
+.unexpected-card:nth-child(3n + 3) {
+  background: var(--surface-blue);
+  border-color: #D9E4FA;
 }
 
-/* ==========================================
-   SAVED AND OTHER BROWSING PAGES
-   ========================================== */
+/* ---------------------------------------------------------
+   15. LOAD MORE
+   --------------------------------------------------------- */
+
+.load-more-button {
+  display: block;
+  min-width: 180px;
+  margin: 30px auto 0;
+  padding: 12px 22px;
+
+  color: var(--blue);
+  background: white;
+  border: 1px solid var(--border-strong);
+  border-radius: 30px;
+
+  font-size: 13px;
+  font-weight: 800;
+
+  transition: var(--transition);
+}
+
+.load-more-button:hover {
+  color: white;
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+/* ---------------------------------------------------------
+   16. SAVED PAGE
+   --------------------------------------------------------- */
 
 #saved-view {
-  min-height: 65vh;
-  padding: 50px 0 80px;
+  padding-top: 38px;
 }
 
-.page-heading {
-  margin-bottom: 35px;
+#saved-view h1 {
+  margin: 0 0 8px;
+  font-size: clamp(28px, 4vw, 38px);
+  letter-spacing: -1px;
 }
 
-.page-heading h1 {
-  font-size: clamp(34px, 5vw, 48px);
-}
-
-.page-heading p {
-  color: var(--muted);
+#saved-view > p {
+  color: var(--text-secondary);
 }
 
 .saved-controls {
   display: flex;
   align-items: center;
-  justify-content: flex-end;
-  gap: 12px;
-  margin-bottom: 25px;
-  color: var(--muted);
-  font-size: 13px;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 22px 0;
 }
 
-.saved-controls select {
-  padding: 10px 15px;
+#saved-sort {
+  min-height: 42px;
+  padding: 8px 13px;
   color: var(--text);
-  background: var(--surface);
+  background: white;
   border: 1px solid var(--border);
-  border-radius: var(--radius-round);
+  border-radius: 10px;
 }
 
-.empty-state {
-  padding: 70px 20px;
+#empty-saved {
+  padding: 55px 20px;
   text-align: center;
-  background: var(--surface-soft);
-  border-radius: var(--radius-large);
+  background: white;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
 }
 
-.empty-state > span {
-  font-size: 48px;
+#empty-saved h2 {
+  margin: 0 0 8px;
 }
 
-.empty-state h2 {
-  margin-bottom: 5px;
+#empty-saved p {
+  color: var(--text-secondary);
 }
 
-.empty-state p {
-  color: var(--muted);
-}
-
-/* ==========================================
-   DISCOVERY DIALOG
-   ========================================== */
+/* ---------------------------------------------------------
+   17. DIALOGS
+   --------------------------------------------------------- */
 
 dialog {
+  width: min(680px, calc(100% - 30px));
+  max-height: min(85vh, 850px);
+  padding: 0;
+
   color: var(--text);
+  background: white;
   border: 1px solid var(--border);
-  background: var(--surface);
-  box-shadow: 0 25px 90px rgba(45, 34, 23, 0.25);
+  border-radius: var(--radius-xl);
+
+  box-shadow: var(--shadow-lg);
 }
 
 dialog::backdrop {
-  background: rgba(45, 37, 31, 0.55);
+  background: rgba(15, 39, 54, 0.58);
   backdrop-filter: blur(4px);
 }
 
-.rabbit-dialog,
-.stats-dialog,
-.settings-dialog {
-  width: min(700px, calc(100% - 28px));
-  max-height: 88vh;
-  overflow-y: auto;
-  padding: 35px;
-  border-radius: var(--radius-large);
+#rabbit-content,
+#stats-content {
+  padding: clamp(23px, 5vw, 38px);
 }
 
-.rabbit-dialog h2,
-.stats-dialog h2,
-.settings-dialog h2 {
-  font-size: clamp(25px, 4vw, 35px);
+#rabbit-content h2,
+#stats-content h2 {
+  margin: 16px 0;
+  font-size: clamp(25px, 4vw, 34px);
   line-height: 1.2;
+  letter-spacing: -0.8px;
 }
 
 .rabbit-summary {
-  font-size: 16px;
-  line-height: 1.8;
-  color: #625b52;
-}
+  margin: 22px 0;
+  padding: 20px;
 
-.dialog-close {
-  position: sticky;
-  float: right;
-  bottom: 0;
-  margin-top: 12px;
-  padding: 9px 13px;
   background: var(--surface-soft);
-  color: var(--text);
-  border: 0;
-  border-radius: var(--radius-round);
+  border: 1px solid #D4EBE9;
+  border-radius: var(--radius-md);
 }
 
-/* ==========================================
-   SETTINGS
-   ========================================== */
+.rabbit-summary p {
+  margin-bottom: 0;
+  line-height: 1.8;
+}
 
-.personalization-options {
+.eyebrow {
+  color: var(--emerald);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1.4px;
+}
+
+.related-list {
+  display: grid;
+  gap: 9px;
+  margin: 15px 0 24px;
+}
+
+.related-link {
+  display: block;
+  padding: 13px 15px;
+
+  color: var(--blue);
+  background: var(--surface-blue);
+  border: 1px solid #DCE6FC;
+  border-radius: 11px;
+
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.related-link:hover {
+  background: #DDE8FF;
+}
+
+/* ---------------------------------------------------------
+   18. STATISTICS BREAKDOWN
+   --------------------------------------------------------- */
+
+.stats-breakdown {
   display: grid;
   gap: 12px;
-  margin: 25px 0;
+  margin-top: 20px;
 }
 
-.personalization-options label {
+.stats-breakdown-row {
   display: flex;
-  align-items: flex-start;
-  gap: 13px;
-  padding: 17px;
-  background: var(--background);
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 13px 15px;
+
+  background: var(--surface-soft);
   border: 1px solid var(--border);
-  border-radius: var(--radius-medium);
-  cursor: pointer;
+  border-radius: 11px;
 }
 
-.personalization-options label:has(input:checked) {
-  border-color: var(--purple);
-  background: var(--surface-purple);
-}
-
-.personalization-options input {
-  margin-top: 5px;
-  accent-color: var(--purple);
-}
-
-.personalization-options strong,
-.personalization-options small {
-  display: block;
-}
-
-.personalization-options small {
-  margin-top: 3px;
-  color: var(--muted);
-}
-
-/* ==========================================
-   TOAST
-   ========================================== */
-
-.toast {
-  position: fixed;
-  left: 50%;
-  bottom: 25px;
-  z-index: 50;
-  transform: translate(-50%, 20px);
-  padding: 12px 20px;
-  color: white;
-  background: #39352f;
-  border-radius: var(--radius-round);
-  opacity: 0;
-  pointer-events: none;
-  transition: 0.25s ease;
-}
-
-.toast.show {
-  opacity: 1;
-  transform: translate(-50%, 0);
-}
-
-/* ==========================================
-   FOOTER
-   ========================================== */
-
-.site-footer {
-  padding: 45px 20px;
-  text-align: center;
-  border-top: 1px solid var(--border);
-  color: var(--muted);
-}
-
-.footer-brand {
+.stats-breakdown-row strong {
   color: var(--text);
 }
 
-.site-footer p {
-  margin: 8px 0;
-  font-size: 13px;
+.source-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 18px;
 }
 
-.footer-note {
-  color: var(--orange-dark);
+.source-list a,
+.source-list span {
+  padding: 10px 13px;
+  color: var(--blue);
+  background: var(--surface-blue);
+  border-radius: 9px;
+  font-size: 12px;
 }
 
-/* ==========================================
-   RESPONSIVE: TABLET
-   ========================================== */
+/* ---------------------------------------------------------
+   19. SETTINGS
+   --------------------------------------------------------- */
 
-@media (max-width: 900px) {
+#settings-dialog {
+  width: min(480px, calc(100% - 30px));
+}
+
+.settings-content {
+  padding: 28px;
+}
+
+.settings-content h2 {
+  margin-top: 0;
+}
+
+.settings-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 12px 0;
+  padding: 15px;
+
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.settings-option:has(input:checked) {
+  background: var(--surface-blue);
+  border-color: var(--blue);
+}
+
+.settings-option input {
+  margin-top: 5px;
+  accent-color: var(--blue);
+}
+
+/* ---------------------------------------------------------
+   20. FORM ELEMENTS
+   --------------------------------------------------------- */
+
+input,
+select,
+textarea {
+  max-width: 100%;
+  color: var(--text);
+  background: white;
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid rgba(32, 191, 192, 0.22);
+  border-color: var(--turquoise);
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 3px;
+}
+
+/* ---------------------------------------------------------
+   21. LOADING & EMPTY STATES
+   --------------------------------------------------------- */
+
+.loading-card {
+  padding: 35px 22px;
+  color: var(--text-secondary);
+  background: white;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+
+.empty-state {
+  padding: 45px 20px;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+/* ---------------------------------------------------------
+   22. TOAST NOTIFICATIONS
+   --------------------------------------------------------- */
+
+#toast {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 100;
+
+  max-width: min(380px, calc(100% - 44px));
+  padding: 13px 19px;
+
+  color: white;
+  background: var(--text);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 13px;
+
+  box-shadow: var(--shadow-lg);
+
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+
+  transition:
+    opacity 200ms ease,
+    transform 200ms ease;
+}
+
+#toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------------------------------------------------------
+   23. FOOTER
+   --------------------------------------------------------- */
+
+footer {
+  padding: 28px 24px;
+  color: var(--text-secondary);
+  background: #EAF6F7;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  font-size: 12px;
+}
+
+footer a {
+  color: var(--blue);
+  font-weight: 750;
+}
+
+/* ---------------------------------------------------------
+   24. RESPONSIVE — TABLETS
+   --------------------------------------------------------- */
+
+@media (max-width: 950px) {
   .story-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .welcome-decoration {
-    font-size: 85px;
+  #rabbit-hole-trails,
+  #unexpected-feed {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .topbar {
+    padding-inline: 20px;
   }
 }
 
-/* ==========================================
-   RESPONSIVE: PHONE
-   ========================================== */
+/* ---------------------------------------------------------
+   25. RESPONSIVE — MOBILE
+   --------------------------------------------------------- */
 
-@media (max-width: 600px) {
-  .topbar {
-    padding: 12px 16px;
-    flex-direction: column;
-    gap: 8px;
+@media (max-width: 650px) {
+  :root {
+    --page-padding: 17px;
   }
 
-  .brand {
-    font-size: 25px;
-  }
-
-  .main-nav {
-    width: 100%;
-    justify-content: center;
-    flex-wrap: wrap;
-  }
-
-  .nav-button {
-    padding: 8px 11px;
-    font-size: 12px;
-  }
-
-  main {
-    width: min(100% - 26px, var(--page-width));
-  }
-
-  .welcome {
-    min-height: 250px;
-    margin: 22px 0 38px;
-    padding: 27px;
-  }
-
-  .welcome h1 {
-    font-size: 38px;
-  }
-
-  .welcome p {
+  body {
     font-size: 14px;
   }
 
-  .welcome-decoration {
-    position: absolute;
-    right: 12px;
-    bottom: 8px;
-    opacity: 0.22;
-    font-size: 100px;
+  main,
+  #discover-view,
+  #saved-view {
+    width: calc(100% - 30px);
   }
 
-  .stats-grid {
-    gap: 9px;
+  .topbar {
+    flex-wrap: wrap;
+    gap: 8px;
+    min-height: auto;
+    padding: 12px 15px;
   }
 
-  .stat-card {
-    min-height: 110px;
-    padding: 13px;
+  .brand {
+    font-size: 24px;
   }
 
-  .stat-card strong {
-    font-size: 23px;
+  .topbar nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 3px;
   }
 
-  .stat-card > span:last-child {
-    font-size: 11px;
+  .nav-button {
+    flex: 1;
+    min-height: 39px;
+    padding: 7px 5px;
+    font-size: 12px;
   }
 
-  .story-grid,
-  .trail-grid {
-    grid-template-columns: 1fr;
-    gap: 16px;
+  .welcome {
+    margin-top: 19px;
+    padding: 27px 22px;
+    border-radius: 22px;
+  }
+
+  .welcome::after {
+    top: 12px;
+    right: 18px;
+    font-size: 45px;
+  }
+
+  #greeting {
+    max-width: 90%;
+    font-size: 32px;
+  }
+
+  #welcome-description {
+    font-size: 14px;
+  }
+
+  .stats-grid,
+  .stats-container {
+    gap: 8px;
+  }
+
+  .stat-card,
+  .stats-card {
+    padding: 13px 11px;
+  }
+
+  .stat-number {
+    font-size: 25px;
+  }
+
+  .stat-label {
+    font-size: 10px;
+  }
+
+  .stat-description {
+    font-size: 9px;
   }
 
   .featured-card {
-    padding: 25px;
-    min-height: 260px;
+    min-height: 0;
+    padding: 25px 21px;
+    border-radius: 22px;
   }
 
   .featured-card h2 {
-    font-size: 28px;
+    font-size: 29px;
   }
 
-  .unexpected-section {
-    padding: 20px;
+  .featured-card p {
+    font-size: 13px;
+  }
+
+  .story-grid,
+  #rabbit-hole-trails,
+  #unexpected-feed {
+    grid-template-columns: 1fr;
+  }
+
+  .story-card {
+    min-height: 0;
+    padding: 19px;
+  }
+
+  .story-card h3 {
+    font-size: 18px;
   }
 
   .section-heading {
     align-items: flex-start;
     flex-direction: column;
-    gap: 5px;
+    gap: 7px;
   }
 
-  .rabbit-dialog,
-  .stats-dialog,
-  .settings-dialog {
-    padding: 25px 20px;
+  section {
+    margin-bottom: 38px;
+  }
+
+  .card-actions {
+    gap: 8px;
+  }
+
+  .primary-button,
+  .secondary-button,
+  .save-button {
+    min-height: 39px;
+    padding: 8px 12px;
+  }
+
+  .story-dates {
+    align-items: flex-start;
+  }
+
+  #toast {
+    right: 15px;
+    bottom: 15px;
   }
 }
 
-/* ==========================================
-   REDUCED MOTION
-   ========================================== */
+/* ---------------------------------------------------------
+   26. SMALL MOBILE SCREENS
+   --------------------------------------------------------- */
+
+@media (max-width: 380px) {
+  .nav-button {
+    font-size: 11px;
+  }
+
+  .stat-card,
+  .stats-card {
+    padding: 11px 8px;
+  }
+
+  .stat-number {
+    font-size: 22px;
+  }
+
+  .card-actions {
+    align-items: stretch;
+  }
+}
+
+/* ---------------------------------------------------------
+   27. REDUCED MOTION ACCESSIBILITY
+   --------------------------------------------------------- */
 
 @media (prefers-reduced-motion: reduce) {
   *,
@@ -879,52 +1313,4 @@ dialog::backdrop {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-}
-
-.story-card-content {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  min-width: 0;
-}
-
-.story-added-date {
-  margin: 8px 19px 0 auto;
-  padding-bottom: 5px;
-  color: var(--muted);
-  font-size: 10px;
-  text-align: right;
-}
-
-.date-event {
-  color: #a46ac4;
-  font-weight: 750;
-}
-
-.date-published {
-  color: var(--muted);
-}
-
-.load-more-button {
-  display: block;
-  margin: 28px auto;
-}
-
-.stats-breakdown {
-  display: grid;
-  gap: 8px;
-  margin: 16px 0 25px;
-}
-
-.stats-breakdown-row {
-  display: flex;
-  justify-content: space-between;
-  padding: 11px 14px;
-  background: var(--surface-soft);
-  border-radius: 12px;
-}
-
-.source-list {
-  padding-left: 20px;
-  line-height: 2;
 }
