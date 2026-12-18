@@ -1,0 +1,114 @@
+
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "id": "fact-001",
+      "fact": "A day on Venus is longer than its year.",
+      "category": "space",
+      "explanation": "Venus rotates extremely slowly. One rotation takes about 243 Earth days, while one trip around the Sun takes about 225 Earth days.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/venus/venus-facts/",
+      "date_checked": "2026-12-17"
+    },
+    {
+      "id": "fact-002",
+      "fact": "About 97% of Earth's water is in the oceans.",
+      "category": "earth",
+      "explanation": "Most of Earth's water is salty ocean water. Only a small fraction is freshwater, and much of that is stored in glaciers and underground.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/earth/facts/",
+      "date_checked": "2026-12-17"
+    },
+    {
+      "id": "fact-003",
+      "fact": "Jupiter has the shortest day of all the planets.",
+      "category": "space",
+      "explanation": "Jupiter completes one rotation in roughly 10 hours. Despite its enormous size, it spins incredibly quickly.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/jupiter/facts/",
+      "date_checked": "2026-12-17"
+    },
+    {
+      "id": "fact-004",
+      "fact": "Sunlight cannot reach the deepest parts of the ocean.",
+      "category": "ocean",
+      "explanation": "Below roughly 1,000 meters, very little to no sunlight penetrates. Many deep-sea organisms live without relying on sunlight for energy.",
+      "source_name": "NOAA Ocean Exploration",
+      "source_url": "https://oceanexplorer.noaa.gov/",
+      "date_checked": "2026-12-17"
+    },
+    {
+      "id": "fact-005",
+      "fact": "The Moon is slowly moving away from Earth.",
+      "category": "space",
+      "explanation": "The Moon moves away from Earth by about 3.8 centimeters per year. Scientists measure this using laser reflections from equipment placed on the lunar surface.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/moon/facts/",
+      "date_checked": "2026-12-17"
+    },
+    {
+      "id": "fact-006",
+      "fact": "An octopus has three hearts.",
+      "category": "animals",
+      "explanation": "Two hearts pump blood toward the gills, while the third pumps blood to the rest of the body.",
+      "source_name": "Smithsonian Ocean",
+      "source_url": "https://ocean.si.edu/ocean-life/invertebrates/octopuses",
+      "date_checked": "2026-12-17"
+    },
+    {
+      "id": "fact-007",
+      "fact": "Wombats produce cube-shaped droppings.",
+      "category": "animals",
+      "explanation": "The unusual shape forms inside the wombat's intestines. Differences in the elasticity of the intestinal walls help create the distinctive cubes.",
+      "source_name": "University of Tasmania",
+      "source_url": "https://www.utas.edu.au/",
+      "date_checked": "2026-12-17"
+    },
+    {
+      "id": "fact-008",
+      "fact": "Antarctica is the world's largest desert.",
+      "category": "geography",
+      "explanation": "Deserts are defined by how little precipitation they receive, not by how hot or sandy they are. Antarctica receives very little precipitation, making it a polar desert.",
+      "source_name": "Natural History Museum",
+      "source_url": "https://www.nhm.ac.uk/",
+      "date_checked": "2026-12-17"
+    },
+    {
+      "id": "fact-009",
+      "fact": "Lightning can heat the surrounding air to temperatures several times hotter than the Sun's surface.",
+      "category": "weather",
+      "explanation": "The electrical discharge heats the air extremely rapidly. That sudden heating causes the air to expand and creates the sound we hear as thunder.",
+      "source_name": "NOAA National Weather Service",
+      "source_url": "https://www.weather.gov/",
+      "date_checked": "2026-12-17"
+    },
+    {
+      "id": "fact-010",
+      "fact": "Earth's inner core is about as hot as the Sun's surface.",
+      "category": "earth",
+      "explanation": "Scientists estimate that Earth's inner core reaches temperatures around 5,400 degrees Celsius, comparable to the Sun's visible surface.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/earth/facts/",
+      "date_checked": "2026-12-17"
+    },
+    {
+      "id": "fact-011",
+      "fact": "Venus rotates in the opposite direction from most planets.",
+      "category": "space",
+      "explanation": "Venus has retrograde rotation. If you could observe the Sun from its surface, it would appear to rise in the west and set in the east.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/venus/venus-facts/",
+      "date_checked": "2026-12-17"
+    },
+    {
+      "id": "fact-012",
+      "fact": "Sunlight takes about eight minutes to reach Earth.",
+      "category": "space",
+      "explanation": "Light travels incredibly quickly, but the Sun is so far away that its light still needs roughly eight minutes and twenty seconds to reach us.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/earth/facts/",
+      "date_checked": "2026-12-17"
+    }
+  ]
+}
