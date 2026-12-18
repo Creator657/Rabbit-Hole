@@ -1,50 +1,37 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#fffaf0">
-  <meta name="description" content="News and facts from over 125+ sources. Follow your curiosity down the rabbit hole.">
-
+  <meta name="theme-color" content="#f5fcff">
+  <meta name="description" content="News and facts from over 100 sources. Follow your curiosity down the rabbit hole.">
   <title>Rabbit Hole — Follow Your Curiosity</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/app.js" defer></script>
 </head>
-
 <body>
   <header class="topbar">
-    <a class="brand" href="#" id="home-button">
-      rabbit<span class="brand-light">hole</span>
-      <span class="brand-mark">✳</span>
-    </a>
-
+    <a class="brand" href="#" id="home-button">rabbit<span class="brand-light">hole</span><span class="brand-mark">✳</span></a>
     <nav class="main-nav">
       <button class="nav-button active" id="discover-button">Discover</button>
       <button class="nav-button" id="home-button-secondary">Home</button>
-      <button class="nav-button" id="saved-button">
-        Saved <span id="saved-count">0</span>
-      </button>
+      <button class="nav-button" id="saved-button">Saved <span id="saved-count">0</span></button>
       <button class="nav-button" id="settings-button">Settings</button>
     </nav>
   </header>
 
   <main>
-    <!-- DISCOVER VIEW -->
     <section id="discover-view">
-
       <section class="welcome">
         <div class="welcome-text">
           <span class="eyebrow" id="daily-label">A NEW DAY, A NEW RABBIT HOLE</span>
           <h1 id="greeting">Curiosity looks good on you.</h1>
-          <p id="welcome-description">
-            News and facts from over 125+ sources.
-            Follow a thought, find something unexpected, and see where it leads.
-          </p>
+          <p id="welcome-description">News and facts from over 100 sources. Follow a thought, find something unexpected, and see where it leads.</p>
         </div>
         <div class="welcome-decoration" aria-hidden="true">🐇</div>
       </section>
 
-      <!-- LIVE COLLECTION STATS -->
       <section class="stats-section">
         <div class="section-heading">
           <div>
@@ -53,20 +40,17 @@
           </div>
           <span class="update-label" id="last-updated">Waiting for update...</span>
         </div>
-
         <div class="stats-grid">
           <button class="stat-card" data-stat="articles">
             <span class="stat-icon">📰</span>
             <strong id="article-count">—</strong>
             <span>Articles</span>
           </button>
-
           <button class="stat-card" data-stat="facts">
             <span class="stat-icon">💡</span>
             <strong id="fact-count">—</strong>
             <span>Facts</span>
           </button>
-
           <button class="stat-card" data-stat="sources">
             <span class="stat-icon">🔎</span>
             <strong id="source-count">—</strong>
@@ -75,7 +59,6 @@
         </div>
       </section>
 
-      <!-- TODAY'S FEATURE -->
       <section class="featured-section">
         <div class="section-heading">
           <div>
@@ -83,11 +66,9 @@
             <h2>A little something to explore</h2>
           </div>
         </div>
-
         <div id="featured-story"></div>
       </section>
 
-      <!-- CONTINUE EXPLORING -->
       <section class="trail-section">
         <div class="section-heading">
           <div>
@@ -95,15 +76,22 @@
             <h2>Your rabbit holes</h2>
           </div>
         </div>
-
         <div id="rabbit-hole-trails" class="trail-grid">
-          <p class="section-placeholder">
-            Your discoveries will start connecting here.
-          </p>
+          <p class="section-placeholder">Your discoveries will start connecting here.</p>
         </div>
       </section>
 
-      <!-- MAIN DISCOVERY FEED -->
+      <section class="facts-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">TINY FACTS, BIG RABBIT HOLES</span>
+            <h2>Things worth knowing</h2>
+          </div>
+          <span class="update-label">A growing collection</span>
+        </div>
+        <div class="story-grid" id="fact-feed"></div>
+      </section>
+
       <section class="feed-section">
         <div class="section-heading">
           <div>
@@ -112,11 +100,9 @@
           </div>
           <span id="feed-count"></span>
         </div>
-
         <div class="story-grid" id="story-feed"></div>
       </section>
 
-      <!-- UNEXPECTED DISCOVERIES -->
       <section class="unexpected-section">
         <div class="section-heading">
           <div>
@@ -124,13 +110,10 @@
             <h2>Something completely different</h2>
           </div>
         </div>
-
         <div id="unexpected-feed" class="story-grid"></div>
       </section>
-
     </section>
 
-    <!-- SAVED VIEW -->
     <section id="saved-view" hidden>
       <section class="page-heading">
         <span class="eyebrow">YOUR PERSONAL COLLECTION</span>
@@ -152,33 +135,27 @@
         <span>🪹</span>
         <h2>Nothing in here yet!</h2>
         <p>Save discoveries you want to come back to.</p>
-        <button class="primary-button" id="back-to-discover">
-          Start exploring
-        </button>
+        <button class="primary-button" id="back-to-discover">Start exploring</button>
       </div>
     </section>
-
   </main>
 
   <footer class="site-footer">
     <a class="footer-brand" href="#">rabbit<span>hole</span> ✳</a>
-    <p>News and facts from over 125+ sources.</p>
+    <p>News and facts from over 100 sources.</p>
     <p class="footer-note">There's always another rabbit hole.</p>
   </footer>
 
-  <!-- DISCOVERY DIALOG -->
   <dialog id="rabbit-dialog" class="rabbit-dialog">
     <div id="rabbit-content"></div>
     <button class="dialog-close" data-close-dialog aria-label="Close">✕</button>
   </dialog>
 
-  <!-- STAT DETAILS DIALOG -->
   <dialog id="stats-dialog" class="stats-dialog">
     <div id="stats-content"></div>
     <button class="dialog-close" data-close-dialog aria-label="Close">✕</button>
   </dialog>
 
-  <!-- SETTINGS DIALOG -->
   <dialog id="settings-dialog" class="settings-dialog">
     <div class="dialog-heading">
       <span class="eyebrow">MAKE IT YOURS</span>
