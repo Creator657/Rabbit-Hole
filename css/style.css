@@ -880,3 +880,51 @@ dialog::backdrop {
     transition-duration: 0.01ms !important;
   }
 }
+
+.story-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.story-added-date {
+  margin: 8px 19px 0 auto;
+  padding-bottom: 5px;
+  color: var(--muted);
+  font-size: 10px;
+  text-align: right;
+}
+
+.date-event {
+  color: #a46ac4;
+  font-weight: 750;
+}
+
+.date-published {
+  color: var(--muted);
+}
+
+.load-more-button {
+  display: block;
+  margin: 28px auto;
+}
+
+.stats-breakdown {
+  display: grid;
+  gap: 8px;
+  margin: 16px 0 25px;
+}
+
+.stats-breakdown-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 11px 14px;
+  background: var(--surface-soft);
+  border-radius: 12px;
+}
+
+.source-list {
+  padding-left: 20px;
+  line-height: 2;
+}
