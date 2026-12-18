@@ -270,3 +270,189 @@ def save_json(path, data):
         file.write("\n")
 
     temporary.replace(path)
+def main():
+    print("Starting Rabbit Hole news collection...")
+
+    sources_data = load_json(SOURCES_FILE, {})
+    old_news = load_json(NEWS_FILE, {"stories": []})
+
+    publishers = sources_data.get("publishers", [])
+
+    if not isinstance(publishers, list):
+        raise ValueError(
+            "data/sources.json must contain a 'publishers' array."
+        )
+
+    # Keep the original first-added date for stories we've seen before.
+    previous_added_dates = {}
+
+    for story in old_news.get("stories", []):
+        url = story.get("source_url", "")
+
+        if url and story.get("added_at"):
+            previous_added_dates[url] = story["added_at"]
+
+    # Prepare enabled publisher feeds.
+    feed_jobs = []
+    publisher_results = {}
+
+    for publisher in publishers:
+        publisher_id = publisher.get("id", "unknown")
+
+        publisher_results[publisher_id] = {
+            "id": publisher_id,
+            "name": publisher.get("name", "Unknown source"),
+            "enabled": publisher.get("enabled", True),
+            "working": False,
+            "successful_feeds": 0,
+            "failed_feeds": 0,
+            "article_count": 0,
+            "errors": [],
+        }
+
+        if not publisher.get("enabled", True):
+            continue
+
+        feeds = publisher.get("feeds", [])
+
+        for feed in feeds:
+            if isinstance(feed, str):
+                feed_url = feed
+            else:
+                feed_url = feed.get("url", "")
+
+            if not feed_url.startswith(("http://", "https://")):
+                continue
+
+            feed_jobs.append((feed_url, publisher))
+
+    print(
+        f"Checking {len(feed_jobs)} feeds "
+        f"from {len(publishers)} configured publishers..."
+    )
+
+    collected_stories = {}
+
+    # Fetch feeds concurrently to avoid waiting on each publisher in turn.
+    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
+        futures = {
+            executor.submit(fetch_feed, url, publisher): (url, publisher)
+            for url, publisher in feed_jobs
+        }
+
+        for future in as_completed(futures):
+            feed_url, publisher = futures[future]
+            publisher_id = publisher.get("id", "unknown")
+
+            result = future.result()
+            publisher_status = publisher_results[publisher_id]
+
+            if result["success"]:
+                publisher_status["successful_feeds"] += 1
+
+                for story in result["entries"]:
+                    url = story["source_url"]
+
+                    if not url:
+                        continue
+
+                    story["id"] = make_story_id(
+                        url,
+                        story["title"]
+                    )
+
+                    story["added_at"] = (
+                        previous_added_dates.get(url)
+                        or now_iso()
+                    )
+
+                    # Keep the first copy found for a URL.
+                    if url not in collected_stories:
+                        collected_stories[url] = story
+
+                publisher_status["article_count"] += len(
+                    result["entries"]
+                )
+
+            else:
+                publisher_status["failed_feeds"] += 1
+
+                if len(publisher_status["errors"]) < 3:
+                    publisher_status["errors"].append({
+                        "feed": feed_url,
+                        "error": result["error"],
+                    })
+
+    # Determine which publishers returned valid feed responses.
+    for publisher_status in publisher_results.values():
+        publisher_status["working"] = (
+            publisher_status["successful_feeds"] > 0
+        )
+
+    # Sort newest first. Stories without publication dates go later.
+    stories = list(collected_stories.values())
+
+    stories.sort(
+        key=lambda story: (
+            story.get("published_at", "") or "",
+            story.get("added_at", ""),
+        ),
+        reverse=True,
+    )
+
+    stories = stories[:MAX_STORIES]
+
+    # Save the collected articles.
+    news_output = {
+        "generated_at": now_iso(),
+        "story_count": len(stories),
+        "stories": stories,
+    }
+
+    save_json(NEWS_FILE, news_output)
+
+    # Save publisher health information separately.
+    working_count = sum(
+        1
+        for item in publisher_results.values()
+        if item["working"]
+    )
+
+    enabled_count = sum(
+        1
+        for item in publisher_results.values()
+        if item["enabled"]
+    )
+
+    failed_count = sum(
+        1
+        for item in publisher_results.values()
+        if item["enabled"] and not item["working"]
+    )
+
+    status_output = {
+        "generated_at": now_iso(),
+        "configured_publishers": len(publishers),
+        "enabled_publishers": enabled_count,
+        "working_publishers": working_count,
+        "working_publisher_count": working_count,
+        "failed_publishers": failed_count,
+        "publishers": list(publisher_results.values()),
+    }
+
+    save_json(STATUS_FILE, status_output)
+
+    print("")
+    print("Rabbit Hole collection complete!")
+    print(f"Configured publishers: {len(publishers)}")
+    print(f"Enabled publishers: {enabled_count}")
+    print(f"Working publishers: {working_count}")
+    print(f"Publishers with no working feeds: {failed_count}")
+    print(f"Articles collected: {len(stories)}")
+    print("")
+    print("Updated data/news.json")
+    print("Updated data/source_status.json")
+
+
+if __name__ == "__main__":
+    main()
