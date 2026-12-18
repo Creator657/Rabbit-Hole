@@ -4,16 +4,34 @@
    Discovery engine
    ========================================== */
 
+/* ==========================================
+   DATA URLS
+   ========================================== */
+
 const DATA_URL = "data/news.json";
 const FACTS_URL = "data/facts.json";
 const SOURCES_URL = "data/sources.json";
 const STATUS_URL = "data/source_status.json";
+const CHANGELOG_URL = "data/changelog.json";
+
+/* ==========================================
+   STORAGE KEYS
+   ========================================== */
 
 const STORAGE_KEYS = {
   saved: "rabbit-hole-saved",
   personalization: "rabbit-hole-personalization",
-  trails: "rabbit-hole-trails"
+  trails: "rabbit-hole-trails",
+  theme: "rabbit-hole-theme",
+  history: "rabbit-hole-history",
+  lastVisit: "rabbit-hole-last-visit",
+  preferences: "rabbit-hole-preferences",
+  changelogSeen: "rabbit-hole-changelog-seen"
 };
+
+/* ==========================================
+   PAGINATION AND FEED SETTINGS
+   ========================================== */
 
 const INITIAL_PAGE_SIZE = 60;
 const MAX_PAGE_SIZE = 75;
@@ -21,22 +39,88 @@ const LOAD_MORE_AMOUNT = 15;
 const HOME_FEED_SIZE = 53;
 const UNEXPECTED_SIZE = 6;
 
+/* ==========================================
+   CONTENT TYPES
+   ========================================== */
+
+const CONTENT_TYPES = {
+  NEWS: "news",
+  FACTS: "facts",
+  QUESTIONS: "questions",
+  QUIZZES: "quizzes",
+  MINI_APPS: "mini-apps"
+};
+
+/* ==========================================
+   APPLICATION VIEWS
+   ========================================== */
+
+const PAGE_CONFIG = {
+  HOME: "home",
+  DISCOVER: "discover",
+  SAVED: "saved",
+  CHANGELOG: "changelog"
+};
+
+/* ==========================================
+   DISPLAY SETTINGS
+   ========================================== */
+
+const DISPLAY_CONFIG = {
+  TOAST_DURATION: 3000,
+  DEFAULT_PERSONALIZATION: "full",
+  DEFAULT_THEME: "system"
+};
+
+/* ==========================================
+   GLOBAL VARIABLES
+   ========================================== */
+
+// Main content
 let stories = [];
 let facts = [];
 let publishers = [];
 let sourceHealth = null;
 let newsGeneratedAt = null;
+
+// Saved content
 let savedStories = loadStorage(STORAGE_KEYS.saved, []);
 let trailHistory = loadStorage(STORAGE_KEYS.trails, []);
+
+// Navigation
 let currentView = "discover";
+
+// Pagination
 let pageLimit = INITIAL_PAGE_SIZE;
+let currentPage = 1;
+
+// Search and filtering
+let searchQuery = "";
+let filteredStories = [];
+let filteredFacts = [];
+let currentCategory = "all";
+let currentSort = "recommended";
+
+// Changelog
+let changelogEntries = [];
+
+// Statistics
+let sourceStats = {};
+
+// Notifications
 let toastTimer;
 
+/* ==========================================
+   DOM ELEMENT REFERENCES
+   ========================================== */
+
 const elements = {
+  // Welcome
   greeting: document.getElementById("greeting"),
   description: document.getElementById("welcome-description"),
   dailyLabel: document.getElementById("daily-label"),
 
+  // Discovery feeds
   featured: document.getElementById("featured-story"),
   feed: document.getElementById("story-feed"),
   factFeed: document.getElementById("fact-feed"),
@@ -44,32 +128,45 @@ const elements = {
   unexpectedFeed: document.getElementById("unexpected-feed"),
   trails: document.getElementById("rabbit-hole-trails"),
 
+  // Statistics
   articleCount: document.getElementById("article-count"),
   factCount: document.getElementById("fact-count"),
   sourceCount: document.getElementById("source-count"),
   lastUpdated: document.getElementById("last-updated"),
 
+  // Saved content
   savedFeed: document.getElementById("saved-feed"),
   savedCount: document.getElementById("saved-count"),
   emptySaved: document.getElementById("empty-saved"),
+  savedSort: document.getElementById("saved-sort"),
 
+  // Views
   discoverView: document.getElementById("discover-view"),
   savedView: document.getElementById("saved-view"),
+  changelogView: document.getElementById("changelog-view"),
 
+  // Navigation
   homeButton: document.getElementById("home-button"),
   discoverButton: document.getElementById("discover-button"),
   secondaryHomeButton: document.getElementById("home-button-secondary"),
   savedButton: document.getElementById("saved-button"),
   settingsButton: document.getElementById("settings-button"),
 
+  // Search and display
+  searchInput: document.getElementById("search-input"),
+  loadMoreButton: document.getElementById("load-more"),
+  themeButton: document.getElementById("theme-button"),
+
+  // Dialogs
   rabbitDialog: document.getElementById("rabbit-dialog"),
   rabbitContent: document.getElementById("rabbit-content"),
-
   statsDialog: document.getElementById("stats-dialog"),
   statsContent: document.getElementById("stats-content"),
-
   settingsDialog: document.getElementById("settings-dialog"),
-  savedSort: document.getElementById("saved-sort"),
+  changelogDialog: document.getElementById("changelog-dialog"),
+  changelogContent: document.getElementById("changelog-content"),
+
+  // Notifications
   toast: document.getElementById("toast")
 };
 
@@ -80,6 +177,7 @@ const elements = {
 function loadStorage(key, fallback) {
   try {
     const value = JSON.parse(localStorage.getItem(key));
+
     return value ?? fallback;
   } catch {
     return fallback;
@@ -103,9 +201,13 @@ function saveTrails() {
 }
 
 function getPersonalization() {
-  return localStorage.getItem(
+  const value = localStorage.getItem(
     STORAGE_KEYS.personalization
-  ) || "full";
+  );
+
+  return ["full", "limited", "none"].includes(value)
+    ? value
+    : DISPLAY_CONFIG.DEFAULT_PERSONALIZATION;
 }
 
 function setPersonalization(value) {
@@ -121,6 +223,49 @@ function setPersonalization(value) {
 
   showToast("Your preferences have been updated.");
 }
+
+/* ==========================================
+   THEME
+   ========================================== */
+
+function getTheme() {
+  const theme = localStorage.getItem(STORAGE_KEYS.theme);
+
+  return ["light", "dark", "system"].includes(theme)
+    ? theme
+    : DISPLAY_CONFIG.DEFAULT_THEME;
+}
+
+function setTheme(theme) {
+  if (!["light", "dark", "system"].includes(theme)) return;
+
+  localStorage.setItem(STORAGE_KEYS.theme, theme);
+
+  applyTheme();
+}
+
+function applyTheme() {
+  const theme = getTheme();
+
+  const isDark = theme === "dark" ||
+    (theme === "system" &&
+      window.matchMedia("(prefers-color-scheme: dark)").matches);
+
+  document.documentElement.dataset.theme = isDark
+    ? "dark"
+    : "light";
+}
+
+// Automatically respond to system theme changes
+const systemTheme = window.matchMedia(
+  "(prefers-color-scheme: dark)"
+);
+
+systemTheme.addEventListener("change", () => {
+  if (getTheme() === "system") {
+    applyTheme();
+  }
+});
 
 /* ==========================================
    SAFETY AND FORMATTING
