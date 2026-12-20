@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:54:50.529809+00:00",
+  "generated_at": "2026-12-20T17:07:07.799278+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
   "working_publishers": 76,
@@ -16,7 +16,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 29
+      "article_count": 24
     },
     {
       "id": "npr",
@@ -61,7 +61,7 @@
       "working": true,
       "successful_feeds": 2,
       "failed_feeds": 0,
-      "article_count": 72
+      "article_count": 73
     },
     {
       "id": "associated-press",
@@ -295,7 +295,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 66
+      "article_count": 65
     },
     {
       "id": "arstechnica",
@@ -934,7 +934,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 46
+      "article_count": 47
     },
     {
       "id": "south-china-morning-post",
@@ -970,7 +970,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 9
+      "article_count": 8
     },
     {
       "id": "wall-street-journal",
@@ -1006,7 +1006,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 13
+      "article_count": 17
     }
   ]
 }
