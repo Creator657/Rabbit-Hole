@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:35:29.381813+00:00",
+  "generated_at": "2026-12-20T04:37:43.039770+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
   "working_publishers": 76,
@@ -16,7 +16,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 31
+      "article_count": 32
     },
     {
       "id": "npr",
