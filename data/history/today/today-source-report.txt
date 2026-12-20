@@ -1,0 +1,730 @@
+
+========================================================================
+RABBIT HOLE — SOURCE REPORT
+Date: 12/19/2026
+Run: 1
+Timestamp: 2026-12-19T16:35:29-08:00
+========================================================================
+Configured publishers: 111
+Feeds attempted: 113
+Successful feeds: 78
+Failed feeds: 35
+Run duration: 5.50 seconds
+
+[SUCCESS] ABC News
+  Feed: https://abcnews.go.com/abcnews/topstories
+  HTTP status: 200
+  Response time: 0.29 seconds
+  Articles found: 25
+
+[SUCCESS] ABC Science
+  Feed: https://www.abc.net.au/news/feed/45910/rss.xml
+  HTTP status: 200
+  Response time: 0.32 seconds
+  Articles found: 25
+
+[SUCCESS] Al Jazeera
+  Feed: https://www.aljazeera.com/xml/rss/all.xml
+  HTTP status: 200
+  Response time: 0.11 seconds
+  Articles found: 25
+
+[FAILED] Ancient Origins
+  Feed: https://www.ancient-origins.net/rss.xml
+  HTTP status: Unavailable
+  Response time: 0.17 seconds
+  Articles found: 0
+  Error: ParseError: undefined entity: line 19, column 1241
+
+[SUCCESS] Android Developers
+  Feed: https://android-developers.googleblog.com/feeds/posts/default
+  HTTP status: 200
+  Response time: 0.77 seconds
+  Articles found: 20
+
+[SUCCESS] Apple Newsroom
+  Feed: https://www.apple.com/newsroom/rss-feed.rss
+  HTTP status: 200
+  Response time: 0.13 seconds
+  Articles found: 20
+
+[SUCCESS] Archaeology Magazine
+  Feed: https://archaeology.org/feed/
+  HTTP status: 200
+  Response time: 0.16 seconds
+  Articles found: 10
+
+[SUCCESS] Ars Technica
+  Feed: https://feeds.arstechnica.com/arstechnica/index
+  HTTP status: 200
+  Response time: 0.04 seconds
+  Articles found: 20
+
+[FAILED] Associated Press
+  Feed: https://apnews.com/hub/ap-top-news?output=rss
+  HTTP status: 403
+  Response time: 0.12 seconds
+  Articles found: 0
+  Error: HTTP 403: Forbidden
+
+[SUCCESS] Astronomy Magazine
+  Feed: https://www.astronomy.com/feed/
+  HTTP status: 200
+  Response time: 0.08 seconds
+  Articles found: 10
+
+[SUCCESS] Astronomy Now
+  Feed: https://astronomynow.com/feed/
+  HTTP status: 200
+  Response time: 0.71 seconds
+  Articles found: 10
+
+[SUCCESS] Atlas Obscura
+  Feed: https://www.atlasobscura.com/feeds/latest
+  HTTP status: 200
+  Response time: 0.66 seconds
+  Articles found: 27
+
+[FAILED] Audubon Magazine
+  Feed: https://www.audubon.org/news/rss.xml
+  HTTP status: 404
+  Response time: 0.45 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[SUCCESS] BBC News
+  Feed: https://feeds.bbci.co.uk/news/rss.xml
+  HTTP status: 200
+  Response time: 0.13 seconds
+  Articles found: 31
+
+[SUCCESS] BBC Science
+  Feed: https://feeds.bbci.co.uk/news/science_and_environment/rss.xml
+  HTTP status: 200
+  Response time: 0.1 seconds
+  Articles found: 42
+
+[SUCCESS] BBC Technology
+  Feed: https://feeds.bbci.co.uk/news/technology/rss.xml
+  HTTP status: 200
+  Response time: 0.07 seconds
+  Articles found: 21
+
+[SUCCESS] BirdLife International
+  Feed: https://www.birdlife.org/feed/
+  HTTP status: 200
+  Response time: 1.28 seconds
+  Articles found: 9
+
+[SUCCESS] CBS News
+  Feed: https://www.cbsnews.com/latest/rss/main
+  HTTP status: 200
+  Response time: 0.11 seconds
+  Articles found: 30
+
+[SUCCESS] CNET
+  Feed: https://www.cnet.com/rss/news/
+  HTTP status: 200
+  Response time: 0.21 seconds
+  Articles found: 25
+
+[FAILED] Caltech
+  Feed: https://www.caltech.edu/about/news/rss.xml
+  HTTP status: 404
+  Response time: 0.39 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[SUCCESS] Columbia Climate School
+  Feed: https://news.climate.columbia.edu/feed/
+  HTTP status: 200
+  Response time: 0.26 seconds
+  Articles found: 10
+
+[FAILED] Cornell Chronicle
+  Feed: https://news.cornell.edu/rss
+  HTTP status: Unavailable
+  Response time: 0.46 seconds
+  Articles found: 0
+  Error: ParseError: not well-formed (invalid token): line 7, column 42
+
+[SUCCESS] Deutsche Welle
+  Feed: https://rss.dw.com/rdf/rss-en-all
+  HTTP status: 200
+  Response time: 3.09 seconds
+  Articles found: 135
+
+[FAILED] Discover Magazine
+  Feed: https://www.discovermagazine.com/feed
+  HTTP status: 403
+  Response time: 0.08 seconds
+  Articles found: 0
+  Error: HTTP 403: Forbidden
+
+[SUCCESS] EarthSky
+  Feed: https://earthsky.org/feed/
+  HTTP status: 200
+  Response time: 0.1 seconds
+  Articles found: 10
+
+[SUCCESS] Engadget
+  Feed: https://www.engadget.com/rss.xml
+  HTTP status: 200
+  Response time: 0.17 seconds
+  Articles found: 20
+
+[SUCCESS] Eos
+  Feed: https://eos.org/feed
+  HTTP status: 200
+  Response time: 0.09 seconds
+  Articles found: 15
+
+[SUCCESS] European Space Agency
+  Feed: https://www.esa.int/rssfeed/TopNews
+  HTTP status: 200
+  Response time: 0.71 seconds
+  Articles found: 15
+
+[SUCCESS] Financial Times
+  Feed: https://www.ft.com/?format=rss
+  HTTP status: 200
+  Response time: 0.38 seconds
+  Articles found: 7
+
+[SUCCESS] France 24
+  Feed: https://www.france24.com/en/rss
+  HTTP status: 200
+  Response time: 0.14 seconds
+  Articles found: 24
+
+[SUCCESS] Futurism
+  Feed: https://futurism.com/feed
+  HTTP status: 200
+  Response time: 0.16 seconds
+  Articles found: 94
+
+[SUCCESS] GitHub Blog
+  Feed: https://github.blog/feed/
+  HTTP status: 200
+  Response time: 0.32 seconds
+  Articles found: 10
+
+[SUCCESS] Google
+  Feed: https://blog.google/rss/
+  HTTP status: 200
+  Response time: 0.21 seconds
+  Articles found: 20
+
+[SUCCESS] Hacker News
+  Feed: https://hnrss.org/frontpage
+  HTTP status: 200
+  Response time: 2.41 seconds
+  Articles found: 20
+
+[FAILED] Harvard Gazette
+  Feed: https://news.harvard.edu/gazette/story/feed/
+  HTTP status: 404
+  Response time: 0.51 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[SUCCESS] History Extra
+  Feed: https://www.historyextra.com/feed/
+  HTTP status: 200
+  Response time: 0.14 seconds
+  Articles found: 10
+
+[SUCCESS] HistoryNet
+  Feed: https://www.historynet.com/feed/
+  HTTP status: 200
+  Response time: 0.44 seconds
+  Articles found: 20
+
+[FAILED] Hyperallergic
+  Feed: https://hyperallergic.com/feed/
+  HTTP status: 404
+  Response time: 0.09 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[FAILED] IFLScience
+  Feed: https://www.iflscience.com/rss
+  HTTP status: 403
+  Response time: 0.05 seconds
+  Articles found: 0
+  Error: HTTP 403: Forbidden
+
+[SUCCESS] Inside Climate News
+  Feed: https://insideclimatenews.org/feed/
+  HTTP status: 200
+  Response time: 0.11 seconds
+  Articles found: 10
+
+[SUCCESS] Interesting Engineering
+  Feed: https://interestingengineering.com/feed
+  HTTP status: 200
+  Response time: 0.68 seconds
+  Articles found: 10
+
+[SUCCESS] Lifehacker
+  Feed: https://lifehacker.com/rss
+  HTTP status: 200
+  Response time: 0.2 seconds
+  Articles found: 100
+
+[FAILED] Louvre
+  Feed: https://www.louvre.fr/en/rss.xml
+  HTTP status: 404
+  Response time: 1.56 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[SUCCESS] MIT News
+  Feed: https://news.mit.edu/rss/feed
+  HTTP status: 200
+  Response time: 0.13 seconds
+  Articles found: 50
+
+[SUCCESS] MarketWatch
+  Feed: https://feeds.marketwatch.com/marketwatch/topstories/
+  HTTP status: 200
+  Response time: 0.23 seconds
+  Articles found: 10
+
+[FAILED] Mental Floss
+  Feed: https://www.mentalfloss.com/rss
+  HTTP status: 404
+  Response time: 0.23 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[SUCCESS] Microsoft
+  Feed: https://blogs.microsoft.com/feed/
+  HTTP status: 200
+  Response time: 0.13 seconds
+  Articles found: 10
+
+[SUCCESS] Mongabay
+  Feed: https://news.mongabay.com/feed/
+  HTTP status: 200
+  Response time: 0.22 seconds
+  Articles found: 32
+
+[SUCCESS] Mozilla
+  Feed: https://blog.mozilla.org/feed/
+  HTTP status: 200
+  Response time: 0.24 seconds
+  Articles found: 21
+
+[SUCCESS] NASA
+  Feed: https://www.nasa.gov/feed/
+  HTTP status: 200
+  Response time: 0.13 seconds
+  Articles found: 10
+
+[FAILED] NASA Jet Propulsion Laboratory
+  Feed: https://www.jpl.nasa.gov/feeds/news/
+  HTTP status: 403
+  Response time: 0.07 seconds
+  Articles found: 0
+  Error: HTTP 403: Forbidden
+
+[SUCCESS] NBC News
+  Feed: https://feeds.nbcnews.com/nbcnews/public/news
+  HTTP status: 200
+  Response time: 0.37 seconds
+  Articles found: 25
+
+[SUCCESS] NOAA
+  Feed: https://www.noaa.gov/rss.xml
+  HTTP status: 200
+  Response time: 0.24 seconds
+  Articles found: 10
+
+[FAILED] NOAA Climate
+  Feed: https://www.climate.gov/news-features/feed
+  HTTP status: 404
+  Response time: 0.33 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[FAILED] NOAA Ocean Exploration
+  Feed: https://oceanexplorer.noaa.gov/rss.xml
+  HTTP status: 404
+  Response time: 0.74 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[SUCCESS] NPR
+  Feed: https://feeds.npr.org/1001/rss.xml
+  HTTP status: 200
+  Response time: 0.14 seconds
+  Articles found: 10
+
+[SUCCESS] National Audubon Society
+  Feed: https://www.audubon.org/rss.xml
+  HTTP status: 200
+  Response time: 0.1 seconds
+  Articles found: 25
+
+[FAILED] National Geographic
+  Feed: https://www.nationalgeographic.com/content/natgeo/en_us/index.rss
+  HTTP status: 404
+  Response time: 0.38 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[FAILED] National Geographic Science
+  Feed: https://www.nationalgeographic.com/science/index.rss
+  HTTP status: 404
+  Response time: 0.38 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[FAILED] National Park Service
+  Feed: https://www.nps.gov/feeds/news.xml
+  HTTP status: 404
+  Response time: 0.35 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[SUCCESS] National Weather Service
+  Feed: https://www.weather.gov/rss_page.php?site_name=nws
+  HTTP status: 200
+  Response time: 0.08 seconds
+  Articles found: 1
+
+[SUCCESS] National Wildlife Federation
+  Feed: https://blog.nwf.org/feed/
+  HTTP status: 200
+  Response time: 0.44 seconds
+  Articles found: 10
+
+[SUCCESS] Nature
+  Feed: https://www.nature.com/nature.rss
+  HTTP status: 200
+  Response time: 0.06 seconds
+  Articles found: 75
+
+[SUCCESS] New Scientist
+  Feed: https://www.newscientist.com/feed/home/
+  HTTP status: 200
+  Response time: 1.23 seconds
+  Articles found: 10
+
+[SUCCESS] OpenAI
+  Feed: https://openai.com/news/rss.xml
+  HTTP status: 200
+  Response time: 0.21 seconds
+  Articles found: 1481
+
+[SUCCESS] Phys.org
+  Feed: https://phys.org/rss-feed/
+  HTTP status: 200
+  Response time: 0.15 seconds
+  Articles found: 30
+
+[SUCCESS] Popular Science
+  Feed: https://www.popsci.com/feed/
+  HTTP status: 200
+  Response time: 0.3 seconds
+  Articles found: 67
+
+[FAILED] Princeton University
+  Feed: https://www.princeton.edu/news/rss.xml
+  HTTP status: 403
+  Response time: 0.11 seconds
+  Articles found: 0
+  Error: HTTP 403: Forbidden
+
+[SUCCESS] Quanta Magazine
+  Feed: https://www.quantamagazine.org/feed/
+  HTTP status: 200
+  Response time: 0.08 seconds
+  Articles found: 5
+
+[SUCCESS] Science
+  Feed: https://www.science.org/rss/news_current.xml
+  HTTP status: 200
+  Response time: 0.15 seconds
+  Articles found: 10
+
+[SUCCESS] ScienceAlert
+  Feed: https://www.sciencealert.com/feed
+  HTTP status: 200
+  Response time: 0.42 seconds
+  Articles found: 10
+
+[SUCCESS] ScienceDaily
+  Feed: https://www.sciencedaily.com/rss/all.xml
+  HTTP status: 200
+  Response time: 0.25 seconds
+  Articles found: 60
+
+[SUCCESS] ScienceDaily
+  Feed: https://www.sciencedaily.com/rss/top/science.xml
+  HTTP status: 200
+  Response time: 0.28 seconds
+  Articles found: 60
+
+[FAILED] ScienceDaily
+  Feed: https://www.sciencedaily.com/rss/top/strange_offbeat.xml
+  HTTP status: 404
+  Response time: 0.21 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[FAILED] Scientific American
+  Feed: https://www.scientificamerican.com/feed/
+  HTTP status: 404
+  Response time: 0.31 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[FAILED] Sky & Telescope
+  Feed: https://skyandtelescope.org/feed/
+  HTTP status: 403
+  Response time: 0.17 seconds
+  Articles found: 0
+  Error: HTTP 403: Forbidden
+
+[FAILED] Smithsonian Asian Pacific American Center
+  Feed: https://apa.si.edu/feed/
+  HTTP status: 403
+  Response time: 0.13 seconds
+  Articles found: 0
+  Error: HTTP 403: Forbidden
+
+[FAILED] Smithsonian History
+  Feed: https://www.si.edu/rss
+  HTTP status: 403
+  Response time: 0.13 seconds
+  Articles found: 0
+  Error: HTTP 403: Forbidden
+
+[SUCCESS] Smithsonian Magazine
+  Feed: https://www.smithsonianmag.com/rss/latest_articles/
+  HTTP status: 200
+  Response time: 0.21 seconds
+  Articles found: 10
+
+[FAILED] Smithsonian National Museum of Natural History
+  Feed: https://naturalhistory.si.edu/rss.xml
+  HTTP status: 403
+  Response time: 0.13 seconds
+  Articles found: 0
+  Error: HTTP 403: Forbidden
+
+[FAILED] Smithsonian Ocean
+  Feed: https://ocean.si.edu/rss.xml
+  HTTP status: 403
+  Response time: 0.19 seconds
+  Articles found: 0
+  Error: HTTP 403: Forbidden
+
+[SUCCESS] South China Morning Post
+  Feed: https://www.scmp.com/rss/91/feed
+  HTTP status: 200
+  Response time: 0.46 seconds
+  Articles found: 50
+
+[SUCCESS] Space.com
+  Feed: https://www.space.com/feeds/all
+  HTTP status: 200
+  Response time: 0.52 seconds
+  Articles found: 50
+
+[FAILED] Stanford News
+  Feed: https://news.stanford.edu/feed/
+  HTTP status: 403
+  Response time: 0.11 seconds
+  Articles found: 0
+  Error: HTTP 403: Forbidden
+
+[SUCCESS] TechCrunch
+  Feed: https://techcrunch.com/feed/
+  HTTP status: 200
+  Response time: 0.1 seconds
+  Articles found: 20
+
+[FAILED] The Art Newspaper
+  Feed: https://www.theartnewspaper.com/rss
+  HTTP status: 404
+  Response time: 0.14 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[SUCCESS] The Atlantic
+  Feed: https://www.theatlantic.com/feed/all/
+  HTTP status: 200
+  Response time: 0.17 seconds
+  Articles found: 25
+
+[SUCCESS] The Conversation
+  Feed: https://theconversation.com/us/articles.atom
+  HTTP status: 200
+  Response time: 0.22 seconds
+  Articles found: 50
+
+[SUCCESS] The Economist
+  Feed: https://www.economist.com/the-world-this-week/rss.xml
+  HTTP status: 200
+  Response time: 0.14 seconds
+  Articles found: 300
+
+[SUCCESS] The Guardian
+  Feed: https://www.theguardian.com/science/rss
+  HTTP status: 200
+  Response time: 0.17 seconds
+  Articles found: 26
+
+[SUCCESS] The Guardian
+  Feed: https://www.theguardian.com/world/rss
+  HTTP status: 200
+  Response time: 0.18 seconds
+  Articles found: 45
+
+[SUCCESS] The Hindu
+  Feed: https://www.thehindu.com/feeder/default.rss
+  HTTP status: 200
+  Response time: 0.1 seconds
+  Articles found: 60
+
+[FAILED] The Independent
+  Feed: https://www.independent.co.uk/news/rss
+  HTTP status: Unavailable
+  Response time: 0.33 seconds
+  Articles found: 0
+  Error: ParseError: not well-formed (invalid token): line 1, column 0
+
+[SUCCESS] The Japan Times
+  Feed: https://www.japantimes.co.jp/feed/
+  HTTP status: 200
+  Response time: 0.2 seconds
+  Articles found: 30
+
+[SUCCESS] The Local
+  Feed: https://www.thelocal.com/feed/
+  HTTP status: 200
+  Response time: 1.18 seconds
+  Articles found: 20
+
+[FAILED] The Metropolitan Museum of Art
+  Feed: https://www.metmuseum.org/blogs/rss
+  HTTP status: 429
+  Response time: 0.2 seconds
+  Articles found: 0
+  Error: HTTP 429: Too Many Requests
+
+[FAILED] The Nature Conservancy
+  Feed: https://www.nature.org/en-us/newsroom/rss/
+  HTTP status: Unavailable
+  Response time: 1.01 seconds
+  Articles found: 0
+  Error: ParseError: not well-formed (invalid token): line 78, column 22
+
+[SUCCESS] The New York Times
+  Feed: https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+  HTTP status: 200
+  Response time: 0.08 seconds
+  Articles found: 15
+
+[FAILED] The Planetary Society
+  Feed: https://www.planetary.org/feeds/news
+  HTTP status: 404
+  Response time: 0.16 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[SUCCESS] The Register
+  Feed: https://www.theregister.com/headlines.atom
+  HTTP status: 200
+  Response time: 1.49 seconds
+  Articles found: 50
+
+[FAILED] The Scientist
+  Feed: https://www.the-scientist.com/rss
+  HTTP status: 403
+  Response time: 0.07 seconds
+  Articles found: 0
+  Error: HTTP 403: Forbidden
+
+[SUCCESS] The Telegraph
+  Feed: https://www.telegraph.co.uk/rss.xml
+  HTTP status: 200
+  Response time: 0.13 seconds
+  Articles found: 120
+
+[SUCCESS] The Times of India
+  Feed: https://timesofindia.indiatimes.com/rssfeedstopstories.cms
+  HTTP status: 200
+  Response time: 0.16 seconds
+  Articles found: 47
+
+[SUCCESS] The Verge
+  Feed: https://www.theverge.com/rss/index.xml
+  HTTP status: 200
+  Response time: 0.11 seconds
+  Articles found: 10
+
+[SUCCESS] The Wall Street Journal
+  Feed: https://feeds.a.dj.com/rss/RSSWorldNews.xml
+  HTTP status: 200
+  Response time: 0.09 seconds
+  Articles found: 20
+
+[SUCCESS] Tom's Guide
+  Feed: https://www.tomsguide.com/feeds/all
+  HTTP status: 200
+  Response time: 0.58 seconds
+  Articles found: 50
+
+[FAILED] US Geological Survey
+  Feed: https://www.usgs.gov/news/rss.xml
+  HTTP status: 404
+  Response time: 1.47 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[SUCCESS] Undark
+  Feed: https://undark.org/feed/
+  HTTP status: 200
+  Response time: 0.09 seconds
+  Articles found: 10
+
+[SUCCESS] WIRED
+  Feed: https://www.wired.com/feed/rss
+  HTTP status: 200
+  Response time: 0.06 seconds
+  Articles found: 50
+
+[FAILED] World Wildlife Fund
+  Feed: https://www.worldwildlife.org/press-releases.rss
+  HTTP status: 403
+  Response time: 0.07 seconds
+  Articles found: 0
+  Error: HTTP 403: Forbidden
+
+[FAILED] Yale Environment 360
+  Feed: https://e360.yale.edu/feed
+  HTTP status: 404
+  Response time: 0.35 seconds
+  Articles found: 0
+  Error: HTTP 404: Not Found
+
+[SUCCESS] ZDNET
+  Feed: https://www.zdnet.com/news/rss.xml
+  HTTP status: 200
+  Response time: 0.53 seconds
+  Articles found: 25
+
+[SUCCESS] designboom
+  Feed: https://www.designboom.com/feed/
+  HTTP status: 200
+  Response time: 0.84 seconds
+  Articles found: 10
+
+------------------------------------------------------------------------
+Successful: 78
+Failed: 35
+========================================================================

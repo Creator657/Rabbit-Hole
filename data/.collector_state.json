@@ -1,0 +1,21 @@
+{
+  "last_run_date": "2026-12-19",
+  "daily_run_number": 1,
+  "total_runs": 1,
+  "archive_date": "2026-12-19",
+  "known_fact_ids": [
+    "fact-001",
+    "fact-002",
+    "fact-003",
+    "fact-004",
+    "fact-005",
+    "fact-006",
+    "fact-007",
+    "fact-008",
+    "fact-009",
+    "fact-010",
+    "fact-011",
+    "fact-012"
+  ],
+  "fact_tracking_initialized": true
+}

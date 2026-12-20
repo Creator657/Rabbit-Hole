@@ -1,0 +1,1012 @@
+{
+  "generated_at": "2026-12-20T00:35:29.381813+00:00",
+  "configured_publishers": 111,
+  "enabled_publishers": 110,
+  "working_publishers": 76,
+  "working_publisher_count": 76,
+  "failed_publishers": 34,
+  "feeds_attempted": 113,
+  "successful_feeds": 78,
+  "failed_feeds": 35,
+  "publishers": [
+    {
+      "id": "bbc-news",
+      "name": "BBC News",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 31
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "nasa",
+      "name": "NASA",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "science-daily",
+      "name": "ScienceDaily",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 2,
+      "failed_feeds": 1,
+      "article_count": 120
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "the-guardian",
+      "name": "The Guardian",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 2,
+      "failed_feeds": 0,
+      "article_count": 71
+    },
+    {
+      "id": "associated-press",
+      "name": "Associated Press",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "reuters",
+      "name": "Reuters",
+      "enabled": false,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 0,
+      "article_count": 0
+    },
+    {
+      "id": "abc-news",
+      "name": "ABC News",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 25
+    },
+    {
+      "id": "cbs-news",
+      "name": "CBS News",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 30
+    },
+    {
+      "id": "nbc-news",
+      "name": "NBC News",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 25
+    },
+    {
+      "id": "abc-science",
+      "name": "ABC Science",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 25
+    },
+    {
+      "id": "bbc-science",
+      "name": "BBC Science",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 42
+    },
+    {
+      "id": "bbc-technology",
+      "name": "BBC Technology",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 21
+    },
+    {
+      "id": "mit-news",
+      "name": "MIT News",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 50
+    },
+    {
+      "id": "smithsonian",
+      "name": "Smithsonian Magazine",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "smithsonian-ocean",
+      "name": "Smithsonian Ocean",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "national-geographic",
+      "name": "National Geographic",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "noaa",
+      "name": "NOAA",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "noaa-ocean",
+      "name": "NOAA Ocean Exploration",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "noaa-climate",
+      "name": "NOAA Climate",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "usgs",
+      "name": "US Geological Survey",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "national-weather-service",
+      "name": "National Weather Service",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 1
+    },
+    {
+      "id": "space-com",
+      "name": "Space.com",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 50
+    },
+    {
+      "id": "phys-org",
+      "name": "Phys.org",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 30
+    },
+    {
+      "id": "new-scientist",
+      "name": "New Scientist",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "scientific-american",
+      "name": "Scientific American",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 75
+    },
+    {
+      "id": "science-news",
+      "name": "Science",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "eos",
+      "name": "Eos",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 15
+    },
+    {
+      "id": "the-conversation",
+      "name": "The Conversation",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 50
+    },
+    {
+      "id": "popsci",
+      "name": "Popular Science",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 67
+    },
+    {
+      "id": "arstechnica",
+      "name": "Ars Technica",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 20
+    },
+    {
+      "id": "wired",
+      "name": "WIRED",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 50
+    },
+    {
+      "id": "engadget",
+      "name": "Engadget",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 20
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 20
+    },
+    {
+      "id": "hacker-news",
+      "name": "Hacker News",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 20
+    },
+    {
+      "id": "github-blog",
+      "name": "GitHub Blog",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "microsoft-blog",
+      "name": "Microsoft",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "google-blog",
+      "name": "Google",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 20
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 1481
+    },
+    {
+      "id": "apple-newsroom",
+      "name": "Apple Newsroom",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 20
+    },
+    {
+      "id": "mozilla",
+      "name": "Mozilla",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 21
+    },
+    {
+      "id": "android-developers",
+      "name": "Android Developers",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 20
+    },
+    {
+      "id": "cnet",
+      "name": "CNET",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 25
+    },
+    {
+      "id": "tomsguide",
+      "name": "Tom's Guide",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 50
+    },
+    {
+      "id": "the-register",
+      "name": "The Register",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 50
+    },
+    {
+      "id": "zdnet",
+      "name": "ZDNET",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 25
+    },
+    {
+      "id": "lifehacker",
+      "name": "Lifehacker",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 100
+    },
+    {
+      "id": "mental-floss",
+      "name": "Mental Floss",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "atlas-obscura",
+      "name": "Atlas Obscura",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 27
+    },
+    {
+      "id": "interesting-engineering",
+      "name": "Interesting Engineering",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "futurism",
+      "name": "Futurism",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 94
+    },
+    {
+      "id": "iflscience",
+      "name": "IFLScience",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "sciencealert",
+      "name": "ScienceAlert",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "quanta-magazine",
+      "name": "Quanta Magazine",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 5
+    },
+    {
+      "id": "undark",
+      "name": "Undark",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "yale-environment",
+      "name": "Yale Environment 360",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "cornell-chronicle",
+      "name": "Cornell Chronicle",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "stanford-news",
+      "name": "Stanford News",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "harvard-gazette",
+      "name": "Harvard Gazette",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "princeton-news",
+      "name": "Princeton University",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "caltech-news",
+      "name": "Caltech",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "esa",
+      "name": "European Space Agency",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 15
+    },
+    {
+      "id": "jpl",
+      "name": "NASA Jet Propulsion Laboratory",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "national-park-service",
+      "name": "National Park Service",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "smithsonian-nmnh",
+      "name": "Smithsonian National Museum of Natural History",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "met-museum",
+      "name": "The Metropolitan Museum of Art",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "louvre",
+      "name": "Louvre",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "smithsonian-history",
+      "name": "Smithsonian History",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "history-extra",
+      "name": "History Extra",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "historynet",
+      "name": "HistoryNet",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 20
+    },
+    {
+      "id": "archaeology-magazine",
+      "name": "Archaeology Magazine",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "ancient-origins",
+      "name": "Ancient Origins",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "smithsonian-asia",
+      "name": "Smithsonian Asian Pacific American Center",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "arts-journal",
+      "name": "The Art Newspaper",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "designboom",
+      "name": "designboom",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "hyperallergic",
+      "name": "Hyperallergic",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "the-planetary-society",
+      "name": "The Planetary Society",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "earthsky",
+      "name": "EarthSky",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "astronomy-now",
+      "name": "Astronomy Now",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "sky-and-telescope",
+      "name": "Sky & Telescope",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "astronomy-magazine",
+      "name": "Astronomy Magazine",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "earth-institute",
+      "name": "Columbia Climate School",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "inside-climate",
+      "name": "Inside Climate News",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "mongabay",
+      "name": "Mongabay",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 32
+    },
+    {
+      "id": "audubon",
+      "name": "National Audubon Society",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 25
+    },
+    {
+      "id": "birdlife",
+      "name": "BirdLife International",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 9
+    },
+    {
+      "id": "world-wildlife-fund",
+      "name": "World Wildlife Fund",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "national-wildlife-federation",
+      "name": "National Wildlife Federation",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "audubon-magazine",
+      "name": "Audubon Magazine",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "the-nature-conservancy",
+      "name": "The Nature Conservancy",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "national-geographic-science",
+      "name": "National Geographic Science",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "discover-magazine",
+      "name": "Discover Magazine",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "the-scientist",
+      "name": "The Scientist",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "the-economist",
+      "name": "The Economist",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 300
+    },
+    {
+      "id": "al-jazeera",
+      "name": "Al Jazeera",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 25
+    },
+    {
+      "id": "dw",
+      "name": "Deutsche Welle",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 135
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 24
+    },
+    {
+      "id": "the-japan-times",
+      "name": "The Japan Times",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 30
+    },
+    {
+      "id": "the-local",
+      "name": "The Local",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 20
+    },
+    {
+      "id": "the-hindu",
+      "name": "The Hindu",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 60
+    },
+    {
+      "id": "times-of-india",
+      "name": "The Times of India",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 47
+    },
+    {
+      "id": "south-china-morning-post",
+      "name": "South China Morning Post",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 50
+    },
+    {
+      "id": "the-independent",
+      "name": "The Independent",
+      "enabled": true,
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
+    },
+    {
+      "id": "the-telegraph",
+      "name": "The Telegraph",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 120
+    },
+    {
+      "id": "financial-times",
+      "name": "Financial Times",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 7
+    },
+    {
+      "id": "wall-street-journal",
+      "name": "The Wall Street Journal",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 20
+    },
+    {
+      "id": "marketwatch",
+      "name": "MarketWatch",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 10
+    },
+    {
+      "id": "the-atlantic",
+      "name": "The Atlantic",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 25
+    },
+    {
+      "id": "new-york-times",
+      "name": "The New York Times",
+      "enabled": true,
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 15
+    }
+  ]
+}
