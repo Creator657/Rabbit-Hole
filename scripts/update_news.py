@@ -455,6 +455,10 @@ def select_varied_stories(stories):
 
         if len(selected) >= MAX_STORIES:
             break
+
+    return selected
+
+
 # ============================================================
 # FEED FETCHING
 # ============================================================
@@ -872,8 +876,9 @@ def merge_articles(old_stories, incoming_stories):
     selected = select_varied_stories(all_stories)
 
     return selected, new_articles
-    return selected
-    # ============================================================
+
+
+# ============================================================
 # MASTER ERROR LOG
 # ============================================================
 
