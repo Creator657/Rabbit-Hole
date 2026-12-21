@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T06:34:05.780624+00:00",
+  "generated_at": "2026-12-21T14:50:02.587675+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
-  "working_publishers": 81,
-  "working_publisher_count": 81,
-  "failed_publishers": 29,
+  "working_publishers": 82,
+  "working_publisher_count": 82,
+  "failed_publishers": 28,
   "feeds_attempted": 113,
-  "successful_feeds": 83,
-  "failed_feeds": 30,
+  "successful_feeds": 84,
+  "failed_feeds": 29,
   "publishers": [
     {
       "id": "bbc-news",
@@ -16,7 +16,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 33
+      "article_count": 35
     },
     {
       "id": "npr",
@@ -61,7 +61,7 @@
       "working": true,
       "successful_feeds": 2,
       "failed_feeds": 0,
-      "article_count": 73
+      "article_count": 74
     },
     {
       "id": "associated-press",
@@ -337,10 +337,10 @@
       "id": "hacker-news",
       "name": "Hacker News",
       "enabled": true,
-      "working": false,
-      "successful_feeds": 0,
-      "failed_feeds": 1,
-      "article_count": 0
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 20
     },
     {
       "id": "github-blog",
@@ -376,7 +376,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 1481
+      "article_count": 1484
     },
     {
       "id": "apple-newsroom",
@@ -484,7 +484,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 93
+      "article_count": 90
     },
     {
       "id": "iflscience",
@@ -934,7 +934,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 45
+      "article_count": 47
     },
     {
       "id": "south-china-morning-post",
@@ -970,7 +970,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 9
+      "article_count": 8
     },
     {
       "id": "wall-street-journal",
@@ -1006,7 +1006,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 17
+      "article_count": 19
     }
   ]
 }
