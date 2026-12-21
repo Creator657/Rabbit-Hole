@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T06:31:48.610914+00:00",
+  "generated_at": "2026-12-21T06:34:05.780624+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
-  "working_publishers": 80,
-  "working_publisher_count": 80,
-  "failed_publishers": 30,
+  "working_publishers": 81,
+  "working_publisher_count": 81,
+  "failed_publishers": 29,
   "feeds_attempted": 113,
-  "successful_feeds": 82,
-  "failed_feeds": 31,
+  "successful_feeds": 83,
+  "failed_feeds": 30,
   "publishers": [
     {
       "id": "bbc-news",
@@ -364,10 +364,10 @@
       "id": "google-blog",
       "name": "Google",
       "enabled": true,
-      "working": false,
-      "successful_feeds": 0,
-      "failed_feeds": 1,
-      "article_count": 0
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 20
     },
     {
       "id": "openai",
