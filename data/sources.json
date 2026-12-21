@@ -244,7 +244,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.nationalgeographic.com/content/natgeo/en_us/index.rss",
+          "url": "https://www.nationalgeographic.com/rss.xml",
           "label": "Latest"
         }
       ]
@@ -283,7 +283,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.climate.gov/news-features/feed",
+          "url": "https://www.climate.gov/news-features/feed.rss",
           "label": "Climate news"
         }
       ]
@@ -296,7 +296,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.usgs.gov/news/rss.xml",
+          "url": "https://www.usgs.gov/news/news-releases/feed",
           "label": "USGS news"
         }
       ]
@@ -361,7 +361,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.scientificamerican.com/feed/",
+          "url": "https://www.scientificamerican.com/platform/syndication/rss/",
           "label": "Latest"
         }
       ]
@@ -660,7 +660,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.mentalfloss.com/rss",
+          "url": "https://www.mentalfloss.com/rss.xml",
           "label": "Latest"
         }
       ]
@@ -764,7 +764,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://e360.yale.edu/feed",
+          "url": "https://e360.yale.edu/feed/",
           "label": "Latest"
         }
       ]
@@ -803,7 +803,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://news.harvard.edu/gazette/story/feed/",
+          "url": "https://news.harvard.edu/gazette/feed/",
           "label": "Latest"
         }
       ]
@@ -829,7 +829,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.caltech.edu/about/news/rss.xml",
+          "url": "https://www.caltech.edu/news/rss",
           "label": "News"
         }
       ]
@@ -868,7 +868,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.nps.gov/feeds/news.xml",
+          "url": "https://www.nps.gov/feeds/getNewsRelease.cfm",
           "label": "News"
         }
       ]
@@ -998,7 +998,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.theartnewspaper.com/rss",
+          "url": "https://www.theartnewspaper.com/feed",
           "label": "Latest"
         }
       ]
@@ -1024,7 +1024,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://hyperallergic.com/feed/",
+          "url": "https://hyperallergic.com/rss/",
           "label": "Latest"
         }
       ]
@@ -1037,7 +1037,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.planetary.org/feeds/news",
+          "url": "https://www.planetary.org/rss.xml",
           "label": "News"
         }
       ]
@@ -1193,7 +1193,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.audubon.org/news/rss.xml",
+          "url": "https://www.audubon.org/rss.xml",
           "label": "News"
         }
       ]
@@ -1219,7 +1219,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.nationalgeographic.com/science/index.rss",
+          "url": "https://www.nationalgeographic.com/rss.xml",
           "label": "Science"
         }
       ]
