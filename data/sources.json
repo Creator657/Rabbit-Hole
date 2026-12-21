@@ -244,7 +244,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.nationalgeographic.com/rss.xml",
+          "url": "https://www.nationalgeographic.com/content/natgeo/en_us/index.rss",
           "label": "Latest"
         }
       ]
@@ -283,7 +283,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.climate.gov/news-features/feed.rss",
+          "url": "https://www.climate.gov/news-features/feed",
           "label": "Climate news"
         }
       ]
@@ -296,7 +296,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.usgs.gov/news/news-releases/feed",
+          "url": "https://www.usgs.gov/news/rss.xml",
           "label": "USGS news"
         }
       ]
@@ -764,7 +764,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://e360.yale.edu/feed/",
+          "url": "https://e360.yale.edu/feed",
           "label": "Latest"
         }
       ]
@@ -868,7 +868,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.nps.gov/feeds/getNewsRelease.cfm",
+          "url": "https://www.nps.gov/feeds/news.xml",
           "label": "News"
         }
       ]
@@ -998,7 +998,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.theartnewspaper.com/feed",
+          "url": "https://www.theartnewspaper.com/rss",
           "label": "Latest"
         }
       ]
@@ -1037,7 +1037,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.planetary.org/rss.xml",
+          "url": "https://www.planetary.org/feeds/news",
           "label": "News"
         }
       ]
@@ -1219,7 +1219,7 @@
       "enabled": true,
       "feeds": [
         {
-          "url": "https://www.nationalgeographic.com/rss.xml",
+          "url": "https://www.nationalgeographic.com/science/index.rss",
           "label": "Science"
         }
       ]
