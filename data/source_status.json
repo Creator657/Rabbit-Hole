@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:03:35.029646+00:00",
+  "generated_at": "2026-12-21T06:26:35.620848+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
   "working_publishers": 75,
@@ -16,7 +16,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 35
+      "article_count": 33
     },
     {
       "id": "npr",
@@ -427,10 +427,10 @@
       "id": "the-register",
       "name": "The Register",
       "enabled": true,
-      "working": false,
-      "successful_feeds": 0,
-      "failed_feeds": 1,
-      "article_count": 0
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 50
     },
     {
       "id": "zdnet",
@@ -913,10 +913,10 @@
       "id": "the-local",
       "name": "The Local",
       "enabled": true,
-      "working": true,
-      "successful_feeds": 1,
-      "failed_feeds": 0,
-      "article_count": 20
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
     },
     {
       "id": "the-hindu",
