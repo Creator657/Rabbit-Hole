@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T21:23:22.168114+00:00",
+  "generated_at": "2026-12-21T05:03:35.029646+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
-  "working_publishers": 76,
-  "working_publisher_count": 76,
-  "failed_publishers": 34,
+  "working_publishers": 75,
+  "working_publisher_count": 75,
+  "failed_publishers": 35,
   "feeds_attempted": 113,
-  "successful_feeds": 78,
-  "failed_feeds": 35,
+  "successful_feeds": 77,
+  "failed_feeds": 36,
   "publishers": [
     {
       "id": "bbc-news",
@@ -16,7 +16,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 28
+      "article_count": 35
     },
     {
       "id": "npr",
@@ -295,7 +295,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 62
+      "article_count": 60
     },
     {
       "id": "arstechnica",
@@ -427,10 +427,10 @@
       "id": "the-register",
       "name": "The Register",
       "enabled": true,
-      "working": true,
-      "successful_feeds": 1,
-      "failed_feeds": 0,
-      "article_count": 50
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
     },
     {
       "id": "zdnet",
@@ -934,7 +934,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 47
+      "article_count": 45
     },
     {
       "id": "south-china-morning-post",
@@ -1006,7 +1006,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 12
+      "article_count": 17
     }
   ]
 }
