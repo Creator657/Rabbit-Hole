@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T06:26:35.620848+00:00",
+  "generated_at": "2026-12-21T06:31:48.610914+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
-  "working_publishers": 75,
-  "working_publisher_count": 75,
-  "failed_publishers": 35,
+  "working_publishers": 80,
+  "working_publisher_count": 80,
+  "failed_publishers": 30,
   "feeds_attempted": 113,
-  "successful_feeds": 77,
-  "failed_feeds": 36,
+  "successful_feeds": 82,
+  "failed_feeds": 31,
   "publishers": [
     {
       "id": "bbc-news",
@@ -247,10 +247,10 @@
       "id": "scientific-american",
       "name": "Scientific American",
       "enabled": true,
-      "working": false,
-      "successful_feeds": 0,
-      "failed_feeds": 1,
-      "article_count": 0
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 50
     },
     {
       "id": "nature",
@@ -337,10 +337,10 @@
       "id": "hacker-news",
       "name": "Hacker News",
       "enabled": true,
-      "working": true,
-      "successful_feeds": 1,
-      "failed_feeds": 0,
-      "article_count": 20
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
     },
     {
       "id": "github-blog",
@@ -364,10 +364,10 @@
       "id": "google-blog",
       "name": "Google",
       "enabled": true,
-      "working": true,
-      "successful_feeds": 1,
-      "failed_feeds": 0,
-      "article_count": 20
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
     },
     {
       "id": "openai",
@@ -454,10 +454,10 @@
       "id": "mental-floss",
       "name": "Mental Floss",
       "enabled": true,
-      "working": false,
-      "successful_feeds": 0,
-      "failed_feeds": 1,
-      "article_count": 0
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 77
     },
     {
       "id": "atlas-obscura",
@@ -553,10 +553,10 @@
       "id": "harvard-gazette",
       "name": "Harvard Gazette",
       "enabled": true,
-      "working": false,
-      "successful_feeds": 0,
-      "failed_feeds": 1,
-      "article_count": 0
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 50
     },
     {
       "id": "princeton-news",
@@ -571,10 +571,10 @@
       "id": "caltech-news",
       "name": "Caltech",
       "enabled": true,
-      "working": false,
-      "successful_feeds": 0,
-      "failed_feeds": 1,
-      "article_count": 0
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 12
     },
     {
       "id": "esa",
@@ -706,10 +706,10 @@
       "id": "hyperallergic",
       "name": "Hyperallergic",
       "enabled": true,
-      "working": false,
-      "successful_feeds": 0,
-      "failed_feeds": 1,
-      "article_count": 0
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 15
     },
     {
       "id": "the-planetary-society",
@@ -823,10 +823,10 @@
       "id": "audubon-magazine",
       "name": "Audubon Magazine",
       "enabled": true,
-      "working": false,
-      "successful_feeds": 0,
-      "failed_feeds": 1,
-      "article_count": 0
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 25
     },
     {
       "id": "the-nature-conservancy",
@@ -913,10 +913,10 @@
       "id": "the-local",
       "name": "The Local",
       "enabled": true,
-      "working": false,
-      "successful_feeds": 0,
-      "failed_feeds": 1,
-      "article_count": 0
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 20
     },
     {
       "id": "the-hindu",
