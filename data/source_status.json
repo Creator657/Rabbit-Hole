@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T13:49:19.371506+00:00",
+  "generated_at": "2026-12-22T22:54:39.927207+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
-  "working_publishers": 81,
-  "working_publisher_count": 81,
-  "failed_publishers": 29,
+  "working_publishers": 82,
+  "working_publisher_count": 82,
+  "failed_publishers": 28,
   "feeds_attempted": 113,
-  "successful_feeds": 83,
-  "failed_feeds": 30,
+  "successful_feeds": 84,
+  "failed_feeds": 29,
   "publishers": [
     {
       "id": "bbc-news",
@@ -16,7 +16,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 37
+      "article_count": 38
     },
     {
       "id": "npr",
@@ -61,7 +61,7 @@
       "working": true,
       "successful_feeds": 2,
       "failed_feeds": 0,
-      "article_count": 73
+      "article_count": 72
     },
     {
       "id": "associated-press",
@@ -124,7 +124,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 42
+      "article_count": 41
     },
     {
       "id": "bbc-technology",
@@ -295,7 +295,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 60
+      "article_count": 65
     },
     {
       "id": "arstechnica",
@@ -376,7 +376,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 1487
+      "article_count": 1490
     },
     {
       "id": "apple-newsroom",
@@ -889,7 +889,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 135
+      "article_count": 136
     },
     {
       "id": "france24",
@@ -913,10 +913,10 @@
       "id": "the-local",
       "name": "The Local",
       "enabled": true,
-      "working": false,
-      "successful_feeds": 0,
-      "failed_feeds": 1,
-      "article_count": 0
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 20
     },
     {
       "id": "the-hindu",
@@ -934,7 +934,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 46
+      "article_count": 45
     },
     {
       "id": "south-china-morning-post",
@@ -970,7 +970,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 11
+      "article_count": 10
     },
     {
       "id": "wall-street-journal",
@@ -1006,7 +1006,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 18
+      "article_count": 25
     }
   ]
 }
