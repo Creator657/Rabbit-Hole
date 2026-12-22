@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:50:02.587675+00:00",
+  "generated_at": "2026-12-22T00:19:37.900631+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
   "working_publishers": 82,
@@ -16,7 +16,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 35
+      "article_count": 38
     },
     {
       "id": "npr",
@@ -376,7 +376,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 1484
+      "article_count": 1486
     },
     {
       "id": "apple-newsroom",
@@ -889,7 +889,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 135
+      "article_count": 134
     },
     {
       "id": "france24",
@@ -970,7 +970,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 8
+      "article_count": 9
     },
     {
       "id": "wall-street-journal",
@@ -1006,7 +1006,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 19
+      "article_count": 18
     }
   ]
 }
