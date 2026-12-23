@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:42:11.155722+00:00",
+  "generated_at": "2026-12-23T13:30:23.051008+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
   "working_publishers": 82,
@@ -295,7 +295,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 65
+      "article_count": 64
     },
     {
       "id": "arstechnica",
@@ -457,7 +457,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 77
+      "article_count": 76
     },
     {
       "id": "atlas-obscura",
@@ -970,7 +970,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 8
+      "article_count": 9
     },
     {
       "id": "wall-street-journal",
@@ -1006,7 +1006,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 24
+      "article_count": 22
     }
   ]
 }
