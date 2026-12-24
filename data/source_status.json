@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:46:13.533347+00:00",
+  "generated_at": "2026-12-24T05:44:46.655746+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
   "working_publishers": 82,
@@ -16,7 +16,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 41
+      "article_count": 39
     },
     {
       "id": "npr",
@@ -124,7 +124,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 41
+      "article_count": 42
     },
     {
       "id": "bbc-technology",
@@ -295,7 +295,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 70
+      "article_count": 71
     },
     {
       "id": "arstechnica",
@@ -376,7 +376,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 1491
+      "article_count": 1492
     },
     {
       "id": "apple-newsroom",
@@ -889,7 +889,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 132
+      "article_count": 130
     },
     {
       "id": "france24",
@@ -934,7 +934,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 46
+      "article_count": 44
     },
     {
       "id": "south-china-morning-post",
@@ -970,7 +970,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 8
+      "article_count": 10
     },
     {
       "id": "wall-street-journal",
@@ -1006,7 +1006,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 21
+      "article_count": 20
     }
   ]
 }
