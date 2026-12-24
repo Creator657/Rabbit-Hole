@@ -7,14 +7,14 @@
       "feed_url": "https://www.ancient-origins.net/rss.xml",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -134,6 +134,13 @@
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
           "detail": "ParseError: undefined entity: line 19, column 1241"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
+          "detail": "ParseError: undefined entity: line 19, column 1241"
         }
       ]
     },
@@ -144,14 +151,14 @@
       "feed_url": "https://apnews.com/hub/ap-top-news?output=rss",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -270,6 +277,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 403: Forbidden"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 403: Forbidden"
         }
       ]
@@ -415,14 +429,14 @@
       "feed_url": "https://news.cornell.edu/rss",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -541,6 +555,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "ParseError: not well-formed (invalid token): line 7, column 42"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "ParseError: not well-formed (invalid token): line 7, column 42"
         }
       ]
@@ -552,14 +573,14 @@
       "feed_url": "https://www.discovermagazine.com/feed",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -678,6 +699,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 403: Forbidden"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 403: Forbidden"
         }
       ]
@@ -823,14 +851,14 @@
       "feed_url": "https://www.iflscience.com/rss",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -949,6 +977,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 403: Forbidden"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 403: Forbidden"
         }
       ]
@@ -960,14 +995,14 @@
       "feed_url": "https://www.louvre.fr/en/rss.xml",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -1086,6 +1121,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 404: Not Found"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 404: Not Found"
         }
       ]
@@ -1164,14 +1206,14 @@
       "feed_url": "https://www.jpl.nasa.gov/feeds/news/",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -1290,6 +1332,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 403: Forbidden"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 403: Forbidden"
         }
       ]
@@ -1301,14 +1350,14 @@
       "feed_url": "https://www.climate.gov/news-features/feed",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 16,
-      "cycle_occurrences": 16,
+      "lifetime_occurrences": 17,
+      "cycle_occurrences": 17,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -1420,6 +1469,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 404: Not Found"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 404: Not Found"
         }
       ]
@@ -1431,14 +1487,14 @@
       "feed_url": "https://oceanexplorer.noaa.gov/rss.xml",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -1557,6 +1613,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 404: Not Found"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 404: Not Found"
         }
       ]
@@ -1568,14 +1631,14 @@
       "feed_url": "https://www.nationalgeographic.com/content/natgeo/en_us/index.rss",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 16,
-      "cycle_occurrences": 16,
+      "lifetime_occurrences": 17,
+      "cycle_occurrences": 17,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -1687,6 +1750,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 404: Not Found"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 404: Not Found"
         }
       ]
@@ -1698,14 +1768,14 @@
       "feed_url": "https://www.nationalgeographic.com/science/index.rss",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 16,
-      "cycle_occurrences": 16,
+      "lifetime_occurrences": 17,
+      "cycle_occurrences": 17,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -1817,6 +1887,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 404: Not Found"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 404: Not Found"
         }
       ]
@@ -1828,14 +1905,14 @@
       "feed_url": "https://www.nps.gov/feeds/news.xml",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 16,
-      "cycle_occurrences": 16,
+      "lifetime_occurrences": 17,
+      "cycle_occurrences": 17,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -1948,6 +2025,13 @@
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
           "detail": "TimeoutError: The read operation timed out"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
+          "detail": "HTTP 404: Not Found"
         }
       ]
     },
@@ -1958,14 +2042,14 @@
       "feed_url": "https://www.princeton.edu/news/rss.xml",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -2084,6 +2168,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 403: Forbidden"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 403: Forbidden"
         }
       ]
@@ -2095,14 +2186,14 @@
       "feed_url": "https://www.sciencedaily.com/rss/top/strange_offbeat.xml",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -2221,6 +2312,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 404: Not Found"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 404: Not Found"
         }
       ]
@@ -2299,14 +2397,14 @@
       "feed_url": "https://skyandtelescope.org/feed/",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -2425,6 +2523,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 403: Forbidden"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 403: Forbidden"
         }
       ]
@@ -2436,14 +2541,14 @@
       "feed_url": "https://apa.si.edu/feed/",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -2562,6 +2667,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 403: Forbidden"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 403: Forbidden"
         }
       ]
@@ -2573,14 +2685,14 @@
       "feed_url": "https://www.si.edu/rss",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -2699,6 +2811,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 403: Forbidden"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 403: Forbidden"
         }
       ]
@@ -2710,14 +2829,14 @@
       "feed_url": "https://naturalhistory.si.edu/rss.xml",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -2836,6 +2955,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 403: Forbidden"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 403: Forbidden"
         }
       ]
@@ -2847,14 +2973,14 @@
       "feed_url": "https://ocean.si.edu/rss.xml",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -2973,6 +3099,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 403: Forbidden"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 403: Forbidden"
         }
       ]
@@ -2984,14 +3117,14 @@
       "feed_url": "https://news.stanford.edu/feed/",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -3110,6 +3243,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 403: Forbidden"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 403: Forbidden"
         }
       ]
@@ -3121,14 +3261,14 @@
       "feed_url": "https://www.theartnewspaper.com/rss",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 16,
-      "cycle_occurrences": 16,
+      "lifetime_occurrences": 17,
+      "cycle_occurrences": 17,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -3240,6 +3380,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 404: Not Found"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 404: Not Found"
         }
       ]
@@ -3251,14 +3398,14 @@
       "feed_url": "https://www.independent.co.uk/news/rss",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -3377,6 +3524,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "ParseError: not well-formed (invalid token): line 1, column 0"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "ParseError: not well-formed (invalid token): line 1, column 0"
         }
       ]
@@ -3388,14 +3542,14 @@
       "feed_url": "https://www.metmuseum.org/blogs/rss",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -3514,6 +3668,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 429: Too Many Requests"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 429: Too Many Requests"
         }
       ]
@@ -3525,14 +3686,14 @@
       "feed_url": "https://www.nature.org/en-us/newsroom/rss/",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -3651,6 +3812,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "ParseError: not well-formed (invalid token): line 78, column 22"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "ParseError: not well-formed (invalid token): line 78, column 22"
         }
       ]
@@ -3662,14 +3830,14 @@
       "feed_url": "https://www.planetary.org/feeds/news",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 16,
-      "cycle_occurrences": 16,
+      "lifetime_occurrences": 17,
+      "cycle_occurrences": 17,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -3781,6 +3949,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 404: Not Found"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 404: Not Found"
         }
       ]
@@ -3792,14 +3967,14 @@
       "feed_url": "https://www.the-scientist.com/rss",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -3918,6 +4093,13 @@
           "run": 3,
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
+          "detail": "HTTP 403: Forbidden"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
           "detail": "HTTP 403: Forbidden"
         }
       ]
@@ -3929,14 +4111,14 @@
       "feed_url": "https://www.usgs.gov/news/rss.xml",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 16,
-      "cycle_occurrences": 16,
+      "lifetime_occurrences": 17,
+      "cycle_occurrences": 17,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -4049,6 +4231,13 @@
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
           "detail": "TimeoutError: The read operation timed out"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
+          "detail": "HTTP 404: Not Found"
         }
       ]
     },
@@ -4059,14 +4248,14 @@
       "feed_url": "https://www.worldwildlife.org/press-releases.rss",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 17,
-      "cycle_occurrences": 17,
+      "lifetime_occurrences": 18,
+      "cycle_occurrences": 18,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -4186,6 +4375,13 @@
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
           "detail": "HTTP 403: Forbidden"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
+          "detail": "HTTP 403: Forbidden"
         }
       ]
     },
@@ -4196,14 +4392,14 @@
       "feed_url": "https://e360.yale.edu/feed",
       "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 16,
-      "cycle_occurrences": 16,
+      "lifetime_occurrences": 17,
+      "cycle_occurrences": 17,
       "first_occurrence": "2026-12-19T16:35:29.382605-08:00",
-      "last_occurrence": "2026-12-23T21:44:46.656599-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 17,
-      "last_seen_at": "2026-12-23T21:44:46.656599-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/19/2026",
@@ -4316,6 +4512,13 @@
           "total_run": 17,
           "timestamp": "2026-12-23T21:44:46-08:00",
           "detail": "HTTP 404: Not Found"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
+          "detail": "HTTP 404: Not Found"
         }
       ]
     },
@@ -4324,16 +4527,16 @@
       "description": "Couldn't reach The Register",
       "publisher": "The Register",
       "feed_url": "https://www.theregister.com/headlines.atom",
-      "status": "RESOLVED",
-      "previous_status": "RECENT",
-      "lifetime_occurrences": 1,
+      "status": "RECENT",
+      "previous_status": "RESOLVED",
+      "lifetime_occurrences": 2,
       "cycle_occurrences": 1,
       "first_occurrence": "2026-12-20T21:03:35.030422-08:00",
-      "last_occurrence": "2026-12-20T21:03:35.030422-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "2026-12-23T14:46:13.534386-08:00",
       "resolution": "Automatically resolved: 10 collection runs without recurrence.",
-      "last_seen_run": 6,
-      "last_seen_at": "2026-12-20T21:03:35.030422-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/20/2026",
@@ -4341,6 +4544,13 @@
           "total_run": 6,
           "timestamp": "2026-12-20T21:03:35-08:00",
           "detail": "ParseError: not well-formed (invalid token): line 7, column 22"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
+          "detail": "HTTP 403: Forbidden"
         }
       ]
     },
@@ -4349,16 +4559,16 @@
       "description": "Couldn't reach The Local",
       "publisher": "The Local",
       "feed_url": "https://www.thelocal.com/feed/",
-      "status": "RECENT",
+      "status": "CHRONIC",
       "previous_status": "NONE",
-      "lifetime_occurrences": 2,
-      "cycle_occurrences": 2,
+      "lifetime_occurrences": 3,
+      "cycle_occurrences": 3,
       "first_occurrence": "2026-12-20T22:26:35.621719-08:00",
-      "last_occurrence": "2026-12-22T05:49:19.372237-08:00",
+      "last_occurrence": "2026-12-24T05:38:07.995020-08:00",
       "resolution_date": "",
       "resolution": "",
-      "last_seen_run": 12,
-      "last_seen_at": "2026-12-22T05:49:19.372237-08:00",
+      "last_seen_run": 18,
+      "last_seen_at": "2026-12-24T05:38:07.995020-08:00",
       "occurrences": [
         {
           "date": "12/20/2026",
@@ -4373,6 +4583,13 @@
           "total_run": 12,
           "timestamp": "2026-12-22T05:49:19-08:00",
           "detail": "HTTP 403: Forbidden"
+        },
+        {
+          "date": "12/24/2026",
+          "run": 1,
+          "total_run": 18,
+          "timestamp": "2026-12-24T05:38:07-08:00",
+          "detail": "HTTP 403: Forbidden"
         }
       ]
     },
@@ -4381,14 +4598,14 @@
       "description": "Couldn't reach Google",
       "publisher": "Google",
       "feed_url": "https://blog.google/rss/",
-      "status": "RECENT",
-      "previous_status": "NONE",
+      "status": "RESOLVED",
+      "previous_status": "RECENT",
       "lifetime_occurrences": 1,
       "cycle_occurrences": 1,
       "first_occurrence": "2026-12-20T22:31:48.611712-08:00",
       "last_occurrence": "2026-12-20T22:31:48.611712-08:00",
-      "resolution_date": "",
-      "resolution": "",
+      "resolution_date": "2026-12-24T05:38:07.995020-08:00",
+      "resolution": "Automatically resolved: 3 days without recurrence.",
       "last_seen_run": 8,
       "last_seen_at": "2026-12-20T22:31:48.611712-08:00",
       "occurrences": [
@@ -4406,14 +4623,14 @@
       "description": "Couldn't reach Hacker News",
       "publisher": "Hacker News",
       "feed_url": "https://hnrss.org/frontpage",
-      "status": "RECENT",
-      "previous_status": "NONE",
+      "status": "RESOLVED",
+      "previous_status": "RECENT",
       "lifetime_occurrences": 2,
       "cycle_occurrences": 2,
       "first_occurrence": "2026-12-20T22:31:48.611712-08:00",
       "last_occurrence": "2026-12-20T22:34:05.781433-08:00",
-      "resolution_date": "",
-      "resolution": "",
+      "resolution_date": "2026-12-24T05:38:07.995020-08:00",
+      "resolution": "Automatically resolved: 3 days without recurrence.",
       "last_seen_run": 9,
       "last_seen_at": "2026-12-20T22:34:05.781433-08:00",
       "occurrences": [
@@ -4438,14 +4655,14 @@
       "description": "Couldn't reach NOAA Climate",
       "publisher": "NOAA Climate",
       "feed_url": "https://www.climate.gov/news-features/feed.rss",
-      "status": "RECENT",
-      "previous_status": "NONE",
+      "status": "RESOLVED",
+      "previous_status": "RECENT",
       "lifetime_occurrences": 1,
       "cycle_occurrences": 1,
       "first_occurrence": "2026-12-20T22:31:48.611712-08:00",
       "last_occurrence": "2026-12-20T22:31:48.611712-08:00",
-      "resolution_date": "",
-      "resolution": "",
+      "resolution_date": "2026-12-24T05:38:07.995020-08:00",
+      "resolution": "Automatically resolved: 3 days without recurrence.",
       "last_seen_run": 8,
       "last_seen_at": "2026-12-20T22:31:48.611712-08:00",
       "occurrences": [
@@ -4463,14 +4680,14 @@
       "description": "Couldn't reach National Geographic",
       "publisher": "National Geographic",
       "feed_url": "https://www.nationalgeographic.com/rss.xml",
-      "status": "RECENT",
-      "previous_status": "NONE",
+      "status": "RESOLVED",
+      "previous_status": "RECENT",
       "lifetime_occurrences": 1,
       "cycle_occurrences": 1,
       "first_occurrence": "2026-12-20T22:31:48.611712-08:00",
       "last_occurrence": "2026-12-20T22:31:48.611712-08:00",
-      "resolution_date": "",
-      "resolution": "",
+      "resolution_date": "2026-12-24T05:38:07.995020-08:00",
+      "resolution": "Automatically resolved: 3 days without recurrence.",
       "last_seen_run": 8,
       "last_seen_at": "2026-12-20T22:31:48.611712-08:00",
       "occurrences": [
@@ -4488,14 +4705,14 @@
       "description": "Couldn't reach National Geographic Science",
       "publisher": "National Geographic Science",
       "feed_url": "https://www.nationalgeographic.com/rss.xml",
-      "status": "RECENT",
-      "previous_status": "NONE",
+      "status": "RESOLVED",
+      "previous_status": "RECENT",
       "lifetime_occurrences": 1,
       "cycle_occurrences": 1,
       "first_occurrence": "2026-12-20T22:31:48.611712-08:00",
       "last_occurrence": "2026-12-20T22:31:48.611712-08:00",
-      "resolution_date": "",
-      "resolution": "",
+      "resolution_date": "2026-12-24T05:38:07.995020-08:00",
+      "resolution": "Automatically resolved: 3 days without recurrence.",
       "last_seen_run": 8,
       "last_seen_at": "2026-12-20T22:31:48.611712-08:00",
       "occurrences": [
@@ -4513,14 +4730,14 @@
       "description": "Couldn't reach National Park Service",
       "publisher": "National Park Service",
       "feed_url": "https://www.nps.gov/feeds/getNewsRelease.cfm",
-      "status": "RECENT",
-      "previous_status": "NONE",
+      "status": "RESOLVED",
+      "previous_status": "RECENT",
       "lifetime_occurrences": 1,
       "cycle_occurrences": 1,
       "first_occurrence": "2026-12-20T22:31:48.611712-08:00",
       "last_occurrence": "2026-12-20T22:31:48.611712-08:00",
-      "resolution_date": "",
-      "resolution": "",
+      "resolution_date": "2026-12-24T05:38:07.995020-08:00",
+      "resolution": "Automatically resolved: 3 days without recurrence.",
       "last_seen_run": 8,
       "last_seen_at": "2026-12-20T22:31:48.611712-08:00",
       "occurrences": [
@@ -4538,14 +4755,14 @@
       "description": "Couldn't reach The Art Newspaper",
       "publisher": "The Art Newspaper",
       "feed_url": "https://www.theartnewspaper.com/feed",
-      "status": "RECENT",
-      "previous_status": "NONE",
+      "status": "RESOLVED",
+      "previous_status": "RECENT",
       "lifetime_occurrences": 1,
       "cycle_occurrences": 1,
       "first_occurrence": "2026-12-20T22:31:48.611712-08:00",
       "last_occurrence": "2026-12-20T22:31:48.611712-08:00",
-      "resolution_date": "",
-      "resolution": "",
+      "resolution_date": "2026-12-24T05:38:07.995020-08:00",
+      "resolution": "Automatically resolved: 3 days without recurrence.",
       "last_seen_run": 8,
       "last_seen_at": "2026-12-20T22:31:48.611712-08:00",
       "occurrences": [
@@ -4563,14 +4780,14 @@
       "description": "Couldn't reach The Planetary Society",
       "publisher": "The Planetary Society",
       "feed_url": "https://www.planetary.org/rss.xml",
-      "status": "RECENT",
-      "previous_status": "NONE",
+      "status": "RESOLVED",
+      "previous_status": "RECENT",
       "lifetime_occurrences": 1,
       "cycle_occurrences": 1,
       "first_occurrence": "2026-12-20T22:31:48.611712-08:00",
       "last_occurrence": "2026-12-20T22:31:48.611712-08:00",
-      "resolution_date": "",
-      "resolution": "",
+      "resolution_date": "2026-12-24T05:38:07.995020-08:00",
+      "resolution": "Automatically resolved: 3 days without recurrence.",
       "last_seen_run": 8,
       "last_seen_at": "2026-12-20T22:31:48.611712-08:00",
       "occurrences": [
@@ -4588,14 +4805,14 @@
       "description": "Couldn't reach US Geological Survey",
       "publisher": "US Geological Survey",
       "feed_url": "https://www.usgs.gov/news/news-releases/feed",
-      "status": "RECENT",
-      "previous_status": "NONE",
+      "status": "RESOLVED",
+      "previous_status": "RECENT",
       "lifetime_occurrences": 1,
       "cycle_occurrences": 1,
       "first_occurrence": "2026-12-20T22:31:48.611712-08:00",
       "last_occurrence": "2026-12-20T22:31:48.611712-08:00",
-      "resolution_date": "",
-      "resolution": "",
+      "resolution_date": "2026-12-24T05:38:07.995020-08:00",
+      "resolution": "Automatically resolved: 3 days without recurrence.",
       "last_seen_run": 8,
       "last_seen_at": "2026-12-20T22:31:48.611712-08:00",
       "occurrences": [
@@ -4613,14 +4830,14 @@
       "description": "Couldn't reach Yale Environment 360",
       "publisher": "Yale Environment 360",
       "feed_url": "https://e360.yale.edu/feed/",
-      "status": "RECENT",
-      "previous_status": "NONE",
+      "status": "RESOLVED",
+      "previous_status": "RECENT",
       "lifetime_occurrences": 1,
       "cycle_occurrences": 1,
       "first_occurrence": "2026-12-20T22:31:48.611712-08:00",
       "last_occurrence": "2026-12-20T22:31:48.611712-08:00",
-      "resolution_date": "",
-      "resolution": "",
+      "resolution_date": "2026-12-24T05:38:07.995020-08:00",
+      "resolution": "Automatically resolved: 3 days without recurrence.",
       "last_seen_run": 8,
       "last_seen_at": "2026-12-20T22:31:48.611712-08:00",
       "occurrences": [

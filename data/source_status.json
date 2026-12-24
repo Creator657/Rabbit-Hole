@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T05:44:46.655746+00:00",
+  "generated_at": "2026-12-24T13:38:07.994227+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
-  "working_publishers": 82,
-  "working_publisher_count": 82,
-  "failed_publishers": 28,
+  "working_publishers": 80,
+  "working_publisher_count": 80,
+  "failed_publishers": 30,
   "feeds_attempted": 113,
-  "successful_feeds": 84,
-  "failed_feeds": 29,
+  "successful_feeds": 82,
+  "failed_feeds": 31,
   "publishers": [
     {
       "id": "bbc-news",
@@ -16,7 +16,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 39
+      "article_count": 37
     },
     {
       "id": "npr",
@@ -61,7 +61,7 @@
       "working": true,
       "successful_feeds": 2,
       "failed_feeds": 0,
-      "article_count": 72
+      "article_count": 71
     },
     {
       "id": "associated-press",
@@ -295,7 +295,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 71
+      "article_count": 72
     },
     {
       "id": "arstechnica",
@@ -427,10 +427,10 @@
       "id": "the-register",
       "name": "The Register",
       "enabled": true,
-      "working": true,
-      "successful_feeds": 1,
-      "failed_feeds": 0,
-      "article_count": 50
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
     },
     {
       "id": "zdnet",
@@ -457,7 +457,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 77
+      "article_count": 76
     },
     {
       "id": "atlas-obscura",
@@ -913,10 +913,10 @@
       "id": "the-local",
       "name": "The Local",
       "enabled": true,
-      "working": true,
-      "successful_feeds": 1,
-      "failed_feeds": 0,
-      "article_count": 20
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
     },
     {
       "id": "the-hindu",
@@ -1006,7 +1006,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 20
+      "article_count": 19
     }
   ]
 }
