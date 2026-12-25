@@ -1,6 +1,6 @@
 RABBIT HOLE — MASTER ERROR LOG
 ========================================================================
-Last updated: 2026-12-24T14:41:28-08:00
+Last updated: 2026-12-24T21:35:01-08:00
 Occurrence retention: 15 days
 Total tracked error identities: 47
 Chronic errors: 30
@@ -11,13 +11,13 @@ Resolved errors: 16
 CHRONIC ERRORS
 ========================================================================
 
-(19) Couldn't reach Ancient Origins
+(20) Couldn't reach Ancient Origins
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: ParseError: undefined entity: line 19, column 1241
@@ -57,14 +57,16 @@ CHRONIC ERRORS
         Detail: ParseError: undefined entity: line 19, column 1241
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: ParseError: undefined entity: line 19, column 1241
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: ParseError: undefined entity: line 19, column 1241
 
-(19) Couldn't reach Associated Press
+(20) Couldn't reach Associated Press
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 403: Forbidden
@@ -104,14 +106,16 @@ CHRONIC ERRORS
         Detail: HTTP 403: Forbidden
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 403: Forbidden
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 403: Forbidden
 
-(19) Couldn't reach Cornell Chronicle
+(20) Couldn't reach Cornell Chronicle
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: ParseError: not well-formed (invalid token): line 7, column 42
@@ -151,14 +155,16 @@ CHRONIC ERRORS
         Detail: ParseError: not well-formed (invalid token): line 7, column 42
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: ParseError: not well-formed (invalid token): line 7, column 42
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: ParseError: not well-formed (invalid token): line 7, column 42
 
-(19) Couldn't reach Discover Magazine
+(20) Couldn't reach Discover Magazine
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 403: Forbidden
@@ -198,14 +204,16 @@ CHRONIC ERRORS
         Detail: HTTP 403: Forbidden
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 403: Forbidden
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 403: Forbidden
 
-(19) Couldn't reach IFLScience
+(20) Couldn't reach IFLScience
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 403: Forbidden
@@ -245,14 +253,16 @@ CHRONIC ERRORS
         Detail: HTTP 403: Forbidden
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 403: Forbidden
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 403: Forbidden
 
-(19) Couldn't reach Louvre
+(20) Couldn't reach Louvre
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 404: Not Found
@@ -292,14 +302,16 @@ CHRONIC ERRORS
         Detail: HTTP 404: Not Found
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 404: Not Found
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 404: Not Found
 
-(19) Couldn't reach NASA Jet Propulsion Laboratory
+(20) Couldn't reach NASA Jet Propulsion Laboratory
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 403: Forbidden
@@ -339,14 +351,16 @@ CHRONIC ERRORS
         Detail: HTTP 403: Forbidden
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 403: Forbidden
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 403: Forbidden
 
-(19) Couldn't reach NOAA Ocean Exploration
+(20) Couldn't reach NOAA Ocean Exploration
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 404: Not Found
@@ -386,14 +400,16 @@ CHRONIC ERRORS
         Detail: HTTP 404: Not Found
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 404: Not Found
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 404: Not Found
 
-(19) Couldn't reach Princeton University
+(20) Couldn't reach Princeton University
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 403: Forbidden
@@ -433,14 +449,16 @@ CHRONIC ERRORS
         Detail: HTTP 403: Forbidden
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 403: Forbidden
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 403: Forbidden
 
-(19) Couldn't reach ScienceDaily
+(20) Couldn't reach ScienceDaily
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 404: Not Found
@@ -480,14 +498,16 @@ CHRONIC ERRORS
         Detail: HTTP 404: Not Found
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 404: Not Found
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 404: Not Found
 
-(19) Couldn't reach Sky & Telescope
+(20) Couldn't reach Sky & Telescope
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 403: Forbidden
@@ -527,14 +547,16 @@ CHRONIC ERRORS
         Detail: HTTP 403: Forbidden
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 403: Forbidden
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 403: Forbidden
 
-(19) Couldn't reach Smithsonian Asian Pacific American Center
+(20) Couldn't reach Smithsonian Asian Pacific American Center
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 403: Forbidden
@@ -574,14 +596,16 @@ CHRONIC ERRORS
         Detail: HTTP 403: Forbidden
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 403: Forbidden
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 403: Forbidden
 
-(19) Couldn't reach Smithsonian History
+(20) Couldn't reach Smithsonian History
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 403: Forbidden
@@ -621,14 +645,16 @@ CHRONIC ERRORS
         Detail: HTTP 403: Forbidden
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 403: Forbidden
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 403: Forbidden
 
-(19) Couldn't reach Smithsonian National Museum of Natural History
+(20) Couldn't reach Smithsonian National Museum of Natural History
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 403: Forbidden
@@ -668,14 +694,16 @@ CHRONIC ERRORS
         Detail: HTTP 403: Forbidden
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 403: Forbidden
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 403: Forbidden
 
-(19) Couldn't reach Smithsonian Ocean
+(20) Couldn't reach Smithsonian Ocean
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 403: Forbidden
@@ -715,14 +743,16 @@ CHRONIC ERRORS
         Detail: HTTP 403: Forbidden
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 403: Forbidden
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 403: Forbidden
 
-(19) Couldn't reach Stanford News
+(20) Couldn't reach Stanford News
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 403: Forbidden
@@ -762,14 +792,16 @@ CHRONIC ERRORS
         Detail: HTTP 403: Forbidden
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 403: Forbidden
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 403: Forbidden
 
-(19) Couldn't reach The Independent
+(20) Couldn't reach The Independent
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: ParseError: not well-formed (invalid token): line 1, column 0
@@ -809,14 +841,16 @@ CHRONIC ERRORS
         Detail: ParseError: not well-formed (invalid token): line 1, column 0
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: ParseError: not well-formed (invalid token): line 1, column 0
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: ParseError: not well-formed (invalid token): line 1, column 0
 
-(19) Couldn't reach The Metropolitan Museum of Art
+(20) Couldn't reach The Metropolitan Museum of Art
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 429: Too Many Requests
@@ -856,14 +890,16 @@ CHRONIC ERRORS
         Detail: HTTP 429: Too Many Requests
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 429: Too Many Requests
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 429: Too Many Requests
 
-(19) Couldn't reach The Nature Conservancy
+(20) Couldn't reach The Nature Conservancy
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: ParseError: not well-formed (invalid token): line 78, column 22
@@ -903,14 +939,16 @@ CHRONIC ERRORS
         Detail: ParseError: not well-formed (invalid token): line 78, column 22
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: ParseError: not well-formed (invalid token): line 78, column 22
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: ParseError: not well-formed (invalid token): line 78, column 22
 
-(19) Couldn't reach The Scientist
+(20) Couldn't reach The Scientist
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 403: Forbidden
@@ -950,14 +988,16 @@ CHRONIC ERRORS
         Detail: HTTP 403: Forbidden
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 403: Forbidden
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 403: Forbidden
 
-(19) Couldn't reach World Wildlife Fund
+(20) Couldn't reach World Wildlife Fund
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 19
-    Current cycle occurrences: 19
+    Lifetime occurrences: 20
+    Current cycle occurrences: 20
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 403: Forbidden
@@ -997,14 +1037,16 @@ CHRONIC ERRORS
         Detail: HTTP 403: Forbidden
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 403: Forbidden
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 403: Forbidden
 
-(18) Couldn't reach NOAA Climate
+(19) Couldn't reach NOAA Climate
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 18
-    Current cycle occurrences: 18
+    Lifetime occurrences: 19
+    Current cycle occurrences: 19
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 404: Not Found
@@ -1042,14 +1084,16 @@ CHRONIC ERRORS
         Detail: HTTP 404: Not Found
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 404: Not Found
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 404: Not Found
 
-(18) Couldn't reach National Geographic
+(19) Couldn't reach National Geographic
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 18
-    Current cycle occurrences: 18
+    Lifetime occurrences: 19
+    Current cycle occurrences: 19
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 404: Not Found
@@ -1087,14 +1131,16 @@ CHRONIC ERRORS
         Detail: HTTP 404: Not Found
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 404: Not Found
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 404: Not Found
 
-(18) Couldn't reach National Geographic Science
+(19) Couldn't reach National Geographic Science
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 18
-    Current cycle occurrences: 18
+    Lifetime occurrences: 19
+    Current cycle occurrences: 19
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 404: Not Found
@@ -1132,14 +1178,16 @@ CHRONIC ERRORS
         Detail: HTTP 404: Not Found
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 404: Not Found
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 404: Not Found
 
-(18) Couldn't reach National Park Service
+(19) Couldn't reach National Park Service
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 18
-    Current cycle occurrences: 18
+    Lifetime occurrences: 19
+    Current cycle occurrences: 19
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 404: Not Found
@@ -1177,14 +1225,16 @@ CHRONIC ERRORS
         Detail: HTTP 404: Not Found
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: TimeoutError: The read operation timed out
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: TimeoutError: The read operation timed out
 
-(18) Couldn't reach The Art Newspaper
+(19) Couldn't reach The Art Newspaper
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 18
-    Current cycle occurrences: 18
+    Lifetime occurrences: 19
+    Current cycle occurrences: 19
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 404: Not Found
@@ -1222,14 +1272,16 @@ CHRONIC ERRORS
         Detail: HTTP 404: Not Found
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 404: Not Found
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 404: Not Found
 
-(18) Couldn't reach The Planetary Society
+(19) Couldn't reach The Planetary Society
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 18
-    Current cycle occurrences: 18
+    Lifetime occurrences: 19
+    Current cycle occurrences: 19
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 404: Not Found
@@ -1267,14 +1319,16 @@ CHRONIC ERRORS
         Detail: HTTP 404: Not Found
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 404: Not Found
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 404: Not Found
 
-(18) Couldn't reach US Geological Survey
+(19) Couldn't reach US Geological Survey
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 18
-    Current cycle occurrences: 18
+    Lifetime occurrences: 19
+    Current cycle occurrences: 19
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 404: Not Found
@@ -1312,14 +1366,16 @@ CHRONIC ERRORS
         Detail: HTTP 404: Not Found
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
         Detail: HTTP 404: Not Found
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
+        Detail: HTTP 404: Not Found
 
-(18) Couldn't reach Yale Environment 360
+(19) Couldn't reach Yale Environment 360
     Status: CHRONIC
     Previous Status: NONE
-    Lifetime occurrences: 18
-    Current cycle occurrences: 18
+    Lifetime occurrences: 19
+    Current cycle occurrences: 19
     First occurrence: 2026-12-19T16:35:29.382605-08:00
-    Last occurrence: 2026-12-24T14:41:28.915490-08:00
+    Last occurrence: 2026-12-24T21:35:01.447365-08:00
     Occurrence history:
       - 12/19/2026 Run 1 [2026-12-19T16:35:29-08:00]
         Detail: HTTP 404: Not Found
@@ -1356,6 +1412,8 @@ CHRONIC ERRORS
       - 12/24/2026 Run 1 [2026-12-24T05:38:07-08:00]
         Detail: HTTP 404: Not Found
       - 12/24/2026 Run 2 [2026-12-24T14:41:28-08:00]
+        Detail: HTTP 404: Not Found
+      - 12/24/2026 Run 3 [2026-12-24T21:35:01-08:00]
         Detail: HTTP 404: Not Found
 
 (3) Couldn't reach The Local

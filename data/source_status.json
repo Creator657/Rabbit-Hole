@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:41:28.914892+00:00",
+  "generated_at": "2026-12-25T05:35:01.439294+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
   "working_publishers": 82,
@@ -16,7 +16,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 32
+      "article_count": 33
     },
     {
       "id": "npr",
@@ -889,7 +889,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 130
+      "article_count": 128
     },
     {
       "id": "france24",
@@ -934,7 +934,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 47
+      "article_count": 48
     },
     {
       "id": "south-china-morning-post",
@@ -970,7 +970,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 9
+      "article_count": 4
     },
     {
       "id": "wall-street-journal",
@@ -1006,7 +1006,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 21
+      "article_count": 15
     }
   ]
 }
