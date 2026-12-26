@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:30:09.014865+00:00",
+  "generated_at": "2026-12-26T12:46:44.856091+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
   "working_publishers": 81,
@@ -16,7 +16,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 26
+      "article_count": 30
     },
     {
       "id": "npr",
@@ -61,7 +61,7 @@
       "working": true,
       "successful_feeds": 2,
       "failed_feeds": 0,
-      "article_count": 71
+      "article_count": 70
     },
     {
       "id": "associated-press",
@@ -484,7 +484,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 87
+      "article_count": 78
     },
     {
       "id": "iflscience",
@@ -934,7 +934,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 47
+      "article_count": 46
     },
     {
       "id": "south-china-morning-post",
@@ -1006,7 +1006,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 12
+      "article_count": 14
     }
   ]
 }
