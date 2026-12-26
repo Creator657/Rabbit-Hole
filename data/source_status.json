@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:46:44.856091+00:00",
+  "generated_at": "2026-12-26T21:37:58.458343+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
   "working_publishers": 81,
@@ -16,7 +16,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 30
+      "article_count": 28
     },
     {
       "id": "npr",
@@ -295,7 +295,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 63
+      "article_count": 59
     },
     {
       "id": "arstechnica",
@@ -457,7 +457,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 75
+      "article_count": 74
     },
     {
       "id": "atlas-obscura",
@@ -934,7 +934,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 46
+      "article_count": 47
     },
     {
       "id": "south-china-morning-post",
@@ -1006,7 +1006,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 14
+      "article_count": 11
     }
   ]
 }
