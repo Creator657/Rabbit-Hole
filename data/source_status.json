@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T01:42:32.236649+00:00",
+  "generated_at": "2026-12-29T14:51:05.630810+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
-  "working_publishers": 79,
-  "working_publisher_count": 79,
-  "failed_publishers": 31,
+  "working_publishers": 80,
+  "working_publisher_count": 80,
+  "failed_publishers": 30,
   "feeds_attempted": 113,
-  "successful_feeds": 81,
-  "failed_feeds": 32,
+  "successful_feeds": 82,
+  "failed_feeds": 31,
   "publishers": [
     {
       "id": "bbc-news",
@@ -16,7 +16,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 32
+      "article_count": 38
     },
     {
       "id": "npr",
@@ -295,7 +295,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 52
+      "article_count": 54
     },
     {
       "id": "arstechnica",
@@ -337,10 +337,10 @@
       "id": "hacker-news",
       "name": "Hacker News",
       "enabled": true,
-      "working": false,
-      "successful_feeds": 0,
-      "failed_feeds": 1,
-      "article_count": 0
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 20
     },
     {
       "id": "github-blog",
@@ -427,10 +427,10 @@
       "id": "the-register",
       "name": "The Register",
       "enabled": true,
-      "working": false,
-      "successful_feeds": 0,
-      "failed_feeds": 1,
-      "article_count": 0
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 50
     },
     {
       "id": "zdnet",
@@ -457,16 +457,16 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 75
+      "article_count": 74
     },
     {
       "id": "atlas-obscura",
       "name": "Atlas Obscura",
       "enabled": true,
-      "working": true,
-      "successful_feeds": 1,
-      "failed_feeds": 0,
-      "article_count": 27
+      "working": false,
+      "successful_feeds": 0,
+      "failed_feeds": 1,
+      "article_count": 0
     },
     {
       "id": "interesting-engineering",
@@ -484,7 +484,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 68
+      "article_count": 67
     },
     {
       "id": "iflscience",
@@ -889,7 +889,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 121
+      "article_count": 120
     },
     {
       "id": "france24",
@@ -934,7 +934,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 47
+      "article_count": 45
     },
     {
       "id": "south-china-morning-post",
@@ -1006,7 +1006,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 16
+      "article_count": 14
     }
   ]
 }
