@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T14:51:05.630810+00:00",
+  "generated_at": "2026-12-29T23:22:04.814764+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
-  "working_publishers": 80,
-  "working_publisher_count": 80,
-  "failed_publishers": 30,
+  "working_publishers": 82,
+  "working_publisher_count": 82,
+  "failed_publishers": 28,
   "feeds_attempted": 113,
-  "successful_feeds": 82,
-  "failed_feeds": 31,
+  "successful_feeds": 84,
+  "failed_feeds": 29,
   "publishers": [
     {
       "id": "bbc-news",
@@ -16,7 +16,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 38
+      "article_count": 36
     },
     {
       "id": "npr",
@@ -256,10 +256,10 @@
       "id": "nature",
       "name": "Nature",
       "enabled": true,
-      "working": false,
-      "successful_feeds": 0,
-      "failed_feeds": 1,
-      "article_count": 0
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 75
     },
     {
       "id": "science-news",
@@ -295,7 +295,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 54
+      "article_count": 56
     },
     {
       "id": "arstechnica",
@@ -457,16 +457,16 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 74
+      "article_count": 75
     },
     {
       "id": "atlas-obscura",
       "name": "Atlas Obscura",
       "enabled": true,
-      "working": false,
-      "successful_feeds": 0,
-      "failed_feeds": 1,
-      "article_count": 0
+      "working": true,
+      "successful_feeds": 1,
+      "failed_feeds": 0,
+      "article_count": 27
     },
     {
       "id": "interesting-engineering",
@@ -484,7 +484,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 67
+      "article_count": 65
     },
     {
       "id": "iflscience",
@@ -889,7 +889,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 120
+      "article_count": 123
     },
     {
       "id": "france24",
@@ -934,7 +934,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 45
+      "article_count": 48
     },
     {
       "id": "south-china-morning-post",
@@ -970,7 +970,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 10
+      "article_count": 13
     },
     {
       "id": "wall-street-journal",
@@ -1006,7 +1006,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 14
+      "article_count": 20
     }
   ]
 }
