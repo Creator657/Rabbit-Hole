@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:58:30.987334+00:00",
+  "generated_at": "2026-12-30T23:28:26.621694+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
   "working_publishers": 82,
@@ -295,7 +295,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 56
+      "article_count": 62
     },
     {
       "id": "arstechnica",
@@ -457,7 +457,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 74
+      "article_count": 75
     },
     {
       "id": "atlas-obscura",
@@ -484,7 +484,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 65
+      "article_count": 59
     },
     {
       "id": "iflscience",
@@ -970,7 +970,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 10
+      "article_count": 11
     },
     {
       "id": "wall-street-journal",
@@ -1006,7 +1006,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 15
+      "article_count": 17
     }
   ]
 }
