@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T05:54:45.557472+00:00",
+  "generated_at": "2026-12-31T14:14:23.935461+00:00",
   "configured_publishers": 111,
   "enabled_publishers": 110,
   "working_publishers": 82,
@@ -16,7 +16,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 41
+      "article_count": 42
     },
     {
       "id": "npr",
@@ -124,7 +124,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 41
+      "article_count": 42
     },
     {
       "id": "bbc-technology",
@@ -295,7 +295,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 62
+      "article_count": 64
     },
     {
       "id": "arstechnica",
@@ -457,7 +457,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 75
+      "article_count": 74
     },
     {
       "id": "atlas-obscura",
@@ -484,7 +484,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 59
+      "article_count": 61
     },
     {
       "id": "iflscience",
@@ -889,7 +889,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 117
+      "article_count": 118
     },
     {
       "id": "france24",
@@ -934,7 +934,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 47
+      "article_count": 46
     },
     {
       "id": "south-china-morning-post",
@@ -1006,7 +1006,7 @@
       "working": true,
       "successful_feeds": 1,
       "failed_feeds": 0,
-      "article_count": 15
+      "article_count": 23
     }
   ]
 }
